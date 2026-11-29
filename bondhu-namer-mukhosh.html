@@ -1,0 +1,2358 @@
+<!DOCTYPE html>
+<html lang="bn" class="js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>বন্ধু নামের মুখোশ — নুরজাহান আঁখি | আঁখির লেখালয়</title>
+<meta name="description" content="বন্ধু নামের মুখোশ — নুরজাহান আঁখির কবিতার বই। মিষ্টি মুখের মিথ্যুক, দরকারের অতিথি, হিংসার চোখ, পিঠের ছুরি, দুই মুখের মানুষ — আর মুখোশ খোলার পরে যারা থেকে যায়। বন্ধুত্বের কুড়িটি কবিতা।">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="আঁখির লেখালয়">
+<meta property="og:title" content="বন্ধু নামের মুখোশ — নুরজাহান আঁখি | আঁখির লেখালয়">
+<meta property="og:description" content="মিষ্টি মুখের মিথ্যুক, দরকারের অতিথি, হিংসার চোখ, পিঠের ছুরি, দুই মুখের মানুষ — আর মুখোশ খোলার পরে যারা থেকে যায়। বন্ধুত্বের কুড়িটি কবিতা।">
+<meta property="og:url" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/bondhu-namer-mukhosh.html">
+<meta property="og:image" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/assets/share/bondhu-namer-mukhosh.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="bn_BD">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="বন্ধু নামের মুখোশ — নুরজাহান আঁখি | আঁখির লেখালয়">
+<meta name="twitter:description" content="মিষ্টি মুখের মিথ্যুক, দরকারের অতিথি, হিংসার চোখ, পিঠের ছুরি, দুই মুখের মানুষ — আর মুখোশ খোলার পরে যারা থেকে যায়। বন্ধুত্বের কুড়িটি কবিতা।">
+<meta name="twitter:image" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/assets/share/bondhu-namer-mukhosh.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Noto+Serif+Bengali:wght@400;600;700&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0f2629;
+    --bg2:#14313a;
+    --ink:#f3ede2;
+    --ink-soft:#9fb5b3;
+    --rose:#ff7a59;
+    --rose-soft:rgba(255,122,89,.15);
+    --lilac:#f2c14e;
+    --lilac-soft:rgba(242,193,78,.13);
+    --gold:#f2c14e;
+    --teal:#4fc3b4;
+    --line:rgba(243,237,226,.11);
+    --card:rgba(20,49,56,.84);
+    --fs:19px;
+  }
+  body.day{
+    --bg:#fbf5ea;
+    --bg2:#f2e8d6;
+    --ink:#1d3337;
+    --ink-soft:#5f7573;
+    --rose:#d9512f;
+    --rose-soft:rgba(217,81,47,.1);
+    --lilac:#a9750a;
+    --lilac-soft:rgba(169,117,10,.1);
+    --gold:#a9750a;
+    --teal:#1d8c80;
+    --line:rgba(29,51,55,.12);
+    --card:rgba(255,255,255,.86);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{
+    background:var(--bg);color:var(--ink);
+    font-family:'Noto Serif Bengali','Tiro Bangla',serif;line-height:1.95;
+    transition:background .5s,color .5s;overflow-x:hidden;
+  }
+
+  /* ---------- top bar (text size at top) ---------- */
+  .topbar{
+    position:sticky;top:0;z-index:60;
+    display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+    padding:.55rem 1rem;
+    background:color-mix(in srgb,var(--bg) 88%,transparent);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);font-family:'Hind Siliguri',sans-serif;
+  }
+  .topbar a.home{color:var(--ink-soft);text-decoration:none;font-size:.92rem;white-space:nowrap}
+  .topbar a.home:hover{color:var(--rose)}
+  .controls{display:flex;align-items:center;gap:.35rem}
+  .controls button{
+    font-family:'Hind Siliguri',sans-serif;background:transparent;color:var(--ink);
+    border:1px solid var(--line);border-radius:999px;
+    min-width:2.4rem;height:2.1rem;padding:0 .7rem;cursor:pointer;font-size:.95rem;transition:.25s;
+  }
+  .controls button:hover{border-color:var(--rose);color:var(--rose)}
+  .controls .lbl{font-size:.82rem;color:var(--ink-soft);margin-right:.15rem}
+  @media (max-width:430px){ .controls .lbl,.topbar a.home span{display:none} }
+  .progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;
+    background:linear-gradient(90deg,var(--lilac),var(--rose));}
+
+  /* ---------- cover: a wall of masks; the middle one lifts to show a real face ---------- */
+  .cover{
+    position:relative;min-height:94vh;overflow:hidden;
+    display:flex;flex-direction:column;align-items:center;justify-content:flex-end;
+    text-align:center;padding:12vh 1.5rem 7rem;background:#0f2629;
+  }
+  .scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .bgA{stop-color:#0b1f22}.bgB{stop-color:#143a3f}.bgC{stop-color:#1f4a4a}
+  body.day .bgA{stop-color:#f6ead2}body.day .bgB{stop-color:#fbf1e0}body.day .bgC{stop-color:#fbf5ea}
+  .mk{stroke:rgba(0,0,0,.25);stroke-width:2}
+  .mk .eye{fill:#0b1f22}
+  body.day .mk .eye{fill:#fbf5ea}
+  .m1{fill:#ff7a59}.m2{fill:#f2c14e}.m3{fill:#4fc3b4}.m4{fill:#e86a92}.m5{fill:#8fb8ff}.m6{fill:#c9a6ff}
+  .bob{animation:bob 6s ease-in-out infinite}
+  .bob.b2{animation-duration:7.5s;animation-delay:-2s}.bob.b3{animation-duration:8.5s;animation-delay:-4s}
+  @keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(2deg)}}
+  .face{fill:#f7e3c6}
+  .face-line{fill:none;stroke:#7a4a2e;stroke-width:5;stroke-linecap:round}
+  .glowF{fill:url(#faceGlow)}
+  .lift{animation:lift 9s cubic-bezier(.5,0,.3,1) infinite;transform-origin:600px 330px}
+  @keyframes lift{0%,30%{transform:translateY(0) rotate(0)}48%,72%{transform:translateY(-150px) rotate(-12deg)}90%,100%{transform:translateY(0) rotate(0)}}
+  .string{stroke:#f2c14e;stroke-width:2;opacity:.6}
+  .cover-content{position:relative;z-index:2}
+  .cover .genre{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;letter-spacing:.32em;color:#cfe3e0}
+  .cover h1{
+    font-family:'Tiro Bangla',serif;font-weight:400;
+    font-size:clamp(2.4rem,10.5vw,4.8rem);line-height:1.2;margin:1rem 0 .8rem;color:#fff6e8;
+    text-shadow:0 0 34px rgba(255,122,89,.35);
+  }
+  .cover h1 .w{display:inline-block}
+  .cover .whisper{font-size:1.05rem;color:#d3e4e1;font-style:italic}
+  .cover .author{margin-top:2rem;font-family:'Hind Siliguri',sans-serif;color:var(--gold);font-size:1.05rem;letter-spacing:.08em}
+  body.day .cover .genre,body.day .cover .whisper{color:#34504f}
+  .cover .genre,.cover .whisper{text-shadow:0 1px 10px rgba(0,0,0,.5)}
+  body.day .cover .genre,body.day .cover .whisper{text-shadow:0 1px 10px rgba(255,255,255,.9)}
+  body.day .cover h1{color:#1d3337;text-shadow:0 0 24px rgba(255,255,255,.7)}
+  .cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:58%;
+    background:linear-gradient(transparent,rgba(15,38,41,.75) 45%,rgba(15,38,41,.97));pointer-events:none}
+  body.day .cover::after{background:linear-gradient(transparent,rgba(251,245,234,.8) 45%,rgba(251,245,234,.97))}
+  .scroll-hint{
+    position:absolute;bottom:1.5rem;left:50%;transform:translateX(-50%);z-index:3;
+    font-family:'Hind Siliguri',sans-serif;font-size:.85rem;color:#d3e4e1;text-decoration:none;
+    animation:hint 2.4s ease-in-out infinite;
+  }
+  body.day .scroll-hint{color:#34504f}
+  @keyframes hint{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+
+  /* cover entrance: each word sits behind a coloured mask strip that is pulled away */
+  .js .cover .genre,.js .cover h1 .w,.js .cover .whisper,.js .cover .author{opacity:0}
+  .loaded .cover .genre{animation:fadeUp 1.2s .2s forwards}
+  .cover h1 .w{position:relative}
+  .cover h1 .w::after{content:"";position:absolute;inset:8% -4%;border-radius:40px;background:var(--mc,#ff7a59);transform-origin:right center;transform:scaleX(0)}
+  .loaded .cover h1 .w{animation:wordIn .01s forwards}
+  .loaded .cover h1 .w::after{animation:maskOff 1.5s cubic-bezier(.7,0,.2,1) forwards;animation-delay:inherit}
+  .cover h1 .w:nth-child(1){--mc:#ff7a59}.cover h1 .w:nth-child(2){--mc:#f2c14e}.cover h1 .w:nth-child(3){--mc:#4fc3b4}
+  .loaded .cover .whisper{animation:fadeUp 1.6s 2.9s forwards}
+  .loaded .cover .author{animation:fadeUp 1.4s 3.5s forwards}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  @keyframes wordIn{to{opacity:1}}
+  @keyframes maskOff{0%{transform:scaleX(1);transform-origin:left center}45%{transform:scaleX(1);transform-origin:left center}46%{transform-origin:right center}100%{transform:scaleX(0);transform-origin:right center}}
+
+  /* ---------- page ---------- */
+  .wrap{max-width:720px;margin:0 auto;padding:0 1.25rem;position:relative;z-index:1}
+  .intro{
+    background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:1.6rem 1.5rem;margin-top:3.5rem;
+    font-size:calc(var(--fs) * .92);color:var(--ink-soft);text-align:center;
+  }
+  .section-title{
+    font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.7rem;
+    text-align:center;margin:4.5rem 0 1.6rem;color:var(--rose);
+  }
+  .toc{list-style:none;display:grid;gap:.6rem}
+  .toc .toc-k{
+    display:flex;align-items:baseline;gap:.7rem;margin:1.4rem 0 .1rem;padding-left:.2rem;
+    font-family:'Hind Siliguri',sans-serif;color:var(--ink-soft);font-size:.85rem;
+  }
+  .toc .toc-k:first-child{margin-top:0}
+  .toc .toc-k b{font-family:'Tiro Bangla',serif;font-weight:400;color:var(--lilac);font-size:1.25rem}
+  .toc li a{
+    display:flex;align-items:center;gap:1rem;padding:.9rem 1.15rem;border-radius:14px;
+    background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:.3s;
+  }
+  .toc li a:hover{border-color:var(--rose);transform:translateX(4px);box-shadow:0 0 22px var(--rose-soft)}
+  .toc .num{font-family:'Tiro Bangla',serif;font-size:1.4rem;color:var(--rose);width:2rem;text-align:center;flex-shrink:0}
+  .toc .t{flex:1}
+  .toc .t b{display:block;font-weight:600;font-size:1.05rem}
+  .toc .t small{font-family:'Hind Siliguri',sans-serif;color:var(--ink-soft);font-size:.83rem}
+  .toc .arr{color:var(--rose)}
+
+  /* khanda divider */
+  .khanda{text-align:center;margin:6rem 0 1rem}
+  .k-label{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;color:var(--ink-soft);letter-spacing:.08em}
+  .khanda h2{font-family:'Tiro Bangla',serif;font-weight:400;font-size:clamp(2rem,7vw,2.8rem);color:var(--lilac);margin-top:.2rem}
+  .k-icon{width:120px;height:38px;margin:0 auto .8rem;background-repeat:no-repeat;background-position:center;background-size:contain;opacity:.92}
+  .k-mask{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 38'%3E%3Cpath d='M38 12 Q60 2 82 12 Q84 26 70 30 Q64 30 60 24 Q56 30 50 30 Q36 26 38 12Z' fill='%23ff7a59'/%3E%3Cellipse cx='50' cy='17' rx='5' ry='3.5' fill='%230f2629'/%3E%3Cellipse cx='70' cy='17' rx='5' ry='3.5' fill='%230f2629'/%3E%3Cpath d='M38 14 L28 10 M82 14 L92 10' stroke='%23f2c14e' stroke-width='1.8'/%3E%3C/svg%3E")}
+  .k-laugh{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 38'%3E%3Ccircle cx='60' cy='19' r='15' fill='none' stroke='%23f2c14e' stroke-width='2'/%3E%3Cpath d='M52 15 Q54 12 56 15 M64 15 Q66 12 68 15' stroke='%23f2c14e' stroke-width='2' fill='none'/%3E%3Cpath d='M51 22 Q60 31 69 22' stroke='%23ff7a59' stroke-width='2.2' fill='none'/%3E%3C/svg%3E")}
+  .k-thread{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 38'%3E%3Cpath d='M30 8 Q50 30 60 12 Q70 -2 90 22' fill='none' stroke='%234fc3b4' stroke-width='2'/%3E%3Ccircle cx='30' cy='8' r='3' fill='%23ff7a59'/%3E%3Cpath d='M84 26 L96 14 M84 14 L96 26' stroke='%23ff7a59' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E")}
+  .k-train{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 38'%3E%3Crect x='38' y='8' width='44' height='20' rx='4' fill='none' stroke='%234fc3b4' stroke-width='2'/%3E%3Crect x='43' y='12' width='9' height='7' fill='%23f2c14e'/%3E%3Crect x='56' y='12' width='9' height='7' fill='%23f2c14e' opacity='.5'/%3E%3Crect x='69' y='12' width='9' height='7' fill='%23f2c14e'/%3E%3Ccircle cx='48' cy='31' r='3' fill='%23ff7a59'/%3E%3Ccircle cx='72' cy='31' r='3' fill='%23ff7a59'/%3E%3C/svg%3E")}
+  .k-umbrella{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 38'%3E%3Cpath d='M38 18 Q60 -4 82 18 Z' fill='%23ff7a59'/%3E%3Cpath d='M60 18 L60 31 Q60 35 56 35 Q53 35 53 32' fill='none' stroke='%23f2c14e' stroke-width='2'/%3E%3Cpath d='M34 8 L32 12 M90 6 L88 10 M28 18 L26 22' stroke='%234fc3b4' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E")}
+
+  /* poem */
+  .poem{margin-top:3.5rem;padding:2.4rem clamp(1.1rem,5vw,2.6rem) 2rem;
+    background:var(--card);border:1px solid var(--line);border-radius:22px;position:relative;overflow:hidden}
+  .poem::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;
+    background:linear-gradient(90deg,#ff7a59 0 25%,#f2c14e 25% 50%,#4fc3b4 50% 75%,#e86a92 75%)}
+  .poem::after{content:"";position:absolute;right:16px;top:14px;width:34px;height:14px;border-radius:14px 14px 18px 18px;
+    background:radial-gradient(circle at 30% 50%,var(--bg2) 3px,transparent 3.5px),radial-gradient(circle at 70% 50%,var(--bg2) 3px,transparent 3.5px),var(--rose);opacity:.85;pointer-events:none;transition:transform .6s}
+  .poem:hover::after{transform:translateY(-6px) rotate(-10deg)}
+  .p-head{text-align:center;margin-bottom:2rem}
+  .p-head .label{font-family:'Hind Siliguri',sans-serif;font-size:.82rem;color:var(--ink-soft)}
+  .p-head h3{font-family:'Tiro Bangla',serif;font-weight:400;font-size:clamp(1.9rem,7vw,2.6rem);color:var(--ink);margin:.3rem 0 .4rem;line-height:1.35}
+  .p-head .meta{font-family:'Hind Siliguri',sans-serif;font-size:.86rem;color:var(--lilac)}
+  .p-body{font-size:var(--fs);max-width:32em;margin:0 auto}
+  .stanza{margin:0 0 1.6em;line-height:2.05}
+  .stanza:last-child{margin-bottom:0}
+  .p-foot{display:flex;flex-direction:column;align-items:center;gap:1rem;margin-top:2.4rem;padding-top:1.6rem;border-top:1px dashed var(--line)}
+  .copy-btn{
+    font-family:'Hind Siliguri',sans-serif;font-size:.88rem;background:var(--rose-soft);color:var(--rose);
+    border:1px solid color-mix(in srgb,var(--rose) 40%,transparent);
+    border-radius:999px;padding:.4rem 1.1rem;cursor:pointer;transition:.25s;
+  }
+  .copy-btn:hover{background:var(--rose);color:var(--bg)}
+  .next{font-family:'Hind Siliguri',sans-serif;font-size:.92rem;color:var(--rose);text-decoration:none}
+
+  /* poet bio */
+  .author-card{
+    margin-top:6rem;background:var(--card);border:1px solid var(--line);border-radius:18px;
+    padding:1.8rem 1.6rem;text-align:center;font-size:calc(var(--fs) * .9);
+  }
+  .author-card .k-label{margin-bottom:.4rem}
+  .author-card h3{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.5rem;color:var(--rose);margin-bottom:.6rem}
+  footer{text-align:center;padding:4rem 1rem 3rem;font-family:'Hind Siliguri',sans-serif;font-size:.88rem;color:var(--ink-soft);position:relative;z-index:1}
+  footer a{color:var(--rose);text-decoration:none}
+
+  .toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,30px);opacity:0;
+    background:var(--rose);color:#1b0d08;font-family:'Hind Siliguri',sans-serif;
+    padding:.6rem 1.3rem;border-radius:999px;transition:.35s;z-index:99;pointer-events:none}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{position:fixed;right:1rem;bottom:1rem;width:2.6rem;height:2.6rem;border-radius:50%;
+    background:var(--card);border:1px solid var(--line);color:var(--rose);
+    display:flex;align-items:center;justify-content:center;text-decoration:none;
+    opacity:0;pointer-events:none;transition:.3s;z-index:40}
+  .to-top.on{opacity:1;pointer-events:auto}
+
+  #confetti{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+
+  /* scroll reveal: stanzas turn over like cards being flipped face-up */
+  .js .reveal{opacity:0;transform:perspective(700px) rotateX(-55deg) translateY(16px);transform-origin:top center;transition:opacity .7s ease,transform .9s cubic-bezier(.2,.8,.2,1.1)}
+  .js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .js .reveal,.js .cover .genre,.js .cover h1 .w,.js .cover .whisper,.js .cover .author{opacity:1;filter:none;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="home" href="https://akhisliterary-haven.github.io/akhis-lekhaghor/">← <span>আঁখির লেখালয়</span></a>
+  <div class="controls">
+    <span class="lbl">লেখার আকার</span>
+    <button id="fsDown" aria-label="লেখা ছোট করুন">অ−</button>
+    <button id="fsReset" aria-label="লেখা আগের মাপে">অ</button>
+    <button id="fsUp" aria-label="লেখা বড় করুন">অ+</button>
+    <button id="theme" aria-label="রং বদলান">☀</button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<section class="cover">
+  <svg class="scene" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="bgG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="bgA"/><stop offset=".6" class="bgB"/><stop offset="1" class="bgC"/></linearGradient>
+      <radialGradient id="faceGlow"><stop offset="0" stop-color="#ffd9a0" stop-opacity=".55"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="1200" height="900" fill="url(#bgG)"/>
+    <g class="bob b2"><g class="mk m3" ><path d="M270.0 149.0 Q330 107.0 390.0 149.0 Q394.0 203.0 354.0 212.0 Q339.6 212.0 330 188.0 Q320.4 212.0 306.0 212.0 Q266.0 203.0 270.0 149.0Z"/><ellipse class="eye" cx="304.8" cy="170" rx="12.0" ry="10.200000000000001"/><ellipse class="eye" cx="355.2" cy="170" rx="12.0" ry="10.200000000000001"/></g></g><g class="bob b3"><g class="mk m2" ><path d="M422.5 93.375 Q470 60.125 517.5 93.375 Q521.5 136.125 489.0 143.25 Q477.6 143.25 470 124.25 Q462.4 143.25 451.0 143.25 Q418.5 136.125 422.5 93.375Z"/><ellipse class="eye" cx="450.05" cy="110" rx="9.5" ry="8.075000000000001"/><ellipse class="eye" cx="489.95" cy="110" rx="9.5" ry="8.075000000000001"/></g></g><g class="bob b2"><g class="mk m4" ><path d="M707.5 101.625 Q760 64.875 812.5 101.625 Q816.5 148.875 781.0 156.75 Q768.4 156.75 760 135.75 Q751.6 156.75 739.0 156.75 Q703.5 148.875 707.5 101.625Z"/><ellipse class="eye" cx="737.95" cy="120" rx="10.5" ry="8.925"/><ellipse class="eye" cx="782.05" cy="120" rx="10.5" ry="8.925"/></g></g><g class="bob b3"><g class="mk m5" ><path d="M820.0 179.0 Q880 137.0 940.0 179.0 Q944.0 233.0 904.0 242.0 Q889.6 242.0 880 218.0 Q870.4 242.0 856.0 242.0 Q816.0 233.0 820.0 179.0Z"/><ellipse class="eye" cx="854.8" cy="200" rx="12.0" ry="10.200000000000001"/><ellipse class="eye" cx="905.2" cy="200" rx="12.0" ry="10.200000000000001"/></g></g><g class="bob "><g class="mk m6" ><path d="M197.5 311.625 Q250 274.875 302.5 311.625 Q306.5 358.875 271.0 366.75 Q258.4 366.75 250 345.75 Q241.6 366.75 229.0 366.75 Q193.5 358.875 197.5 311.625Z"/><ellipse class="eye" cx="227.95" cy="330" rx="10.5" ry="8.925"/><ellipse class="eye" cx="272.05" cy="330" rx="10.5" ry="8.925"/></g></g><g class="bob "><g class="mk m2" ><path d="M900.0 332.5 Q950 297.5 1000.0 332.5 Q1004.0 377.5 970.0 385.0 Q958.0 385.0 950 365.0 Q942.0 385.0 930.0 385.0 Q896.0 377.5 900.0 332.5Z"/><ellipse class="eye" cx="929.0" cy="350" rx="10.0" ry="8.5"/><ellipse class="eye" cx="971.0" cy="350" rx="10.0" ry="8.5"/></g></g><g class="bob b3"><g class="mk m4" ><path d="M335.0 454.25 Q380 422.75 425.0 454.25 Q429.0 494.75 398.0 501.5 Q387.2 501.5 380 483.5 Q372.8 501.5 362.0 501.5 Q331.0 494.75 335.0 454.25Z"/><ellipse class="eye" cx="361.1" cy="470" rx="9.0" ry="7.65"/><ellipse class="eye" cx="398.9" cy="470" rx="9.0" ry="7.65"/></g></g><g class="bob b2"><g class="mk m3" ><path d="M782.5 453.375 Q830 420.125 877.5 453.375 Q881.5 496.125 849.0 503.25 Q837.6 503.25 830 484.25 Q822.4 503.25 811.0 503.25 Q778.5 496.125 782.5 453.375Z"/><ellipse class="eye" cx="810.05" cy="470" rx="9.5" ry="8.075000000000001"/><ellipse class="eye" cx="849.95" cy="470" rx="9.5" ry="8.075000000000001"/></g></g>
+    <circle class="glowF" cx="600" cy="330" r="170"/>
+    <circle class="face" cx="600" cy="330" r="82"/>
+    <path class="face-line" d="M568 320 Q575 312 582 320 M618 320 Q625 312 632 320"/>
+    <path class="face-line" d="M572 352 Q600 378 628 352"/>
+    <circle cx="560" cy="345" r="9" fill="#ff9d84" opacity=".55"/><circle cx="640" cy="345" r="9" fill="#ff9d84" opacity=".55"/>
+    <g class="lift">
+      <line class="string" x1="500" y1="320" x2="460" y2="300"/><line class="string" x1="700" y1="320" x2="740" y2="300"/>
+      <g class="mk m1" ><path d="M495.0 293.25 Q600 219.75 705.0 293.25 Q709.0 387.75 642.0 403.5 Q616.8 403.5 600 361.5 Q583.2 403.5 558.0 403.5 Q491.0 387.75 495.0 293.25Z"/><ellipse class="eye" cx="555.9" cy="330" rx="21.0" ry="17.85"/><ellipse class="eye" cx="644.1" cy="330" rx="21.0" ry="17.85"/></g>
+    </g>
+  </svg>
+
+  <div class="cover-content">
+    <div class="genre">কবিতার বই</div>
+    <h1><span class="w">বন্ধু</span> <span class="w">নামের</span> <span class="w">মুখোশ</span></h1>
+    <p class="whisper">মুখোশ খুলে গেলে যারা থেকে যায়, তাদের জন্য</p>
+    <div class="author">নুরজাহান আঁখি</div>
+  </div>
+  <a class="scroll-hint" href="#toc">↓ সূচিপত্র</a>
+</section>
+
+<main class="wrap">
+
+  <div class="intro reveal">
+    ক্লাস টুর খাতায় তিনবার লেখা শব্দটা — বন্ধু। বড় হতে হতে দেখা গেল, এই একটা শব্দ অনেক রকম মুখ পরে আসে: মিষ্টি মুখের মিথ্যুক, দরকারের অতিথি, চুপিচুপি হিংসুটে, গল্পের ফেরিওয়ালা, পিঠের ছুরি।<br><br>
+    এই বই সেই মুখোশগুলোর ছবি — কারো নাম ছাড়া। আর একটা পাতায় নিজের মুখোশটাও খোলা আছে। শেষে আছে তারা, যাদের মুখে কোনো মুখোশ নেই।
+  </div>
+
+  <h2 class="section-title" id="toc">সূচিপত্র</h2>
+  <ul class="toc">
+    <li class="toc-k"><span>খণ্ড এক</span><b>বন্ধু শব্দটা</b></li>
+    <li><a href="#p1"><span class="num">১</span><span class="t"><b>বন্ধু শব্দটা</b><small class="rt" data-for="p1"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p2"><span class="num">২</span><span class="t"><b>মিষ্টি মুখের মিথ্যে</b><small class="rt" data-for="p2"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p3"><span class="num">৩</span><span class="t"><b>দরকারের বন্ধু</b><small class="rt" data-for="p3"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p4"><span class="num">৪</span><span class="t"><b>হিংসার চোখ</b><small class="rt" data-for="p4"></small></span><span class="arr">→</span></a></li>
+    <li class="toc-k"><span>খণ্ড দুই</span><b>হাসির আড়ালে</b></li>
+    <li><a href="#p5"><span class="num">৫</span><span class="t"><b>আসরের ভাঁড়</b><small class="rt" data-for="p5"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p6"><span class="num">৬</span><span class="t"><b>হঠাৎ উধাও</b><small class="rt" data-for="p6"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p7"><span class="num">৭</span><span class="t"><b>চুপিচুপি শত্রু</b><small class="rt" data-for="p7"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p8"><span class="num">৮</span><span class="t"><b>গল্পের ফেরিওয়ালা</b><small class="rt" data-for="p8"></small></span><span class="arr">→</span></a></li>
+    <li class="toc-k"><span>খণ্ড তিন</span><b>ছুরি আর সুতো</b></li>
+    <li><a href="#p9"><span class="num">৯</span><span class="t"><b>যে হাত পিঠে ছুরি দিল</b><small class="rt" data-for="p9"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p10"><span class="num">১০</span><span class="t"><b>সুতো টানে যে</b><small class="rt" data-for="p10"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p11"><span class="num">১১</span><span class="t"><b>দুই মুখের মানুষ</b><small class="rt" data-for="p11"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p12"><span class="num">১২</span><span class="t"><b>ঝামেলার চুম্বক</b><small class="rt" data-for="p12"></small></span><span class="arr">→</span></a></li>
+    <li class="toc-k"><span>খণ্ড চার</span><b>কিছুদিনের অতিথি</b></li>
+    <li><a href="#p13"><span class="num">১৩</span><span class="t"><b>কিছুদিনের বন্ধু</b><small class="rt" data-for="p13"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p14"><span class="num">১৪</span><span class="t"><b>হাজার বন্ধুর তালিকা</b><small class="rt" data-for="p14"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p15"><span class="num">১৫</span><span class="t"><b>আমিও কি কারো মুখোশ ছিলাম?</b><small class="rt" data-for="p15"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p16"><span class="num">১৬</span><span class="t"><b>বন্ধুত্বের ছাঁটাই</b><small class="rt" data-for="p16"></small></span><span class="arr">→</span></a></li>
+    <li class="toc-k"><span>খণ্ড পাঁচ</span><b>যারা থেকে যায়</b></li>
+    <li><a href="#p17"><span class="num">১৭</span><span class="t"><b>পাশে দাঁড়ানো মানুষ</b><small class="rt" data-for="p17"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p18"><span class="num">১৮</span><span class="t"><b>যে বন্ধু সত্যি কথা বলে</b><small class="rt" data-for="p18"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p19"><span class="num">১৯</span><span class="t"><b>বিশ্বস্ত একজন</b><small class="rt" data-for="p19"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#p20"><span class="num">২০</span><span class="t"><b>মুখোশ খোলার পরে</b><small class="rt" data-for="p20"></small></span><span class="arr">→</span></a></li>
+  </ul>
+
+  <div class="khanda" id="k1">
+    <div class="k-icon k-mask" aria-hidden="true"></div>
+    <div class="k-label">খণ্ড এক</div>
+    <h2>বন্ধু শব্দটা</h2>
+  </div>
+
+  <article class="poem" id="p1">
+    <div class="p-head">
+      <div class="label">কবিতা ১</div>
+      <h3>বন্ধু শব্দটা</h3>
+      <div class="meta"><span class="rt" data-for="p1"></span></div>
+    </div>
+    <div class="p-body" id="p1-body">
+      <p class="stanza">ক্লাস টুতে প্রথম শিখেছিলাম শব্দটা।<br>
+বাংলা বইয়ের একটা পাতায়<br>
+দুটো ছেলেমেয়ে হাত ধরে হাঁটছে,<br>
+নিচে বড় বড় অক্ষরে লেখা — "বন্ধু"।<br>
+আপা বোর্ডে লিখলেন, আমরা খাতায় তুললাম,<br>
+তিনবার করে, সুন্দর হাতের লেখায়।<br>
+তারপর তিনি জিজ্ঞেস করলেন,<br>
+"তোমাদের বন্ধু কে?"<br>
+সবাই হাত তুলে একজন আরেকজনকে দেখাল।<br>
+আমিও পাশের মেয়েটাকে দেখালাম,<br>
+যার নাম তখনো ঠিকমতো জানতাম না।</p>
+      <p class="stanza">তখন বন্ধু হওয়া খুব সহজ ছিল।<br>
+একটা পেন্সিল ধার দিলেই বন্ধু,<br>
+টিফিনের অর্ধেক পরোটা দিলেই বন্ধু,<br>
+একসাথে স্কুলের গেট পর্যন্ত হাঁটলেই বন্ধু।<br>
+ঝগড়া হতো সকালে, মিটে যেত দুপুরে।<br>
+আঙুলে আঙুল ঠেকিয়ে "আড়ি" দিতাম,<br>
+আবার কড়ে আঙুল জড়িয়ে "ভাব" করতাম।<br>
+কেউ কাউকে নিয়ে হিসাব করত না,<br>
+কেউ কারো কাছ থেকে কিছু চাইত না,<br>
+শুধু পাশে বসার একটা জায়গা ছাড়া।</p>
+      <p class="stanza">বড় হতে হতে শব্দটা ভারী হয়ে গেল।<br>
+কলেজে উঠে দেখলাম, বন্ধুর অনেক রকম।<br>
+কেউ নোট নেওয়ার জন্য বন্ধু,<br>
+কেউ ক্যান্টিনে টেবিল ভরানোর জন্য বন্ধু,<br>
+কেউ শুধু ছবিতে দাঁড়ানোর জন্য বন্ধু।<br>
+অফিসে এসে আরও জটিল —<br>
+সহকর্মী বন্ধু, প্রতিযোগী বন্ধু,<br>
+লাঞ্চের সময় হাসে, মিটিংয়ে চুপ থাকে,<br>
+প্রমোশনের দিনে হঠাৎ অচেনা হয়ে যায়।<br>
+শব্দটা একই আছে,<br>
+শুধু তার নিচে লুকানো মুখগুলো বদলে গেছে।</p>
+      <p class="stanza">আমি এখন বুঝি, "বন্ধু" শব্দটা আসলে একটা মুখোশ।<br>
+খুব সুন্দর, খুব উজ্জ্বল একটা মুখোশ,<br>
+যেটা যে কেউ পরতে পারে।<br>
+কেউ পরে সত্যিই ভালোবেসে,<br>
+কেউ পরে দরকারে,<br>
+কেউ পরে ভেতরের হিংসা ঢাকতে।<br>
+বাইরে থেকে সবাইকে একই রকম লাগে —<br>
+একই হাসি, একই "কিরে, কেমন আছিস?"<br>
+একই জন্মদিনের শুভেচ্ছা,<br>
+একই কমেন্ট, একই লাভ রিঅ্যাক্ট।</p>
+      <p class="stanza">মুখোশ চেনার কোনো বই নেই।<br>
+কেউ শেখায় না কোন হাসিটা আসল,<br>
+কোন জড়িয়ে ধরাটা সত্যি।<br>
+শিখতে হয় ঠকে ঠকে।<br>
+একটা গোপন কথা ফাঁস হয়ে গেলে,<br>
+একটা ধার আর ফেরত না এলে,<br>
+একটা কঠিন দিনে ফোন বন্ধ পেলে —<br>
+তখন মুখোশের কোণাটা একটু সরে যায়,<br>
+আর ভেতরের মুখটা এক ঝলক দেখা যায়।<br>
+প্রতিটা ঝলক একটা শিক্ষা,<br>
+প্রতিটা শিক্ষা একটা ছোট্ট দাগ।</p>
+      <p class="stanza">তবু আমি শব্দটাকে ঘৃণা করি না।<br>
+কারণ মুখোশের ভিড়ে<br>
+কিছু সত্যিকারের মুখও আছে।<br>
+যারা ক্লাস টুর সেই পাশের মেয়েটার মতো —<br>
+কিছু না চেয়ে পাশে বসে,<br>
+টিফিন ভাগ করে, আড়ির পরে ভাব করে।<br>
+তারা সংখ্যায় খুব কম।<br>
+হাতের আঙুলে গোনা যায়,<br>
+হয়তো এক হাতেই।<br>
+কিন্তু তাদের জন্যই শব্দটা এখনো বেঁচে আছে।</p>
+      <p class="stanza">এই বই সেই মুখোশগুলোর গল্প।<br>
+কারো নাম নেব না,<br>
+কাউকে আঙুল তুলে দেখাব না।<br>
+শুধু চেহারাগুলো আঁকব —<br>
+হাসিমুখের মিথ্যুক, দরকারের অতিথি,<br>
+চুপিচুপি হিংসুটে, গল্পের ফেরিওয়ালা।<br>
+হয়তো পড়তে পড়তে তুমি কাউকে চিনে ফেলবে।<br>
+হয়তো কোনো পাতায় নিজেকেও দেখবে —<br>
+আমিও দেখেছি, লিখতে লিখতে।<br>
+আর শেষ পাতায় থাকবে তারা,<br>
+যাদের মুখে কোনো মুখোশ নেই।</p>
+      <p class="stanza">তাই শুরু করি সেই পুরনো খাতা থেকে,<br>
+যেখানে তিনবার লেখা আছে — বন্ধু, বন্ধু, বন্ধু।<br>
+একটা শিশুর কাঁচা হাতের অক্ষর,<br>
+একটু বাঁকা, একটু মোটা,<br>
+কিন্তু পুরোপুরি বিশ্বাসে লেখা।<br>
+সেই বিশ্বাসটা আজ অনেক বার ভেঙেছে।<br>
+তবু পুরোপুরি মরেনি।<br>
+এই কবিতাগুলো সেই ভাঙা বিশ্বাসের টুকরো দিয়ে গড়া —<br>
+আর সেই না-মরা আশার দিকে তাকিয়ে লেখা।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p1">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p2">পরের কবিতা: মিষ্টি মুখের মিথ্যে →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p2">
+    <div class="p-head">
+      <div class="label">কবিতা ২</div>
+      <h3>মিষ্টি মুখের মিথ্যে</h3>
+      <div class="meta"><span class="rt" data-for="p2"></span></div>
+    </div>
+    <div class="p-body" id="p2-body">
+      <p class="stanza">সে সবার আগে আমার পোস্টে কমেন্ট করে।<br>
+"মাশাআল্লাহ, কী সুন্দর লাগছে!"<br>
+সাথে তিনটা লাল হৃদয়, দুটো তারা।<br>
+দেখা হলে জড়িয়ে ধরে, গালে গাল ছোঁয়ায়,<br>
+বলে, "তোকে কত মিস করি জানিস?"<br>
+তার গলায় এত মধু<br>
+যে প্রথম প্রথম আমি গলে যেতাম।<br>
+ভাবতাম, এমন বন্ধু পাওয়া ভাগ্যের ব্যাপার।<br>
+কেউ একজন আছে, যে আমাকে<br>
+এত খোলা মনে ভালোবাসে।</p>
+      <p class="stanza">তারপর একদিন এক বান্ধবীর বিয়েতে<br>
+আমি একটু দেরিতে পৌঁছালাম।<br>
+পর্দার ওপাশ থেকে তার গলা শুনলাম —<br>
+সেই একই মধুমাখা গলা।<br>
+বলছিল, "ওর জামাটা দেখেছিস? কী বাজে রুচি!<br>
+আর এত সাজে কেন, কাকে দেখাতে চায়?"<br>
+বাকিরা হাসছিল।<br>
+আমি পর্দার এপাশে দাঁড়িয়ে<br>
+বুঝতে পারছিলাম না, কী করব।<br>
+জামাটা আমার ছিল।<br>
+সেই জামাটা, যেটার ছবিতে সে লিখেছিল,<br>
+"উফ, পরী লাগছে!"</p>
+      <p class="stanza">আমি পর্দা সরিয়ে ঢুকলাম।<br>
+সে আমাকে দেখে এক সেকেন্ডও থামল না।<br>
+চেহারায় কোনো লজ্জা নেই, কোনো অস্বস্তি নেই।<br>
+দৌড়ে এসে জড়িয়ে ধরল,<br>
+"আরে, তুই এসেছিস! জামাটা কী সুন্দর!"<br>
+সেই মুহূর্তে আমি তার দক্ষতায় মুগ্ধ হয়েছিলাম,<br>
+সত্যি বলছি।<br>
+এত দ্রুত মুখ বদলাতে পারে যে মানুষ,<br>
+সে নিশ্চয়ই অনেক বছর ধরে অনুশীলন করেছে।<br>
+আয়নার সামনে, রাতের পর রাত,<br>
+হাসিটাকে নিখুঁত করেছে।</p>
+      <p class="stanza">মিষ্টি মিথ্যুকেরা সবচেয়ে বিপজ্জনক।<br>
+কারণ তারা কখনো তোমার সামনে আঘাত করে না।<br>
+তারা তোমার জন্য চিনির একটা দেয়াল তৈরি করে,<br>
+আর সেই দেয়ালের পেছনে<br>
+ধীরে ধীরে তোমার নামে বিষ মেশায়।<br>
+তুমি কিছুই টের পাও না।<br>
+তুমি ভাবো, সবাই তোমাকে পছন্দ করে,<br>
+কারণ সে তো সবসময় বলে,<br>
+"সবাই তোর কথা খুব ভালো বলে।"<br>
+অথচ সেই "সবাই" তোমার সম্পর্কে যা জানে,<br>
+তা সে-ই তাদের শিখিয়েছে।</p>
+      <p class="stanza">আমি তাকে কিছু বলিনি।<br>
+ঝগড়া করিনি, অভিযোগ করিনি।<br>
+কী লাভ?<br>
+সে হাসবে, বলবে, "আরে, তুই ভুল শুনেছিস!<br>
+আমি তো অন্য কারো কথা বলছিলাম।"<br>
+আর আমি জানি, সে এত বিশ্বাসযোগ্যভাবে বলবে<br>
+যে আমার নিজেরই সন্দেহ হবে,<br>
+হয়তো সত্যিই ভুল শুনেছি।<br>
+মিষ্টি মিথ্যুকের সাথে তর্কে জেতা যায় না।<br>
+শুধু চুপচাপ সরে আসা যায়।</p>
+      <p class="stanza">তাই এখন আমি তার কমেন্টের উত্তর দিই<br>
+একটা ছোট্ট "ধন্যবাদ" দিয়ে।<br>
+দেখা হলে হাসি, জড়িয়ে ধরতে দিই,<br>
+কিন্তু কোনো কথা বলি না।<br>
+আমার জীবনের কোনো খবর তার কাছে পৌঁছায় না,<br>
+কোনো দুঃখ, কোনো স্বপ্ন, কোনো ভয়।<br>
+সে হয়তো টেরও পায়নি,<br>
+কারণ সে আমার কাছে কখনো কথা শুনতে আসেনি।<br>
+সে আসত শুধু কথা নিয়ে যেতে,<br>
+অন্য কারো কানে ঢালার জন্য।</p>
+      <p class="stanza">একটা জিনিস শিখেছি তার কাছ থেকে।<br>
+মানুষের কথা না, মানুষের কাজ দেখতে হয়।<br>
+কে কত সুন্দর করে প্রশংসা করে, সেটা না —<br>
+কে তোমার অনুপস্থিতিতে<br>
+তোমার পক্ষে দাঁড়ায়, সেটা।<br>
+মিষ্টি কথা বাতাসে মিশে যায়।<br>
+কিন্তু পর্দার ওপাশে বলা কথা<br>
+একদিন না একদিন ঠিকই<br>
+পর্দা পেরিয়ে চলে আসে।</p>
+      <p class="stanza">আর হ্যাঁ, সেই জামাটা আমি এখনো পরি।<br>
+প্রায়ই পরি।<br>
+প্রতিবার আয়নায় দেখে মনে মনে হাসি।<br>
+জামাটা সুন্দর, আমি জানি।<br>
+কারো মিষ্টি মুখের মিথ্যে প্রশংসা<br>
+বা পর্দার আড়ালের তিক্ত কথা —<br>
+কোনোটাই তার রং বদলাতে পারেনি।<br>
+আমিও পারব না বদলাতে দিতে<br>
+নিজের রং, কারো মুখের কথায়।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p2">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p3">পরের কবিতা: দরকারের বন্ধু →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p3">
+    <div class="p-head">
+      <div class="label">কবিতা ৩</div>
+      <h3>দরকারের বন্ধু</h3>
+      <div class="meta"><span class="rt" data-for="p3"></span></div>
+    </div>
+    <div class="p-body" id="p3-body">
+      <p class="stanza">ওর ফোন এলেই আমি বুঝে যাই,<br>
+কিছু একটা লাগবে।<br>
+নইলে ফোন আসে না।<br>
+মাসের পর মাস চুপ, কোনো খবর নেই,<br>
+আমার জন্মদিনে একটা মেসেজও না।<br>
+তারপর হঠাৎ এক সন্ধ্যায় স্ক্রিনে ওর নাম,<br>
+আর গলায় সেই চেনা উচ্ছ্বাস —<br>
+"দোস্ত! কতদিন কথা হয় না!<br>
+কেমন আছিস? আসলে একটা ছোট্ট কাজ ছিল..."<br>
+ছোট্ট কাজটা কখনো ছোট হয় না।</p>
+      <p class="stanza">প্রথমবার চেয়েছিল আমার নোটখাতা,<br>
+পরীক্ষার আগের রাতে।<br>
+আমি দিয়েছিলাম, সাথে নিজের হাতে বানানো<br>
+গুরুত্বপূর্ণ প্রশ্নের তালিকা।<br>
+সে ভালো রেজাল্ট করেছিল, আমার চেয়েও ভালো।<br>
+খাতাটা ফেরত দিয়েছিল তিন মাস পর,<br>
+কয়েকটা পাতা ছেঁড়া, কভারে চায়ের দাগ।<br>
+একটা "থ্যাংকস"ও বলেনি।<br>
+আমি ভেবেছিলাম, ব্যস্ত ছিল হয়তো,<br>
+বন্ধুর মধ্যে এসব হিসাব করতে নেই।</p>
+      <p class="stanza">তারপর টাকা।<br>
+"পাঁচ হাজার দে, সামনের মাসে দিয়ে দেব।"<br>
+সামনের মাস এলো, গেল, আরও অনেক মাস।<br>
+আমি একবার মনে করিয়ে দিতেই<br>
+সে এমনভাবে তাকাল, যেন আমি অপমান করেছি।<br>
+"এত সামান্য টাকার জন্য তুই এভাবে বলছিস?<br>
+আমি কি পালিয়ে যাচ্ছি নাকি?"<br>
+আমি চুপ হয়ে গেলাম।<br>
+সেই টাকা আজও আসেনি।<br>
+সামান্য টাকা, সত্যিই।<br>
+কিন্তু সামান্য টাকাটা না, সামান্য সম্মানটুকু<br>
+আমার কাছে অনেক দামি ছিল।</p>
+      <p class="stanza">তারপর চাকরি।<br>
+"তোর অফিসে একটা পোস্ট খালি আছে শুনলাম।<br>
+তোর বসকে একটু বলে দিবি আমার কথা?"<br>
+আমি বললাম, সুপারিশ করলাম।<br>
+সে চাকরিটা পেল।<br>
+আর প্রথম মাসেই অফিসের সবাইকে বলে বেড়াল<br>
+সে নিজের যোগ্যতায় এসেছে,<br>
+আমার সাথে তার পরিচয় নাকি খুবই হালকা।<br>
+ক্যান্টিনে দেখা হলে মাথা নাড়ত,<br>
+যেন আমি দূরের কোনো আত্মীয়,<br>
+যার নাম ঠিক মনে পড়ছে না।</p>
+      <p class="stanza">দরকারের বন্ধুরা একটা অদ্ভুত প্রাণী।<br>
+তারা তোমাকে দেখে না, দেখে তোমার হাতে কী আছে।<br>
+তোমার নোট, তোমার টাকা,<br>
+তোমার পরিচিতি, তোমার গাড়ি, তোমার বাসা।<br>
+তুমি যতক্ষণ কাজে লাগো, তারা আছে।<br>
+যেদিন তোমার হাত খালি হয়,<br>
+সেদিন তারা অন্য কোনো ভরা হাতের খোঁজে চলে যায়,<br>
+একটা পাখির মতো,<br>
+যে এক গাছের ফল শেষ হলে<br>
+পরের গাছে গিয়ে বসে।</p>
+      <p class="stanza">একদিন আমার খুব খারাপ সময় এলো।<br>
+চাকরি গেল, অসুখ হলো, টাকার টানাটানি।<br>
+আমি ভাবলাম, ওকে একটা ফোন করি।<br>
+এত বছর এত কিছু দিয়েছি,<br>
+আজ শুধু একটু কথা বলার জন্য একজন দরকার।<br>
+ফোন বাজল, বাজল, কেউ ধরল না।<br>
+একটা মেসেজ পাঠালাম —<br>
+"একটু কথা বলা যাবে?"<br>
+নীল টিক দুটো জ্বলে উঠল।<br>
+উত্তর এলো না।<br>
+সেদিন আমি বুঝলাম, আমাদের বন্ধুত্বটা<br>
+সবসময় একমুখী রাস্তা ছিল।</p>
+      <p class="stanza">এখন ওর ফোন এলে আমি ধরি।<br>
+শুনি, কী লাগবে।<br>
+তারপর খুব শান্ত গলায় বলি,<br>
+"সরি দোস্ত, এবার পারব না।"<br>
+প্রথমবার বলতে গিয়ে বুক কেঁপেছিল,<br>
+মনে হয়েছিল আমি খারাপ মানুষ হয়ে যাচ্ছি।<br>
+এখন আর কাঁপে না।<br>
+"না" বলাটা খারাপ না।<br>
+"না" বলাটা নিজের দাম চেনা।<br>
+যে মানুষ শুধু নিতে আসে,<br>
+তাকে খালি হাতে ফেরানো কোনো অপরাধ না।</p>
+      <p class="stanza">আর আমি নিজেকে একটা প্রশ্ন করি মাঝে মাঝে —<br>
+আমি কি কারো দরকারের বন্ধু হয়েছি কখনো?<br>
+কাউকে শুধু কাজের সময় মনে করেছি?<br>
+উত্তরটা সবসময় আরামদায়ক না।<br>
+হয়তো করেছি, না জেনে।<br>
+তাই এখন চেষ্টা করি, মাঝে মাঝে<br>
+কোনো কারণ ছাড়া পুরনো বন্ধুদের ফোন করতে।<br>
+কিছু চাইতে না, শুধু জিজ্ঞেস করতে,<br>
+"কেমন আছিস?"<br>
+এই প্রশ্নটার কোনো শর্ত নেই।<br>
+আর শর্তহীন প্রশ্নই আসলে<br>
+বন্ধুত্বের সবচেয়ে সৎ পরীক্ষা।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p3">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p4">পরের কবিতা: হিংসার চোখ →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p4">
+    <div class="p-head">
+      <div class="label">কবিতা ৪</div>
+      <h3>হিংসার চোখ</h3>
+      <div class="meta"><span class="rt" data-for="p4"></span></div>
+    </div>
+    <div class="p-body" id="p4-body">
+      <p class="stanza">আমার সুখবরগুলো সে সবচেয়ে শেষে শোনে।<br>
+ইচ্ছা করে না, অভ্যাসে।<br>
+কারণ অনেকবার দেখেছি,<br>
+আমি যখন হাসিমুখে কোনো ভালো খবর দিই,<br>
+তার মুখের রংটা এক মুহূর্তের জন্য বদলে যায়।<br>
+খুব সূক্ষ্ম, খুব দ্রুত,<br>
+চোখের পলকের মতো।<br>
+তারপর সে হাসে, বলে, "বাহ, ভালো তো!"<br>
+কিন্তু সেই এক মুহূর্তের ছায়াটা<br>
+আমি দেখে ফেলি।<br>
+আর একবার দেখে ফেললে<br>
+সেটা আর না দেখা যায় না।</p>
+      <p class="stanza">প্রথম টের পেয়েছিলাম ক্লাস টেনে।<br>
+আমি বিতর্ক প্রতিযোগিতায় প্রথম হয়েছিলাম।<br>
+সে আমার সবচেয়ে কাছের বান্ধবী,<br>
+আমি সবার আগে তার কাছে দৌড়ে গিয়েছিলাম।<br>
+সে বলেছিল, "ও, বিচারকরা তো তোর আপার পরিচিত, তাই না?"<br>
+আমি কিছু বুঝিনি তখন।<br>
+ভেবেছিলাম মজা করছে।<br>
+অনেক বছর পর বুঝেছি,<br>
+সেটা মজা ছিল না।<br>
+সেটা ছিল একটা ছোট্ট কাঁটা,<br>
+আমার আনন্দের বেলুনে খুব আলতো করে ফোটানো।</p>
+      <p class="stanza">তারপর থেকে প্রতিটা সাফল্যে একই গল্প।<br>
+ভালো রেজাল্ট — "এবার প্রশ্ন সহজ ছিল।"<br>
+ভালো চাকরি — "আজকাল তো সবাই পায়।"<br>
+নতুন জামা — "দাম কত? এত খরচ করিস কেন?"<br>
+কবিতা ছাপা হলো — "ও, ওই ছোট পত্রিকাটা?"<br>
+প্রতিটা কথা আলাদা করে দেখলে কিছুই না।<br>
+খুব স্বাভাবিক, খুব নিরীহ।<br>
+কিন্তু একসাথে জড়ো করলে<br>
+একটা পাহাড় হয়ে যায় —<br>
+একটা ঠান্ডা, ধূসর পাহাড়,<br>
+যার নিচে আমার প্রতিটা ছোট্ট জয় চাপা পড়ে আছে।</p>
+      <p class="stanza">হিংসা একটা অদ্ভুত আগুন।<br>
+যে জ্বালায়, সে নিজেই পোড়ে সবচেয়ে বেশি।<br>
+আমি জানি, সে সুখী না।<br>
+তার নিজের জীবনে অনেক অপূর্ণতা,<br>
+অনেক না-পাওয়া, অনেক তুলনা।<br>
+হয়তো ছোটবেলা থেকে তাকে শুনতে হয়েছে,<br>
+"দেখ, অমুকের মেয়ে কত ভালো করেছে।"<br>
+হয়তো সে কখনো শেখেনি<br>
+অন্যের আলো দেখে নিজের প্রদীপ জ্বালাতে।<br>
+সে শুধু শিখেছে অন্যের আলো নিভিয়ে<br>
+নিজের অন্ধকার কম দেখাতে।</p>
+      <p class="stanza">আমার কষ্ট লাগে তার জন্য।<br>
+সত্যি বলছি, রাগের চেয়ে কষ্টটাই বেশি।<br>
+কিন্তু কষ্ট লাগা মানে নিজেকে বলি দেওয়া না।<br>
+আমি আর আমার আনন্দ তার হাতে তুলে দিই না,<br>
+যাতে সে সেটা নিয়ে খেলতে পারে।<br>
+আমার ভালো খবরগুলো এখন আমি প্রথমে বলি<br>
+তাদের, যাদের চোখে আমার সাফল্য দেখে<br>
+একটা সত্যিকারের আলো জ্বলে ওঠে।<br>
+যারা আমার চেয়েও বেশি খুশি হয়,<br>
+লাফিয়ে উঠে বলে, "আমি জানতাম তুই পারবি!"</p>
+      <p class="stanza">একদিন সে আমাকে জিজ্ঞেস করেছিল,<br>
+"তুই আজকাল আমাকে কিছু বলিস না কেন?<br>
+অন্যদের কাছ থেকে তোর খবর শুনি।"<br>
+গলায় অভিমান, চোখে অভিযোগ।<br>
+আমি একটু থেমে বলেছিলাম,<br>
+"তুই খুশি হবি কি না, বুঝতে পারি না।"<br>
+সে চুপ হয়ে গিয়েছিল।<br>
+অনেকক্ষণ।<br>
+তারপর খুব নিচু গলায় বলেছিল,<br>
+"হয়তো ঠিকই বলেছিস।"<br>
+সেটাই ছিল আমাদের সবচেয়ে সৎ কথোপকথন,<br>
+এত বছরের বন্ধুত্বে।</p>
+      <p class="stanza">আমি জানি না সে বদলাবে কি না।<br>
+মানুষ বদলায়, কখনো কখনো।<br>
+যদি বদলায়, আমি দরজা খোলা রাখব।<br>
+কিন্তু ততদিন আমি নিজের আনন্দের পাহারাদার।<br>
+আমার জয়গুলো ছোট হতে পারে,<br>
+একটা কবিতা, একটা প্রশংসা, একটা নতুন জামা —<br>
+কিন্তু ওগুলো আমার।<br>
+কারো হিংসার চোখ যেন সেগুলোকে<br>
+ধূসর করে দিতে না পারে।<br>
+আর আমি নিজের কাছে একটা প্রতিজ্ঞা করেছি —<br>
+অন্যের ভালো খবরে আমি সবসময়<br>
+প্রথম যে কথাটা বলব,<br>
+সেটা হবে, "অভিনন্দন!"<br>
+কোনো "কিন্তু" ছাড়া।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p4">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p5">পরের কবিতা: আসরের ভাঁড় →</a>
+    </div>
+  </article>
+
+  <div class="khanda" id="k2">
+    <div class="k-icon k-laugh" aria-hidden="true"></div>
+    <div class="k-label">খণ্ড দুই</div>
+    <h2>হাসির আড়ালে</h2>
+  </div>
+
+  <article class="poem" id="p5">
+    <div class="p-head">
+      <div class="label">কবিতা ৫</div>
+      <h3>আসরের ভাঁড়</h3>
+      <div class="meta"><span class="rt" data-for="p5"></span></div>
+    </div>
+    <div class="p-body" id="p5-body">
+      <p class="stanza">সে না থাকলে আড্ডা জমে না।<br>
+সবাই বলে, সবাই জানে।<br>
+ক্যান্টিনের টেবিলে, বিয়ের দাওয়াতে,<br>
+গ্রুপ ট্যুরের বাসে, ঈদের আড্ডায় —<br>
+সে-ই মধ্যমণি, তার চারপাশে হাসির ঢেউ।<br>
+একটার পর একটা কৌতুক,<br>
+অন্যের নকল, মজার ভঙ্গি,<br>
+সবাই হাসতে হাসতে পেট চেপে ধরে।<br>
+আমিও হাসতাম।<br>
+তারপর একদিন খেয়াল করলাম,<br>
+তার বেশির ভাগ কৌতুকের বিষয়<br>
+আমি।</p>
+      <p class="stanza">আমার উচ্চারণ নিয়ে মজা।<br>
+গ্রামের টান আছে একটু, ছোটবেলা থেকেই।<br>
+সে আমার গলা নকল করে কথা বলে,<br>
+সবাই হাসে, আমিও হাসি।<br>
+আমার জুতা নিয়ে মজা — "কোন জাদুঘর থেকে কিনলি?"<br>
+আমার রান্না নিয়ে মজা, আমার লম্বা চুল নিয়ে,<br>
+আমার চুপচাপ থাকা নিয়ে।<br>
+"ও তো মূর্তি, মাঝে মাঝে নিঃশ্বাস নেয়!"<br>
+প্রতিটা কথায় হাসির রোল।<br>
+আর আমি হাসি, কারণ না হাসলে<br>
+সবাই বলবে, "এত সিরিয়াস কেন? মজা বোঝে না!"</p>
+      <p class="stanza">ভাঁড়ের একটা ঢাল আছে।<br>
+সেটার নাম "মজা করছিলাম তো।"<br>
+তুমি কষ্ট পেলে সে অবাক হয়ে তাকায়,<br>
+যেন তুমি একটা শিশু, যে খেলা বোঝে না।<br>
+"আরে, এটা তো জোক!<br>
+এত সেনসিটিভ হলে চলবে?"<br>
+আর তখন দোষটা ঘুরে তোমার ঘাড়ে এসে পড়ে।<br>
+সে নিষ্ঠুর না, তুমি দুর্বল।<br>
+সে মজাদার, তুমি বেরসিক।<br>
+এই খেলায় তুমি কখনো জিততে পারো না,<br>
+কারণ নিয়মগুলো সে-ই বানিয়েছে।</p>
+      <p class="stanza">একদিন সবার সামনে সে এমন একটা কথা বলল,<br>
+যেটা আমি শুধু তাকেই বলেছিলাম,<br>
+অনেক বছর আগে, খুব বিশ্বাস করে —<br>
+আমার ছোটবেলার একটা লজ্জার গল্প।<br>
+সে সেটাকে একটা কৌতুক বানিয়ে ফেলল,<br>
+হাত-পা নেড়ে, গলা বদলে, অভিনয় করে।<br>
+সবাই হাসল, অনেকক্ষণ।<br>
+আমি হাসলাম না।<br>
+প্রথমবার, এত বছরে প্রথমবার,<br>
+আমি না হেসে চুপ করে বসে রইলাম।<br>
+আর অদ্ভুতভাবে, টেবিলের হাসিটা<br>
+আস্তে আস্তে থেমে গেল।</p>
+      <p class="stanza">সে তাকাল আমার দিকে।<br>
+"কী হলো? রাগ করলি নাকি?"<br>
+আমি খুব শান্ত গলায় বললাম,<br>
+"ওটা আমি তোকে বিশ্বাস করে বলেছিলাম।<br>
+হাসির জন্য না।"<br>
+টেবিলটা নিস্তব্ধ হয়ে গেল।<br>
+কেউ কিছু বলল না।<br>
+সে একটা অস্বস্তির হাসি দিয়ে<br>
+অন্য প্রসঙ্গে চলে গেল।<br>
+কিন্তু সেদিন থেকে তার কৌতুকগুলো<br>
+আর আমাকে লক্ষ্য করে আসে না।</p>
+      <p class="stanza">আমি হাসি ভালোবাসি।<br>
+সত্যিকারের হাসি, যেটা সবাইকে একসাথে বাঁধে।<br>
+যে বন্ধু নিজের বোকামি নিয়ে মজা করে,<br>
+যে পৃথিবীর অদ্ভুত জিনিস দেখিয়ে হাসায়,<br>
+যে একটা কঠিন দিনে এমন কিছু বলে<br>
+যাতে মন হালকা হয়ে যায় —<br>
+সেই মানুষগুলো সোনার মতো দামি।<br>
+কিন্তু যে হাসি অন্যের ক্ষত খুঁচিয়ে আসে,<br>
+সেটা হাসি না।<br>
+সেটা একটা ছুরি,<br>
+যেটার হাতলে শুধু রঙিন ফিতা বাঁধা।</p>
+      <p class="stanza">আমি জানি, অনেক ভাঁড়ের ভেতরে<br>
+একটা ভয় পাওয়া শিশু থাকে।<br>
+যে শিখেছে, অন্যকে নিয়ে হাসলে<br>
+কেউ তাকে নিয়ে হাসবে না।<br>
+যে নিজের দুর্বলতা লুকাতে<br>
+অন্যের দুর্বলতা মঞ্চে তোলে।<br>
+হয়তো তারও কোনো গল্প আছে,<br>
+যেটা সে কাউকে বলতে পারেনি।<br>
+আমি তাকে বুঝতে পারি।<br>
+কিন্তু বোঝা মানে মঞ্চে দাঁড়িয়ে থাকা না।<br>
+আমি তার কৌতুকের মঞ্চ থেকে নেমে এসেছি,<br>
+আর এবার বসেছি দর্শকের সারিতে নয় —<br>
+একদম বাইরে, খোলা বাতাসে।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p5">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p6">পরের কবিতা: হঠাৎ উধাও →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p6">
+    <div class="p-head">
+      <div class="label">কবিতা ৬</div>
+      <h3>হঠাৎ উধাও</h3>
+      <div class="meta"><span class="rt" data-for="p6"></span></div>
+    </div>
+    <div class="p-body" id="p6-body">
+      <p class="stanza">একদিন সকালে উঠে দেখি,<br>
+ও নেই।<br>
+না, মারা যায়নি, দেশ ছাড়েনি,<br>
+কোনো দুর্ঘটনাও ঘটেনি।<br>
+শুধু আমার জীবন থেকে উধাও হয়ে গেছে,<br>
+যেমন কুয়াশা উধাও হয় রোদ উঠলে।<br>
+আগের রাতেও আমাদের কথা হয়েছিল,<br>
+হাসাহাসি, পরের সপ্তাহে দেখা করার পরিকল্পনা।<br>
+তারপর থেকে আর কোনো উত্তর নেই।<br>
+মেসেজ যায়, পৌঁছায়, পড়া হয়।<br>
+উত্তর আসে না।</p>
+      <p class="stanza">প্রথম দিন ভাবলাম, ব্যস্ত।<br>
+দ্বিতীয় দিন ভাবলাম, অসুস্থ।<br>
+তৃতীয় দিন ভাবলাম, আমি কি কিছু ভুল বলেছি?<br>
+আমাদের শেষ কথোপকথনটা খুলে<br>
+বারবার পড়লাম, প্রতিটা শব্দ, প্রতিটা ইমোজি।<br>
+কোথাও কি একটা খোঁচা ছিল?<br>
+একটা ভুল বোঝার মতো বাক্য?<br>
+কিছু পেলাম না।<br>
+তবু মন মানল না।<br>
+নিজেই নিজের বিচারক হয়ে<br>
+সাত দিন ধরে একটা মামলা চালালাম,<br>
+যেটার অভিযোগ কী, সেটাই জানি না।</p>
+      <p class="stanza">চলে যাওয়ার অনেক রকম আছে।<br>
+কেউ ঝগড়া করে যায়, দরজা আছড়ে।<br>
+সেটা কষ্টের, কিন্তু অন্তত পরিষ্কার।<br>
+কেউ বলে যায়, "আমার আর ভালো লাগছে না।"<br>
+সেটা আরও কষ্টের, কিন্তু সৎ।<br>
+আর কেউ যায় কিছু না বলে,<br>
+একটা ফাঁকা চেয়ার রেখে,<br>
+একটা অসমাপ্ত বাক্য রেখে,<br>
+একটা প্রশ্ন রেখে, যার উত্তর কোনোদিন আসবে না।<br>
+এই শেষেরটাই সবচেয়ে নিষ্ঠুর।<br>
+কারণ এখানে কষ্টের সাথে মিশে থাকে<br>
+অনন্ত একটা "কেন?"</p>
+      <p class="stanza">অনেক মাস পর ওকে দেখলাম অনলাইনে।<br>
+নতুন বন্ধুদের সাথে ছবি,<br>
+হাসিমুখে, রেস্টুরেন্টে, সমুদ্রের পাড়ে।<br>
+সে ভালো আছে।<br>
+খুব ভালো আছে, দেখে বোঝা যায়।<br>
+আমার বুকের ভেতর কিছু একটা মোচড় দিল।<br>
+রাগ না, ঠিক দুঃখও না।<br>
+একটা অদ্ভুত শূন্যতা —<br>
+যেন আমার জীবনের একটা অধ্যায়<br>
+হঠাৎ ছিঁড়ে ফেলা হয়েছে,<br>
+আর আমি জানি না শেষ লাইনটা কী ছিল।</p>
+      <p class="stanza">আমি অনেক দিন অপেক্ষা করেছি একটা ব্যাখ্যার।<br>
+একটা মেসেজ, একটা ফোন, একটা লাইন —<br>
+"সরি, আমার একটু সময় দরকার ছিল।"<br>
+"আমি তোর সাথে খুশি ছিলাম না।"<br>
+যেকোনো কিছু।<br>
+সত্যি যত কঠিনই হোক,<br>
+সেটা না-জানার চেয়ে সহজ।<br>
+কিন্তু কোনো ব্যাখ্যা আসেনি।<br>
+আর আমি শিখেছি, কিছু মানুষ<br>
+ব্যাখ্যা দেয় না, কারণ তারা মনে করে<br>
+তুমি একটা ব্যাখ্যারও যোগ্য না।</p>
+      <p class="stanza">তারপর একদিন আমি সিদ্ধান্ত নিলাম —<br>
+এই "কেন"-টা আমি আর বয়ে বেড়াব না।<br>
+উত্তর না পাওয়াটাই একটা উত্তর।<br>
+যে মানুষ কোনো শব্দ খরচ না করে চলে যেতে পারে,<br>
+তার কাছে আমাদের বন্ধুত্বের দাম<br>
+একটা শব্দের চেয়েও কম ছিল।<br>
+এটা জানা কষ্টের।<br>
+কিন্তু এটা জানাটাই মুক্তি।<br>
+আমি তার চ্যাট আর্কাইভ করলাম —<br>
+মুছে ফেলিনি, শুধু সরিয়ে রাখলাম,<br>
+একটা পুরনো জামার মতো,<br>
+যেটা আর গায়ে লাগে না।</p>
+      <p class="stanza">আর আমি নিজেকে কথা দিয়েছি —<br>
+আমি কখনো কাউকে এভাবে ছেড়ে যাব না।<br>
+যদি কোনো সম্পর্ক থেকে সরে আসতে হয়,<br>
+আমি অন্তত একটা লাইন বলব।<br>
+কোমল হোক বা কঠিন, কিন্তু সৎ।<br>
+কারণ আমি জানি, উধাও হয়ে যাওয়া মানুষ<br>
+শুধু নিজেকে সরিয়ে নেয় না।<br>
+সে অন্যজনের হাতে তুলে দিয়ে যায়<br>
+একটা ভারী, অদৃশ্য বোঝা —<br>
+নিজেকে দোষ দেওয়ার বোঝা।<br>
+আর সেই বোঝা নামাতে<br>
+অনেক মানুষের অনেক বছর লেগে যায়।<br>
+আমার লেগেছিল এক বছর।<br>
+আজ নামিয়েছি।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p6">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p7">পরের কবিতা: চুপিচুপি শত্রু →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p7">
+    <div class="p-head">
+      <div class="label">কবিতা ৭</div>
+      <h3>চুপিচুপি শত্রু</h3>
+      <div class="meta"><span class="rt" data-for="p7"></span></div>
+    </div>
+    <div class="p-body" id="p7-body">
+      <p class="stanza">সে কখনো আমার বিরুদ্ধে কিছু বলে না।<br>
+অন্তত সামনে না।<br>
+আমার পোস্টে লাইক দেয় না, কমেন্টও না,<br>
+কিন্তু প্রতিটা ছবি দেখে, প্রতিটা স্টোরি দেখে।<br>
+আমি জানি, কারণ তার নাম<br>
+সবসময় প্রথম দশজনের মধ্যে থাকে।<br>
+নীরবে আসে, নীরবে যায়,<br>
+একটা ছায়ার মতো, যে কোনো শব্দ করে না।<br>
+আর কোনোদিন একটা শব্দও রেখে যায় না।</p>
+      <p class="stanza">সামনে সে খুব ভদ্র।<br>
+অফিসের করিডোরে দেখা হলে হাসে,<br>
+"ভালো আছেন?" জিজ্ঞেস করে।<br>
+মিটিংয়ে আমার আইডিয়া নিয়ে কিছু বলে না —<br>
+না ভালো, না খারাপ।<br>
+কিন্তু পরে শুনি, বসের রুমে গিয়ে<br>
+সে বলেছে, "আইডিয়াটা খারাপ না,<br>
+কিন্তু খুব বাস্তবসম্মত না, তাই না?"<br>
+একটা প্রশ্ন, একটা সন্দেহ, একটা ছোট্ট বীজ।<br>
+তারপর বীজটা ধীরে ধীরে গজায়।<br>
+আর আমি বুঝতে পারি না<br>
+কেন আমার প্রস্তাবগুলো হঠাৎ আর পাশ হয় না।</p>
+      <p class="stanza">চুপিচুপি শত্রুরা কখনো যুদ্ধ ঘোষণা করে না।<br>
+তারা সামনাসামনি তলোয়ার তোলে না।<br>
+তারা কাজ করে ধীরে, ধৈর্য ধরে,<br>
+উইপোকার মতো,<br>
+যে কাঠের ভেতর থেকে খেতে থাকে,<br>
+বাইরে থেকে কিছুই বোঝা যায় না।<br>
+তারপর একদিন দরজাটা হঠাৎ ভেঙে পড়ে,<br>
+আর তুমি অবাক হয়ে দেখো,<br>
+ভেতরটা অনেক আগেই ফাঁপা হয়ে গিয়েছিল।</p>
+      <p class="stanza">আমি অনেক দিন বুঝতে পারিনি<br>
+সে কেন আমাকে পছন্দ করে না।<br>
+আমি তো তার কোনো ক্ষতি করিনি।<br>
+তার জায়গায় বসিনি, তার পদ নিইনি,<br>
+তার কোনো বন্ধুকে কেড়ে নিইনি।<br>
+অনেক ভাবার পর বুঝলাম,<br>
+কিছু মানুষের ঘৃণার কোনো কারণ লাগে না।<br>
+হয়তো আমার হাসিটা তার পছন্দ না।<br>
+হয়তো আমি তাকে এমন কাউকে মনে করিয়ে দিই,<br>
+যে তাকে একদিন কষ্ট দিয়েছিল।<br>
+হয়তো সে শুধু অসুখী,<br>
+আর অসুখী মানুষদের একজন লক্ষ্য দরকার হয়।</p>
+      <p class="stanza">প্রথমে আমি তার মন জয় করার চেষ্টা করেছিলাম।<br>
+জন্মদিনে শুভেচ্ছা জানিয়েছি,<br>
+তার কাজের প্রশংসা করেছি সবার সামনে,<br>
+ক্যান্টিনে তার পাশে গিয়ে বসেছি।<br>
+সে হেসেছে, ধন্যবাদ বলেছে,<br>
+আর পরের দিন আবার সেই নীরব বীজ বুনেছে।<br>
+তখন বুঝলাম, এই খেলায়<br>
+ভালো ব্যবহার কোনো ওষুধ না।<br>
+যে তোমাকে ঘৃণা করার সিদ্ধান্ত নিয়েছে,<br>
+তোমার মিষ্টি কথা তার কাছে<br>
+শুধু আরেকটা প্রমাণ —<br>
+"দেখো, কত ভান করে!"</p>
+      <p class="stanza">তাই আমি অন্য পথ নিলাম।<br>
+আমার কাজ আমি এখন লিখে রাখি,<br>
+প্রতিটা প্রস্তাব, প্রতিটা ফলাফল।<br>
+বসের সাথে সরাসরি কথা বলি,<br>
+অন্য কারো মুখে নিজের খবর পৌঁছাতে দিই না।<br>
+তাকে এড়িয়ে চলি না, আবার কাছেও যাই না।<br>
+শুধু নিজের আলোটা এত পরিষ্কার রাখি<br>
+যে ছায়ায় দাঁড়িয়ে কেউ সেটা ঢাকতে না পারে।<br>
+আর অবাক হয়ে দেখি,<br>
+সত্যের একটা নিজস্ব গতি আছে।<br>
+ধীর, কিন্তু অবিরাম।<br>
+তার বীজগুলো একটা একটা করে শুকিয়ে যাচ্ছে।</p>
+      <p class="stanza">আমি তাকে ঘৃণা করি না।<br>
+ঘৃণা করলে আমি তার মতো হয়ে যাব —<br>
+অন্ধকারে বসে, অন্যের জীবন গুনে গুনে।<br>
+আমি শুধু তাকে নিজের জীবনের<br>
+একটা ছোট্ট কোণে রেখে দিয়েছি,<br>
+যেখান থেকে সে দেখতে পারে, কিন্তু ছুঁতে পারে না।<br>
+সে আমার স্টোরি দেখুক, প্রতিদিন।<br>
+আমি জানি সে দেখছে।<br>
+আর আমি প্রতিদিন একটু একটু করে<br>
+এমন একটা জীবন বানাচ্ছি,<br>
+যেটা দেখে সে যা-ই ভাবুক,<br>
+আমি নিজে দেখে খুশি থাকি।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p7">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p8">পরের কবিতা: গল্পের ফেরিওয়ালা →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p8">
+    <div class="p-head">
+      <div class="label">কবিতা ৮</div>
+      <h3>গল্পের ফেরিওয়ালা</h3>
+      <div class="meta"><span class="rt" data-for="p8"></span></div>
+    </div>
+    <div class="p-body" id="p8-body">
+      <p class="stanza">ওর কাছে সবসময় একটা নতুন খবর থাকে।<br>
+"শুনেছিস? অমুকের ডিভোর্স হচ্ছে।"<br>
+"জানিস, তমুকের চাকরি গেছে, কাউকে বলিস না।"<br>
+"ওর বোন নাকি পালিয়ে বিয়ে করেছে!"<br>
+গলা নিচু করে, চারদিকে তাকিয়ে,<br>
+চোখে একটা চকচকে আলো —<br>
+যেন সে কোনো গুপ্তধনের নকশা দেখাচ্ছে।<br>
+আর আমরা সবাই ঝুঁকে আসি,<br>
+কান খাড়া করি, মুখে "ইশ!" বলি,<br>
+কিন্তু ভেতরে ভেতরে আরও শুনতে চাই।</p>
+      <p class="stanza">আমি স্বীকার করি, প্রথম প্রথম আমারও ভালো লাগত।<br>
+অন্যের জীবনের রহস্য জানার একটা নেশা আছে,<br>
+মিষ্টি আর একটু তেতো, একটা আচারের মতো।<br>
+ওর আড্ডায় বসলে সময় কোথা দিয়ে চলে যেত,<br>
+টের পেতাম না।<br>
+ও যেন একটা জীবন্ত পত্রিকা,<br>
+যার প্রতিটা পাতায় নতুন কেলেঙ্কারি।<br>
+আমরা পড়তাম, হাসতাম, মাথা নাড়তাম,<br>
+আর বাড়ি ফিরে ভুলে যেতাম<br>
+যে খবরগুলোর প্রতিটার পেছনে<br>
+একজন সত্যিকারের মানুষ আছে।</p>
+      <p class="stanza">তারপর একদিন খবরটা ছিল আমার।<br>
+আমার বাড়ির একটা কঠিন সময়,<br>
+যেটা আমি শুধু ওকে বলেছিলাম,<br>
+এক বিকেলে, চোখের পানি মুছতে মুছতে।<br>
+ও আমার হাত ধরে বলেছিল,<br>
+"চিন্তা করিস না, কেউ জানবে না।"<br>
+এক সপ্তাহের মধ্যে আমাদের পুরো ব্যাচ জানল।<br>
+আরও কিছু রং মেশানো হয়েছিল,<br>
+আরও কিছু নাটক যোগ হয়েছিল।<br>
+আমি যা বলেছিলাম, তার চেয়ে অনেক বড়,<br>
+অনেক কুৎসিত একটা গল্প।</p>
+      <p class="stanza">সেদিন আমি বুঝলাম,<br>
+যে মানুষ তোমার কাছে অন্যের গল্প আনে,<br>
+সে অন্যের কাছে তোমার গল্পও নিয়ে যায়।<br>
+এটা খুব সাধারণ একটা অঙ্ক,<br>
+অথচ আমি এত বছর মেলাতে পারিনি।<br>
+ফেরিওয়ালার ঝুড়িতে কোনো বাছবিচার নেই।<br>
+তোমার দুঃখ, তোমার লজ্জা, তোমার গোপন কথা —<br>
+সবই তার কাছে বিক্রির মাল।<br>
+বিনিময়ে সে পায় একটু মনোযোগ,<br>
+একটু গুরুত্ব, আড্ডার মধ্যমণি হওয়ার আনন্দ।</p>
+      <p class="stanza">আমি ওকে জিজ্ঞেস করেছিলাম, "কেন?"<br>
+ও অবাক হয়ে বলেছিল,<br>
+"আমি তো কাউকে খারাপ কিছু বলিনি!<br>
+শুধু বলেছি তোর বাসায় একটু সমস্যা চলছে,<br>
+সবাই তোর জন্য চিন্তা করছিল।"<br>
+চিন্তা।<br>
+এই শব্দটার আড়ালে কত বিষ লুকানো থাকতে পারে,<br>
+আমি সেদিন প্রথম বুঝেছিলাম।<br>
+"তোর জন্য চিন্তা হয়" বলে<br>
+যারা তোমার খবর ছড়ায়,<br>
+তাদের চিন্তা আসলে তোমার জন্য না।<br>
+তাদের চিন্তা পরের আড্ডায় কী বলবে, তা নিয়ে।</p>
+      <p class="stanza">এখন আমি একটা নিয়ম মানি।<br>
+যে কেউ আমার কাছে অন্যের গোপন কথা আনলে<br>
+আমি আস্তে করে বলি,<br>
+"থাক, এটা ওর ব্যাপার।"<br>
+প্রথমে সবাই অবাক হয়, কেউ কেউ বিরক্তও।<br>
+আড্ডাটা একটু ফ্যাকাশে হয়ে যায়।<br>
+কিন্তু আস্তে আস্তে দেখি,<br>
+কিছু মানুষ আমাকে নিজের কথা বলতে শুরু করেছে।<br>
+কারণ তারা জানে,<br>
+আমার কাছে রাখা কথা কোথাও যায় না।<br>
+এটা একটা অদ্ভুত সম্মান —<br>
+যেটা গল্প ছড়িয়ে কখনো পাওয়া যায় না।</p>
+      <p class="stanza">আর হ্যাঁ, আমিও তো কতবার ঝুঁকে এসেছিলাম,<br>
+কান খাড়া করেছিলাম, "ইশ!" বলেছিলাম।<br>
+ফেরিওয়ালা একা ব্যবসা চালাতে পারে না,<br>
+তার খদ্দের লাগে।<br>
+আমিও একসময় সেই খদ্দের ছিলাম।<br>
+তাই এই কবিতাটা শুধু ওর জন্য না,<br>
+আমার জন্যও।<br>
+সেই প্রতিটা মানুষের কাছে আমি ক্ষমা চাই,<br>
+যাদের গল্প আমি একসময় মজা করে শুনেছিলাম —<br>
+না জেনে যে, একদিন<br>
+আমার গল্পও কারো ঝুড়িতে উঠবে।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p8">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p9">পরের কবিতা: যে হাত পিঠে ছুরি দিল →</a>
+    </div>
+  </article>
+
+  <div class="khanda" id="k3">
+    <div class="k-icon k-thread" aria-hidden="true"></div>
+    <div class="k-label">খণ্ড তিন</div>
+    <h2>ছুরি আর সুতো</h2>
+  </div>
+
+  <article class="poem" id="p9">
+    <div class="p-head">
+      <div class="label">কবিতা ৯</div>
+      <h3>যে হাত পিঠে ছুরি দিল</h3>
+      <div class="meta"><span class="rt" data-for="p9"></span></div>
+    </div>
+    <div class="p-body" id="p9-body">
+      <p class="stanza">আমরা বারো বছরের বন্ধু ছিলাম।<br>
+বারো বছর।<br>
+ক্লাস সিক্সের প্রথম দিন থেকে<br>
+অফিসের প্রথম বছর পর্যন্ত।<br>
+একসাথে সাইকেল চালানো শিখেছি,<br>
+একসাথে প্রথম সিনেমা হলে গিয়েছি লুকিয়ে,<br>
+একসাথে কেঁদেছি তার নানার মৃত্যুতে,<br>
+একসাথে হেসেছি আমার প্রথম চাকরির খবরে।<br>
+আমার জীবনের এমন কোনো পাতা ছিল না,<br>
+যেটা সে পড়েনি।<br>
+আর এটাই ছিল আমার সবচেয়ে বড় ভুল।</p>
+      <p class="stanza">একটা পদ খালি হয়েছিল আমাদের অফিসে।<br>
+আমরা দুজনেই আবেদন করেছিলাম।<br>
+আমি বলেছিলাম, "যে-ই পাক, আমরা খুশি থাকব।"<br>
+সে মাথা নেড়েছিল, হেসেছিল।<br>
+তারপর ইন্টারভিউয়ের আগের সপ্তাহে<br>
+বসের কাছে একটা নাম ছাড়া অভিযোগ গেল —<br>
+আমার পুরনো একটা ভুলের কথা,<br>
+যেটা আমি শুধু তাকেই বলেছিলাম,<br>
+রাতের পর রাত কেঁদে কেঁদে।<br>
+রং চড়ানো, অর্ধেক সত্য, অর্ধেক মিথ্যা।<br>
+পদটা সে পেল।</p>
+      <p class="stanza">প্রথমে আমি বিশ্বাস করিনি।<br>
+ভেবেছিলাম, অন্য কেউ হবে।<br>
+অন্য কেউ হয়তো জানত, হয়তো আমি ভুলে গেছি।<br>
+আমি তাকেই ফোন করে কেঁদেছিলাম,<br>
+বলেছিলাম, "কে এমন করল আমার সাথে?"<br>
+সে চুপ করে শুনেছিল,<br>
+তারপর বলেছিল, "কী খারাপ মানুষ আছে দুনিয়ায়!"<br>
+সেই কথাটা আজও আমার কানে বাজে।<br>
+কারণ অনেক মাস পর,<br>
+একজন সহকর্মী ভুল করে আমাকে দেখিয়েছিল<br>
+সেই অভিযোগটা কোন আইডি থেকে এসেছিল।</p>
+      <p class="stanza">পিঠে ছুরি মারা মানুষেরা<br>
+কখনো সামনে থেকে আসে না।<br>
+তারা আসে খুব কাছ থেকে,<br>
+এত কাছ থেকে, যে তুমি তাদের নিঃশ্বাস টের পাও।<br>
+তারা জানে তোমার কোথায় ব্যথা,<br>
+কোন জায়গাটা সবচেয়ে নরম।<br>
+কারণ তুমি নিজেই একদিন তাদের দেখিয়েছিলে,<br>
+বিশ্বাস করে, ভালোবেসে।<br>
+শত্রু তোমার ক্ষতি করতে পারে।<br>
+কিন্তু শুধু বন্ধুই জানে<br>
+ঠিক কোথায় আঘাত করলে সবচেয়ে বেশি লাগবে।</p>
+      <p class="stanza">আমি অনেক দিন রাগের আগুনে পুড়েছি।<br>
+প্রতিশোধের কত পরিকল্পনা করেছি মনে মনে।<br>
+তার গোপন কথাগুলোও তো আমি জানি,<br>
+বারো বছরের সব গোপন কথা।<br>
+একটা মেসেজ, একটা ফোন —<br>
+তার জীবনটাও আমি এলোমেলো করে দিতে পারতাম।<br>
+অনেক রাত ফোনটা হাতে নিয়ে বসে থেকেছি।<br>
+শেষ পর্যন্ত পাঠাইনি।<br>
+না, আমি মহান কেউ না।<br>
+শুধু বুঝেছিলাম, সেটা করলে<br>
+আমি তার মতো হয়ে যাব।<br>
+আর তার মতো হওয়ার চেয়ে<br>
+হেরে যাওয়াও আমার কাছে ভালো ছিল।</p>
+      <p class="stanza">সবচেয়ে কঠিন ছিল সামনাসামনি হওয়া।<br>
+একদিন অফিসের লিফটে আমরা দুজন একা।<br>
+আমি তাকিয়ে বললাম, "আমি জানি।"<br>
+শুধু এটুকু।<br>
+সে কিছু বলল না।<br>
+তার চোখ মেঝের দিকে নামল,<br>
+আর গাল দুটো লাল হয়ে গেল।<br>
+লিফটের দরজা খুলল, আমি নেমে গেলাম।<br>
+আর কখনো তার সাথে একটা কথাও বলিনি।<br>
+বারো বছরের বন্ধুত্ব শেষ হলো<br>
+দুটো শব্দে, একটা লিফটে।</p>
+      <p class="stanza">এখন অনেক দিন পার হয়ে গেছে।<br>
+আমি অন্য অফিসে, অন্য পদে, ভালো আছি।<br>
+মাঝে মাঝে পুরনো ছবি দেখি —<br>
+দুটো মেয়ে সাইকেলে, কাদামাখা হাঁটু, হাসিমুখ।<br>
+সেই মেয়েটাকে আমি এখনো মিস করি।<br>
+ক্লাস সিক্সের মেয়েটাকে,<br>
+যে টিফিনের সময় আমার জন্য<br>
+একটা কলার মোচা রেখে দিত।<br>
+হয়তো সে আজও কোথাও আছে,<br>
+বড় হওয়া মানুষটার ভেতরে চাপা পড়ে।<br>
+হয়তো একদিন বেরিয়ে আসবে।<br>
+সেদিন আমি তাকে ক্ষমা করতে পারব কি না, জানি না।<br>
+কিন্তু আজ আমি অন্তত<br>
+নিজেকে ক্ষমা করেছি —<br>
+এত বিশ্বাস করার জন্য।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p9">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p10">পরের কবিতা: সুতো টানে যে →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p10">
+    <div class="p-head">
+      <div class="label">কবিতা ১০</div>
+      <h3>সুতো টানে যে</h3>
+      <div class="meta"><span class="rt" data-for="p10"></span></div>
+    </div>
+    <div class="p-body" id="p10-body">
+      <p class="stanza">সে কখনো সরাসরি কিছু চায় না।<br>
+সে শুধু এমন পরিস্থিতি তৈরি করে,<br>
+যেখানে তুমি নিজেই দিতে বাধ্য হও।<br>
+"না না, তোর কষ্ট করার দরকার নেই।<br>
+আমি একাই পারব, কেউ না থাকলে যা হয়..."<br>
+তারপর একটা দীর্ঘশ্বাস,<br>
+চোখে একটু পানি,<br>
+আর তুমি নিজেকে আবিষ্কার করো<br>
+তার জন্য রাত জেগে কাজ করছো,<br>
+নিজের পরিকল্পনা বাতিল করে,<br>
+অথচ সে তো কিছুই চায়নি!</p>
+      <p class="stanza">আমি অনেক বছর বুঝিনি<br>
+আমার জীবনের সুতোগুলো কে টানছে।<br>
+কেন আমি সবসময় অপরাধী অনুভব করি তার সামনে।<br>
+কেন আমার প্রতিটা সিদ্ধান্তের আগে<br>
+আমি ভাবি, "ও কী মনে করবে?"<br>
+কেন অন্য বন্ধুদের সাথে বেড়াতে গেলে<br>
+ফিরে এসে দেখি তার মুখ ভার,<br>
+আর আমি সারা সপ্তাহ ক্ষমা চেয়ে বেড়াই<br>
+এমন একটা অপরাধের জন্য,<br>
+যেটা আমি জানিই না কী।</p>
+      <p class="stanza">সে কথার জাদুকর।<br>
+তার মুখ থেকে একটা বাক্যও সরল বেরোয় না।<br>
+"তুই যা ভালো মনে করিস, কর।<br>
+আমার কথা তো কেউ শোনে না।"<br>
+"ঠিক আছে, যা। আমি তো তোর কেউ না।"<br>
+"অন্যরা তোকে নিয়ে কী বলে জানিস?<br>
+থাক, আমি বলব না, তুই কষ্ট পাবি।"<br>
+প্রতিটা কথা একটা সুতো,<br>
+খুব পাতলা, প্রায় অদৃশ্য।<br>
+কিন্তু হাজারটা সুতো একসাথে বাঁধলে<br>
+একটা শক্ত দড়ি হয়ে যায়।</p>
+      <p class="stanza">সবচেয়ে ভয়ংকর ছিল আমার অন্য বন্ধুদের নিয়ে তার কথা।<br>
+"ও তোকে আসলে পছন্দ করে না, জানিস?<br>
+আমি শুধু তোর ভালোর জন্য বলছি।"<br>
+"তুই ওদের সাথে এত মিশিস কেন?<br>
+ওরা তোকে ব্যবহার করছে।"<br>
+আস্তে আস্তে আমি সবার থেকে দূরে সরে গেলাম।<br>
+একটা একটা করে বন্ধু হারালাম,<br>
+প্রত্যেকের সম্পর্কে তার একটা না একটা গল্প শুনে।<br>
+একদিন তাকিয়ে দেখি,<br>
+আমার চারপাশে আর কেউ নেই।<br>
+শুধু সে।<br>
+আর এটাই সে চেয়েছিল শুরু থেকে।</p>
+      <p class="stanza">একটা পুতুলনাচ দেখেছিলাম ছোটবেলায়,<br>
+গ্রামের মেলায়।<br>
+কাঠের পুতুলগুলো নাচছিল, কাঁদছিল, যুদ্ধ করছিল,<br>
+আর আমি মুগ্ধ হয়ে দেখছিলাম।<br>
+তারপর পর্দার ওপরে চোখ গেল,<br>
+দেখলাম একজন মানুষ সুতো ধরে বসে আছে,<br>
+তার আঙুলের সামান্য নাড়াচাড়ায়<br>
+পুতুলগুলো সব করছে।<br>
+অনেক বছর পর, একটা নির্ঘুম রাতে,<br>
+সেই দৃশ্যটা হঠাৎ মনে পড়ল।<br>
+আর আমি প্রথমবার বুঝলাম,<br>
+আমি কে, আর সুতো কার হাতে।</p>
+      <p class="stanza">সুতো কাটা সহজ ছিল না।<br>
+প্রথমবার তার কথায় "না" বললাম,<br>
+সে তিন দিন কথা বলেনি।<br>
+তারপর ফোন করে এমনভাবে কাঁদল,<br>
+যেন আমি তার সবচেয়ে বড় ক্ষতি করেছি।<br>
+আমি প্রায় গলে যাচ্ছিলাম।<br>
+আবার সেই পুরনো অপরাধবোধ,<br>
+আবার সেই "সরি, আমার ভুল হয়েছে।"<br>
+কিন্তু এবার আমি নিজেকে থামালাম।<br>
+মনে মনে বললাম,<br>
+"তুমি কিছু ভুল করোনি।<br>
+সুতোগুলো টান দিচ্ছে, তাই ব্যথা লাগছে।<br>
+ব্যথাটা মানে তুমি মুক্ত হচ্ছো।"</p>
+      <p class="stanza">একটা একটা করে পুরনো বন্ধুদের ফোন করলাম।<br>
+লজ্জা লাগছিল, ভয় লাগছিল।<br>
+বললাম, "আমি অনেক দিন দূরে ছিলাম, সরি।"<br>
+কেউ কেউ ফোন ধরেনি।<br>
+কেউ কেউ ধরে বলেছে, "অবশেষে!<br>
+আমরা ভেবেছিলাম তুই আমাদের ঘৃণা করিস।"<br>
+আর আমি বুঝলাম, তার সব গল্প<br>
+মিথ্যা ছিল, অথবা অর্ধেক সত্য,<br>
+যেটা পুরো মিথ্যার চেয়েও বিপজ্জনক।</p>
+      <p class="stanza">এখন আমার জীবনে কোনো সুতো নেই।<br>
+অথবা আছে, কিন্তু সেগুলো আমার নিজের হাতে।<br>
+আমি নিজে নাচি, নিজে থামি,<br>
+নিজের ভুল নিজে করি।<br>
+কেউ দীর্ঘশ্বাস ফেললে আমি জিজ্ঞেস করি,<br>
+"তুমি কী চাও, সরাসরি বলো।"<br>
+যারা সত্যি বন্ধু, তারা বলে।<br>
+যারা সুতো টানতে চায়, তারা চুপ হয়ে যায়।<br>
+এই একটা প্রশ্ন দিয়ে<br>
+আমি অনেক মুখোশ খুলে ফেলেছি।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p10">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p11">পরের কবিতা: দুই মুখের মানুষ →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p11">
+    <div class="p-head">
+      <div class="label">কবিতা ১১</div>
+      <h3>দুই মুখের মানুষ</h3>
+      <div class="meta"><span class="rt" data-for="p11"></span></div>
+    </div>
+    <div class="p-body" id="p11-body">
+      <p class="stanza">তার দুটো মুখ আছে।<br>
+একটা দেখায় আমাকে,<br>
+আরেকটা দেখায় যার সাথে আমার ঝগড়া হয়েছে।<br>
+আমার কাছে এসে বলে,<br>
+"ও তোর সাথে যা করেছে, একদম ঠিক করেনি।<br>
+আমি তোর পক্ষে আছি, সবসময়।"<br>
+তারপর ওর কাছে গিয়ে বলে,<br>
+"ও যে কী বাড়াবাড়ি করে, দেখিস না?<br>
+আমি তো তোর পক্ষে।"<br>
+দুই পক্ষেই সে আছে,<br>
+আর দুই পক্ষ থেকেই কিছু না কিছু পায়।</p>
+      <p class="stanza">প্রথম টের পেয়েছিলাম একটা ঝগড়ার পর।<br>
+আমি আর আমার এক বান্ধবী,<br>
+একটা ছোট্ট ভুল বোঝাবুঝিতে কথা বন্ধ।<br>
+সে মাঝখানে ছিল, দুজনেরই কাছের।<br>
+আমাকে প্রতিদিন বলত,<br>
+"ও তোর নামে কী কী বলছে, জানিস?"<br>
+আর আমি রাগে ফুঁসতাম।<br>
+ঝগড়াটা মিটতে মিটতে মাস পার হয়ে গেল।<br>
+তারপর একদিন সেই বান্ধবীর সাথে দেখা,<br>
+আমরা কাঁদলাম, হাসলাম, সব খুলে বললাম।<br>
+আর আবিষ্কার করলাম —<br>
+আমরা কেউ কারো নামে কিছুই বলিনি।<br>
+সব কথা এসেছিল<br>
+একটাই মুখ থেকে, দুই দিকে।</p>
+      <p class="stanza">দুই মুখের মানুষ আগুন জ্বালায় না।<br>
+সে শুধু জ্বলন্ত আগুনে বাতাস দেয়।<br>
+তুমি একটু রেগে থাকলে সে তোমাকে আরও রাগায়।<br>
+তুমি একটু কষ্ট পেলে সে সেটাকে বড় করে।<br>
+কারণ শান্ত পানিতে তার কোনো কাজ নেই।<br>
+ঘোলা পানিতেই সে মাছ ধরে —<br>
+গুরুত্ব, মনোযোগ, দুই পক্ষের বিশ্বাস।<br>
+তার কাছে বন্ধুত্ব একটা দাবার বোর্ড,<br>
+আর আমরা সবাই ঘুঁটি।</p>
+      <p class="stanza">আমি তাকে নিয়ে অনেক ভেবেছি।<br>
+একজন মানুষ কেন এমন হয়?<br>
+হয়তো সে একা থাকতে ভয় পায়।<br>
+হয়তো সে ভাবে, সবাই যদি সবার সাথে মিলে থাকে,<br>
+তাহলে তার আর কোনো জায়গা থাকবে না।<br>
+তাই সে ফাটল তৈরি করে,<br>
+যাতে প্রতিটা ফাটলে সে-ই হয় সেতু।<br>
+একটা দুঃখজনক কৌশল,<br>
+একটা ভয় পাওয়া মনের কৌশল।<br>
+কিন্তু ভয় থেকে আসা কৌশলও<br>
+অন্যের জীবনে সত্যিকারের ক্ষত তৈরি করে।</p>
+      <p class="stanza">আমি এখন একটা জিনিস শিখেছি।<br>
+কেউ যদি অন্য কারো নামে কিছু বলে,<br>
+আমি সরাসরি সেই মানুষটার কাছে যাই।<br>
+"শুনলাম তুমি আমাকে নিয়ে এটা বলেছ।<br>
+সত্যি?"<br>
+বেশির ভাগ সময় উত্তর আসে, "কী? কে বলল?"<br>
+আর তখন সুতোটা ধরা পড়ে যায়।<br>
+দুই মুখের মানুষ সবচেয়ে ভয় পায়<br>
+দুই পক্ষ যখন সরাসরি কথা বলে।<br>
+কারণ তখন তার দুটো মুখ<br>
+একই আয়নায় পাশাপাশি দেখা যায়।</p>
+      <p class="stanza">আমি তাকে ছেড়ে দিইনি পুরোপুরি।<br>
+শুধু তার কথা আর বিশ্বাস করি না।<br>
+সে যখন কারো নামে কিছু বলতে আসে,<br>
+আমি হেসে বলি, "ওকে সরাসরি জিজ্ঞেস করব।"<br>
+সে তাড়াতাড়ি প্রসঙ্গ বদলায়।<br>
+এটা দেখে আমার একটু মায়াও লাগে।<br>
+একজন মানুষ, যার এতগুলো মুখ,<br>
+তার আসল মুখটা কেমন, সে নিজেও হয়তো<br>
+ভুলে গেছে অনেক দিন আগে।</p>
+      <p class="stanza">আর আমি নিজেকে প্রতিদিন একটা প্রশ্ন করি —<br>
+আমি কি সবার কাছে একই মানুষ?<br>
+বসের কাছে, বান্ধবীর কাছে, আত্মীয়ের কাছে,<br>
+অচেনা দোকানদারের কাছে?<br>
+নিখুঁত না, জানি।<br>
+কখনো একটু ভদ্র, কখনো একটু চুপ।<br>
+কিন্তু আমার কথাগুলো যেন বদলে না যায়<br>
+শ্রোতা বদলালে।<br>
+একটা মুখ নিয়ে বাঁচা কঠিন।<br>
+কিন্তু রাতে ঘুমানোর সময়<br>
+কোনো মুখোশ খুলে রাখতে হয় না।<br>
+আর সেই ঘুমটা সবচেয়ে শান্তির।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p11">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p12">পরের কবিতা: ঝামেলার চুম্বক →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p12">
+    <div class="p-head">
+      <div class="label">কবিতা ১২</div>
+      <h3>ঝামেলার চুম্বক</h3>
+      <div class="meta"><span class="rt" data-for="p12"></span></div>
+    </div>
+    <div class="p-body" id="p12-body">
+      <p class="stanza">ওর জীবনে সবসময় একটা না একটা ঝড়।<br>
+কখনো প্রেমিকের সাথে ঝগড়া,<br>
+কখনো বাড়িওয়ালার সাথে মামলা,<br>
+কখনো অফিসের কারো সাথে চিৎকার,<br>
+কখনো আত্মীয়ের বিয়েতে কেলেঙ্কারি।<br>
+প্রতিটা ঝড়ের মাঝখানে ও দাঁড়িয়ে থাকে,<br>
+চুল এলোমেলো, চোখে পানি,<br>
+আর ফোনে আমার নাম।<br>
+"দোস্ত, তুই না থাকলে আমি মরে যাব!"<br>
+আর আমি সব ফেলে দৌড়াই।</p>
+      <p class="stanza">প্রথম কয়েক বছর আমি ভাবতাম,<br>
+ও খুব দুর্ভাগা।<br>
+দুনিয়াটা ওর সাথে অন্যায় করে।<br>
+আমি ওর পাশে দাঁড়াতাম,<br>
+ওর হয়ে ঝগড়া করতাম,<br>
+রাত জেগে ওর কান্না শুনতাম।<br>
+একবার ওর এক ঝগড়ায় জড়িয়ে<br>
+আমি নিজের এক পুরনো বন্ধুকে হারিয়েছিলাম।<br>
+তবু মনে হয়েছিল, এটাই তো বন্ধুত্ব —<br>
+ঝড়ের মধ্যে হাত ধরে রাখা।</p>
+      <p class="stanza">তারপর আস্তে আস্তে একটা নকশা চোখে পড়ল।<br>
+ঝড়গুলো কখনো থামে না।<br>
+একটা শেষ হতে না হতেই আরেকটা শুরু।<br>
+আর প্রতিটা ঝড়ের শুরুতে<br>
+কোনো না কোনোভাবে ওর একটা হাত থাকে।<br>
+একটা খোঁচা দেওয়া মেসেজ,<br>
+একটা অপ্রয়োজনীয় তর্ক,<br>
+একটা গোপন কথা ভুল জায়গায় বলা।<br>
+ও ঝড়ের শিকার না।<br>
+ও ঝড়ের জন্মদাতা,<br>
+তারপর শিকারের ভূমিকায় অভিনয় করে।</p>
+      <p class="stanza">সবচেয়ে ক্লান্তিকর ছিল<br>
+আমার নিজের জীবনের জন্য কোনো জায়গা না থাকা।<br>
+আমার মন খারাপ হলে বলার সুযোগ পেতাম না,<br>
+কারণ ওর সমস্যা সবসময় বড়।<br>
+আমার ভালো খবর দিলে ও শুনত আধা মন দিয়ে,<br>
+তারপর বলত, "ভালো। শোন, আমার না..."<br>
+আর গল্পটা আবার ঘুরে যেত ওর দিকে।<br>
+আমি ছিলাম ওর জীবনের একটা ছাতা,<br>
+যেটা শুধু বৃষ্টির দিনে খোলা হয়।<br>
+রোদের দিনে কেউ ছাতার কথা মনে রাখে না।</p>
+      <p class="stanza">একদিন আমার নিজের জীবনে একটা সত্যিকারের ঝড় এলো।<br>
+আব্বা হাসপাতালে, আমি একা সামলাচ্ছি।<br>
+ওকে ফোন করলাম।<br>
+ও শুনল, তারপর বলল,<br>
+"ইশ, কী কষ্ট! আচ্ছা শোন, আজ আমার সাথে যা হলো..."<br>
+আর আধা ঘণ্টা ধরে ও নিজের গল্প বলল।<br>
+আমি হাসপাতালের করিডোরে দাঁড়িয়ে শুনছিলাম,<br>
+আর বুঝতে পারছিলাম,<br>
+এই মানুষটার জীবনে কোনো ঝড়ই<br>
+তার নিজের ঝড়ের চেয়ে বড় না।<br>
+কখনো ছিল না, কখনো হবে না।</p>
+      <p class="stanza">আমি এখন ওর ফোন ধরি, কিন্তু সব সময় না।<br>
+ওর ঝড়ে ঝাঁপিয়ে পড়ি না।<br>
+শুনি, একটা দুটো কথা বলি,<br>
+তারপর বলি, "আমার এখন একটু কাজ আছে।"<br>
+প্রথমে ও রেগে যেত।<br>
+বলত, "তুই বদলে গেছিস।"<br>
+হ্যাঁ, বদলে গেছি।<br>
+আমি এখন বুঝি, সবাইকে বাঁচানো আমার কাজ না।<br>
+বিশেষ করে তাকে না,<br>
+যে ডুবতে ভালোবাসে,<br>
+কারণ ডুবলেই সবাই তার দিকে তাকায়।</p>
+      <p class="stanza">ঝামেলার চুম্বকেরা খারাপ মানুষ না সবসময়।<br>
+অনেকে সত্যিই কষ্টে থাকে,<br>
+শুধু শেখেনি শান্তভাবে বাঁচতে।<br>
+তাদের হয়তো একজন পেশাদার সাহায্যকারী দরকার,<br>
+একজন কাউন্সেলর, একজন ডাক্তার।<br>
+একজন বন্ধু সব ঝড় সামলাতে পারে না।<br>
+আমি ওকে একদিন সেটাই বলেছিলাম, খুব আলতো করে।<br>
+ও রাগ করেছিল।<br>
+কিন্তু অনেক মাস পর একটা মেসেজ এসেছিল —<br>
+"আমি একজনের কাছে যাচ্ছি। কথা বলছি।<br>
+ধন্যবাদ, সেদিন বলার জন্য।"<br>
+হয়তো কখনো কখনো<br>
+ঝড় থেকে সরে দাঁড়ানোটাই<br>
+সবচেয়ে বড় সাহায্য।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p12">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p13">পরের কবিতা: কিছুদিনের বন্ধু →</a>
+    </div>
+  </article>
+
+  <div class="khanda" id="k4">
+    <div class="k-icon k-train" aria-hidden="true"></div>
+    <div class="k-label">খণ্ড চার</div>
+    <h2>কিছুদিনের অতিথি</h2>
+  </div>
+
+  <article class="poem" id="p13">
+    <div class="p-head">
+      <div class="label">কবিতা ১৩</div>
+      <h3>কিছুদিনের বন্ধু</h3>
+      <div class="meta"><span class="rt" data-for="p13"></span></div>
+    </div>
+    <div class="p-body" id="p13-body">
+      <p class="stanza">কিছু বন্ধু আসে ট্রেনের সহযাত্রীর মতো।<br>
+একই কামরায়, একই জানালার পাশে,<br>
+কয়েক স্টেশন একসাথে।<br>
+গল্প হয়, বাদাম ভাগ হয়,<br>
+একজন আরেকজনের ব্যাগ পাহারা দেয়<br>
+যখন অন্যজন পানি কিনতে নামে।<br>
+তারপর একটা স্টেশন আসে,<br>
+একজন উঠে দাঁড়ায়, হাসে, হাত নাড়ে,<br>
+আর প্ল্যাটফর্মের ভিড়ে মিশে যায়।<br>
+ট্রেন চলতে থাকে।<br>
+জানালার পাশের সিটটা খালি হয়ে যায়।</p>
+      <p class="stanza">কলেজের হোস্টেলে আমার এমন এক বন্ধু ছিল।<br>
+তিন বছর একই রুমে।<br>
+রাত জেগে পড়া, একসাথে রান্না করা,<br>
+একজনের জ্বরে আরেকজনের জলপট্টি।<br>
+আমরা কথা দিয়েছিলাম, সারা জীবন বন্ধু থাকব।<br>
+পাস করার পর সে চলে গেল অন্য শহরে,<br>
+বিয়ে হলো, সংসার হলো, বাচ্চা হলো।<br>
+প্রথম বছর প্রতি সপ্তাহে কথা হতো।<br>
+দ্বিতীয় বছর প্রতি মাসে।<br>
+তারপর শুধু ঈদে একটা মেসেজ।<br>
+এখন সেটাও না।</p>
+      <p class="stanza">প্রথমে আমার খুব কষ্ট হতো।<br>
+ভাবতাম, আমাদের বন্ধুত্বটা কি মিথ্যা ছিল?<br>
+তিন বছরের সব রাত, সব কথা, সব হাসি —<br>
+সব কি এভাবে হারিয়ে যেতে পারে?<br>
+আমি তাকে অভিযোগ করে মেসেজ পাঠাতাম,<br>
+"তুই আমাকে ভুলে গেছিস!"<br>
+সে উত্তর দিত, "না রে, শুধু ব্যস্ত।"<br>
+আর আমি রাগ করতাম, অভিমান করতাম,<br>
+যেন তার ব্যস্ততা আমার প্রতি কোনো অপরাধ।</p>
+      <p class="stanza">অনেক বছর পর বুঝলাম,<br>
+সব বন্ধুত্ব সারা জীবনের জন্য না।<br>
+আর সেটা ঠিক আছে।<br>
+কিছু মানুষ আসে জীবনের একটা নির্দিষ্ট অধ্যায়ের জন্য।<br>
+তারা সেই অধ্যায়টাকে সুন্দর করে,<br>
+সহজ করে, সহ্য করার মতো করে।<br>
+তারপর অধ্যায় শেষ হলে তারা চলে যায়,<br>
+কোনো খারাপ উদ্দেশ্য ছাড়া,<br>
+শুধু জীবনের স্বাভাবিক নিয়মে।<br>
+নদী যেমন এক ঘাট ছেড়ে আরেক ঘাটে যায়।<br>
+ঘাটটা মিথ্যা ছিল না।<br>
+শুধু নদী থেমে থাকে না।</p>
+      <p class="stanza">কিছুদিনের বন্ধু আর মুখোশ পরা বন্ধু এক না।<br>
+মুখোশ পরা বন্ধু তোমাকে ব্যবহার করে চলে যায়।<br>
+কিছুদিনের বন্ধু তোমাকে কিছু দিয়ে চলে যায় —<br>
+একটা স্মৃতি, একটা শিক্ষা,<br>
+একটা কঠিন সময় পার হওয়ার শক্তি।<br>
+প্রথমজনকে ভুলে যাওয়াই ভালো।<br>
+দ্বিতীয়জনকে মনে রাখা উচিত,<br>
+কৃতজ্ঞতা নিয়ে, অভিযোগ ছাড়া।<br>
+তাদের চলে যাওয়াটা ব্যর্থতা না।<br>
+সেটা একটা গল্পের স্বাভাবিক শেষ।</p>
+      <p class="stanza">এখন আমি আর রাগ করি না।<br>
+আমার হোস্টেলের বন্ধুটার কথা মনে পড়লে হাসি।<br>
+সেই রাতের কথা, যখন আমরা দুজন<br>
+চুপিচুপি ছাদে উঠে<br>
+বৃষ্টিতে ভিজেছিলাম, পরীক্ষার আগের রাতে।<br>
+সেই সকালের কথা, যখন সে<br>
+আমার জন্মদিনে দরজায় একটা কেক রেখেছিল,<br>
+নিজের টিউশনির টাকা দিয়ে কেনা।<br>
+এই স্মৃতিগুলো আমার।<br>
+সে চলে গেছে, স্মৃতিগুলো যায়নি।</p>
+      <p class="stanza">গত বছর হঠাৎ তার একটা ফোন এলো।<br>
+অনেক বছর পর।<br>
+বলল, "তোর কথা খুব মনে পড়ছিল।"<br>
+আমরা এক ঘণ্টা কথা বললাম।<br>
+মনে হলো, মাঝখানে কোনো বছর পার হয়নি।<br>
+সেই একই হাসি, একই পুরনো রসিকতা।<br>
+ফোন রাখার পর আমি অনেকক্ষণ বসে ছিলাম।<br>
+বুঝলাম, কিছু বন্ধুত্ব মরে না।<br>
+শুধু ঘুমিয়ে থাকে,<br>
+শীতকালের গাছের মতো,<br>
+আর একটা উষ্ণ দিনে হঠাৎ জেগে ওঠে।</p>
+      <p class="stanza">তাই এখন আমি কাউকে আঁকড়ে ধরি না।<br>
+কেউ এলে দরজা খুলে দিই,<br>
+কেউ যেতে চাইলে হাসিমুখে বিদায় দিই।<br>
+জানালার পাশের সিটটা খালি হলে<br>
+আমি আর কাঁদি না।<br>
+জানি, পরের স্টেশনে হয়তো আরেকজন উঠবে।<br>
+আর যে নেমে গেছে,<br>
+সে হয়তো অন্য কোনো ট্রেনে,<br>
+অন্য কোনো দিন,<br>
+আবার আমার কামরায় এসে বসবে।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p13">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p14">পরের কবিতা: হাজার বন্ধুর তালিকা →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p14">
+    <div class="p-head">
+      <div class="label">কবিতা ১৪</div>
+      <h3>হাজার বন্ধুর তালিকা</h3>
+      <div class="meta"><span class="rt" data-for="p14"></span></div>
+    </div>
+    <div class="p-body" id="p14-body">
+      <p class="stanza">আমার ফোনে দুই হাজার তিনশো বন্ধু।<br>
+ফেসবুকে, ইনস্টাগ্রামে, মেসেঞ্জারে।<br>
+জন্মদিনে চারশো শুভেচ্ছা আসে,<br>
+প্রতিটা পোস্টে দুইশো লাইক,<br>
+প্রতিটা ছবিতে পঞ্চাশটা "সুন্দর!"<br>
+সংখ্যাগুলো দেখলে মনে হয়,<br>
+আমি খুব জনপ্রিয় একজন মানুষ।<br>
+চারপাশে এত মানুষ,<br>
+এত ভালোবাসা, এত মনোযোগ।<br>
+কারো কোনো অভাব থাকার কথা না।</p>
+      <p class="stanza">তারপর একদিন আমি অসুস্থ হলাম।<br>
+হঠাৎ, খুব খারাপভাবে।<br>
+হাসপাতালের বিছানায় শুয়ে<br>
+আমি একটা পোস্ট দিলাম —<br>
+"হাসপাতালে আছি, দোয়া করবেন।"<br>
+তিনশো রিঅ্যাক্ট এলো এক ঘণ্টায়।<br>
+একশো কমেন্ট — "গেট ওয়েল সুন!"<br>
+"আল্লাহ সুস্থ করুক!"<br>
+"নিজের খেয়াল রাখিস!"<br>
+আর হাসপাতালের ঘরে এলো মাত্র দুজন।</p>
+      <p class="stanza">দুজন।<br>
+দুই হাজার তিনশো থেকে দুই।<br>
+আমি সেই সংখ্যাটা নিয়ে অনেক ভেবেছি,<br>
+হাসপাতালের সাদা ছাদের দিকে তাকিয়ে।<br>
+এই দুজন কারা?<br>
+একজন আমার পুরনো স্কুলের বান্ধবী,<br>
+যার সাথে বছরে হয়তো দুবার কথা হয়।<br>
+আরেকজন অফিসের এক জুনিয়র,<br>
+যাকে আমি একবার একটা কঠিন কাজে সাহায্য করেছিলাম।<br>
+তারা কেউ আমার পোস্টে কমেন্ট করেনি।<br>
+তারা সরাসরি চলে এসেছিল,<br>
+হাতে ফল আর চোখে চিন্তা নিয়ে।</p>
+      <p class="stanza">অনলাইনের বন্ধুত্ব একটা অদ্ভুত জিনিস।<br>
+সবাই খুব কাছে, অথচ কেউ কাছে না।<br>
+একটা আঙুলের ছোঁয়ায় ভালোবাসা পাঠানো যায়,<br>
+কিন্তু হাসপাতালে আসতে<br>
+একটা পুরো বিকেল খরচ করতে হয়।<br>
+একটা "হার্ট" দিতে এক সেকেন্ড লাগে।<br>
+একটা ফোন করতে পাঁচ মিনিট।<br>
+আর পাশে বসে থাকতে<br>
+সময়, ধৈর্য, আর সত্যিকারের চিন্তা।<br>
+সংখ্যার হিসাবে অনলাইন জেতে।<br>
+ওজনের হিসাবে, অফলাইন।</p>
+      <p class="stanza">আমি অনলাইনকে দোষ দিই না।<br>
+সেখানে অনেক সুন্দর জিনিস আছে।<br>
+দূরের বন্ধুর সাথে যোগাযোগ,<br>
+পুরনো সহপাঠীকে খুঁজে পাওয়া,<br>
+একটা লেখা পড়ে অচেনা কারো চোখে পানি আসা।<br>
+কিন্তু আমি ভুল বুঝেছিলাম সংখ্যাগুলোকে।<br>
+দুই হাজার তিনশো বন্ধু না।<br>
+দুই হাজার তিনশো পরিচিত মুখ,<br>
+যারা আমার জীবনের জানালা দিয়ে উঁকি দেয়,<br>
+কিন্তু দরজা দিয়ে কখনো ঢোকে না।</p>
+      <p class="stanza">হাসপাতাল থেকে ফিরে আমি একটা কাজ করলাম।<br>
+একটা কাগজে লিখলাম সেই মানুষগুলোর নাম,<br>
+যারা সত্যিকারের বিপদে আমার পাশে আসবে।<br>
+দশটা নামও হলো না।<br>
+সাতটা।<br>
+প্রথমে মন খারাপ হয়েছিল।<br>
+তারপর বুঝলাম, সাতটা অনেক।<br>
+অনেক মানুষের জীবনে একটাও থাকে না।<br>
+আমি কাগজটা ভাঁজ করে<br>
+আমার ডায়েরির মলাটের ভেতরে রাখলাম।<br>
+এখন মাঝে মাঝে বের করে দেখি,<br>
+আর মনে করি কার কাছে আমার সময় দেওয়া উচিত।</p>
+      <p class="stanza">এখন আমি একটু অন্যভাবে অনলাইন ব্যবহার করি।<br>
+কারো খারাপ খবর দেখলে শুধু কমেন্ট করি না,<br>
+সম্ভব হলে ফোন করি, দেখা করতে যাই।<br>
+কারো ভালো খবর দেখলে শুধু লাইক দিই না,<br>
+একটা ছোট্ট মেসেজ পাঠাই, নিজের ভাষায়।<br>
+সংখ্যা বাড়ানোর চেষ্টা করি না আর।<br>
+বরং চেষ্টা করি নিজেই কারো<br>
+সেই ছোট্ট তালিকায় জায়গা পেতে —<br>
+যে তালিকা কেউ লেখে<br>
+হাসপাতালের বিছানায় শুয়ে,<br>
+সাদা ছাদের দিকে তাকিয়ে।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p14">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p15">পরের কবিতা: আমিও কি কারো মুখোশ ছিলাম? →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p15">
+    <div class="p-head">
+      <div class="label">কবিতা ১৫</div>
+      <h3>আমিও কি কারো মুখোশ ছিলাম?</h3>
+      <div class="meta"><span class="rt" data-for="p15"></span></div>
+    </div>
+    <div class="p-body" id="p15-body">
+      <p class="stanza">এই বইয়ের এতগুলো পাতায় আমি<br>
+অন্যদের মুখোশ খুলেছি।<br>
+মিথ্যুক, সুযোগসন্ধানী, হিংসুটে,<br>
+দুই মুখের, গল্পের ফেরিওয়ালা।<br>
+লিখতে লিখতে নিজেকে খুব নির্দোষ মনে হচ্ছিল,<br>
+যেন আমি শুধুই শিকার,<br>
+সবসময় ঠকেছি, কখনো ঠকাইনি।<br>
+তারপর একরাতে লিখতে বসে<br>
+কলমটা হঠাৎ থেমে গেল।<br>
+একটা প্রশ্ন এসে দাঁড়াল সামনে,<br>
+খুব শান্ত, খুব স্পষ্ট —<br>
+"আর তুই?"</p>
+      <p class="stanza">আমি কি কখনো কারো সাথে<br>
+মিষ্টি মুখে মিথ্যা বলিনি?<br>
+মনে পড়ে, এক বান্ধবীর বিয়ের শাড়ি দেখে বলেছিলাম,<br>
+"অসাধারণ!"<br>
+অথচ ফেরার পথে আরেকজনকে বলেছিলাম,<br>
+"রংটা একদম মানায়নি।"<br>
+খুব ছোট্ট একটা কথা।<br>
+কিন্তু ছোট্ট কথারাও তো মুখোশ।<br>
+আমি যে পর্দার আড়ালের কথা শুনে কষ্ট পেয়েছিলাম,<br>
+আমিও তো কতবার পর্দার আড়ালে দাঁড়িয়েছি।</p>
+      <p class="stanza">আমি কি কখনো দরকারে কাউকে মনে করিনি?<br>
+মনে পড়ে, এক পুরনো সহপাঠীকে<br>
+চার বছর পর ফোন করেছিলাম,<br>
+কারণ তার মামা একটা অফিসে চাকরি করেন,<br>
+আর আমার একটা কাজ আটকে ছিল।<br>
+কাজটা হয়ে যাওয়ার পর আর ফোন করিনি।<br>
+সে নিশ্চয়ই টের পেয়েছিল।<br>
+হয়তো সে-ও আমার নিয়ে এমন একটা কবিতা লিখতে পারত,<br>
+"দরকারের বন্ধু" নামে।<br>
+আর তাতে আমার চেহারা হুবহু মিলে যেত।</p>
+      <p class="stanza">আমি কি কখনো অন্যের সাফল্যে<br>
+এক মুহূর্তের জন্য অস্বস্তি বোধ করিনি?<br>
+করেছি।<br>
+এক কলিগ যখন আমার চাওয়া প্রমোশনটা পেল,<br>
+আমি হাসিমুখে অভিনন্দন জানিয়েছিলাম,<br>
+আর বাসায় ফিরে বালিশে মুখ গুঁজে<br>
+অনেকক্ষণ কেঁদেছিলাম,<br>
+তার ব্যর্থতা কামনা না করলেও<br>
+তার সাফল্যে খুশিও হতে পারিনি।<br>
+সেই রাতের আমি আর হিংসার চোখের সেই বান্ধবী —<br>
+খুব বেশি দূরে না।</p>
+      <p class="stanza">আমি কি কখনো কাউকে কিছু না বলে<br>
+হারিয়ে যাইনি?<br>
+গিয়েছি।<br>
+এক বন্ধুর মেসেজ মাসের পর মাস খুলিনি,<br>
+কারণ তার জীবনের সমস্যাগুলো শুনতে<br>
+আমার ক্লান্ত লাগছিল।<br>
+আমি ভেবেছিলাম, পরে উত্তর দেব।<br>
+"পরে" আর কখনো আসেনি।<br>
+আজ আমি বুঝি, সে হয়তো<br>
+অনেক রাত সেই চ্যাট খুলে বসে ছিল,<br>
+আর ভেবেছিল, "আমি কী ভুল করলাম?"</p>
+      <p class="stanza">এই কবিতাটা লেখা আমার জন্য কঠিন।<br>
+অন্যের দোষ লেখা সহজ,<br>
+নিজের দোষ লিখতে হাত কাঁপে।<br>
+কিন্তু এটা না লিখলে বাকি বইটা মিথ্যা হয়ে যেত।<br>
+কারণ সত্যি কথা হলো —<br>
+আমরা সবাই কোনো না কোনো সময়<br>
+কারো জন্য মুখোশ পরেছি।<br>
+কেউ বেশি, কেউ কম।<br>
+কেউ ইচ্ছা করে, কেউ না জেনে।<br>
+মুখোশ শুধু "ওরা" পরে না।<br>
+"আমরা"ও পরি।</p>
+      <p class="stanza">তাই আজ রাতে আমি একটা তালিকা বানালাম।<br>
+সেই মানুষগুলোর, যাদের কাছে আমি ক্ষমা চাইতে চাই।<br>
+তিনটা নাম।<br>
+একটাকে কাল ফোন করব —<br>
+সেই বন্ধু, যার মেসেজ খুলিনি।<br>
+একটাকে একটা মেসেজ পাঠাব —<br>
+সেই সহপাঠী, যাকে কাজ শেষে ভুলে গিয়েছিলাম।<br>
+আর তৃতীয়জনকে কিছু বলব না,<br>
+শুধু তার পরের ভালো খবরে<br>
+সবার আগে, মন থেকে বলব — "অভিনন্দন।"<br>
+মুখোশ খোলার প্রথম ধাপ<br>
+নিজের মুখোশটা চেনা।<br>
+আজ আমি সেটা চিনেছি।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p15">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p16">পরের কবিতা: বন্ধুত্বের ছাঁটাই →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p16">
+    <div class="p-head">
+      <div class="label">কবিতা ১৬</div>
+      <h3>বন্ধুত্বের ছাঁটাই</h3>
+      <div class="meta"><span class="rt" data-for="p16"></span></div>
+    </div>
+    <div class="p-body" id="p16-body">
+      <p class="stanza">আমার বারান্দায় একটা গোলাপ গাছ আছে।<br>
+প্রথম বছর সে খুব ঝোপালো হয়েছিল,<br>
+চারদিকে ডালপালা, অনেক পাতা,<br>
+কিন্তু ফুল প্রায় নেই।<br>
+নার্সারির এক বৃদ্ধ মালি বলেছিলেন,<br>
+"ছাঁটতে হবে, আম্মা।<br>
+শুকনো ডাল, রোগা ডাল, ভেতরের দিকে বাড়া ডাল —<br>
+সব কেটে ফেলতে হবে।<br>
+তবেই সে ফুল দেবে।"<br>
+আমি ভয় পেয়েছিলাম।<br>
+মনে হয়েছিল গাছটা মরে যাবে।</p>
+      <p class="stanza">তবু কাঁচিটা হাতে নিলাম।<br>
+প্রথম ডালটা কাটতে হাত কাঁপছিল।<br>
+সবুজ, তাজা দেখতে একটা ডাল,<br>
+কিন্তু ভেতরের দিকে বেঁকে গিয়ে<br>
+অন্য ডালগুলোকে আলো থেকে আড়াল করছিল।<br>
+কাটার পর গাছটা কেমন ন্যাড়া দেখাল।<br>
+আমি অপরাধী অনুভব করলাম।<br>
+তিন সপ্তাহ পর<br>
+সেই গাছে প্রথম কুঁড়ি এলো।<br>
+তারপর আরেকটা, তারপর আরও।<br>
+সেই বসন্তে আমার বারান্দা ভরে গেল গোলাপে।</p>
+      <p class="stanza">বন্ধুত্বও এমন।<br>
+কিছু সম্পর্ক বাইরে থেকে সবুজ দেখায়,<br>
+কিন্তু ভেতরে ভেতরে তোমার আলো খেয়ে নেয়।<br>
+যে বন্ধু শুধু নেয়, কখনো দেয় না।<br>
+যে বন্ধু প্রতিটা দেখায় তোমাকে ছোট করে।<br>
+যে বন্ধু তোমার অন্য সম্পর্কগুলোকে বিষিয়ে দেয়।<br>
+তাদের ছাঁটতে ভয় লাগে।<br>
+মনে হয় জীবনটা ফাঁকা হয়ে যাবে,<br>
+একা হয়ে যাব, কেউ থাকবে না।<br>
+কিন্তু মালির কথাটা মনে রাখি —<br>
+ছাঁটাই মানে মেরে ফেলা না।<br>
+ছাঁটাই মানে বাঁচার জায়গা তৈরি করা।</p>
+      <p class="stanza">আমি একটা একটা করে ছাঁটাই করেছি।<br>
+কোনো ঝগড়া করে না,<br>
+কোনো নাটক করে না,<br>
+কোনো লম্বা অভিযোগের মেসেজ পাঠিয়ে না।<br>
+শুধু আস্তে আস্তে দূরে সরে এসেছি।<br>
+তাদের ফোনের উত্তর দিই, কিন্তু নিজে করি না।<br>
+দাওয়াতে যাই, কিন্তু কোণের টেবিলে বসি।<br>
+আমার জীবনের খবর আর তাদের কাছে পৌঁছায় না।<br>
+তারা হয়তো টেরও পায়নি,<br>
+অথবা পেয়েছে, কিন্তু কিছু বলেনি।<br>
+কিছু সম্পর্ক এভাবেই শেষ হয়,<br>
+শব্দ ছাড়া, কিন্তু সম্মান রেখে।</p>
+      <p class="stanza">একটা ভুল করেছিলাম প্রথমে।<br>
+খুব বেশি কেটে ফেলেছিলাম, খুব দ্রুত।<br>
+একটা ঝগড়ার পর রাগে<br>
+একজন সত্যিকারের বন্ধুকেও সরিয়ে দিয়েছিলাম,<br>
+যে শুধু একবার ভুল করেছিল।<br>
+মালি বলেছিলেন, "সব ডাল সমান না, আম্মা।<br>
+কোনটা রোগা আর কোনটা শুধু একটু বাঁকা,<br>
+সেটা বুঝতে হয়।<br>
+বাঁকা ডাল সোজা করা যায়।<br>
+রোগা ডাল কাটতে হয়।"<br>
+সেই বন্ধুর কাছে আমি ফিরে গিয়েছিলাম,<br>
+ক্ষমা চেয়েছিলাম।<br>
+সে হেসে বলেছিল, "এত দেরি করলি কেন?"</p>
+      <p class="stanza">এখন আমার বন্ধুর তালিকা ছোট।<br>
+অনেক ছোট।<br>
+আগের অর্ধেকও না।<br>
+কিন্তু প্রতিটা নাম একটা ফুলের মতো।<br>
+প্রতিটা সম্পর্কে আলো আছে, বাতাস আছে,<br>
+বেড়ে ওঠার জায়গা আছে।<br>
+আমি আর জোর করে কাউকে রাখি না,<br>
+আর কাউকে ধরে রাখার জন্য নিজেকে ছোট করি না।<br>
+ছাঁটা গাছের মতো আমিও<br>
+একটু ন্যাড়া, একটু একা দেখাই হয়তো।<br>
+কিন্তু আমার বারান্দায় এখন গোলাপ ফোটে।</p>
+      <p class="stanza">আর আমি জানি, ছাঁটাই একবারের কাজ না।<br>
+প্রতি বছর করতে হয়।<br>
+নতুন ডাল গজায়, কিছু ডাল আবার রোগা হয়।<br>
+নতুন মানুষ আসে, কিছু মানুষ আবার বদলে যায়।<br>
+তাই কাঁচিটা আমি হাতের কাছে রাখি,<br>
+কিন্তু খুব যত্নে।<br>
+প্রতিটা কাটার আগে ভাবি, দেখি, অপেক্ষা করি।<br>
+কারণ ছাঁটাইয়ের আসল উদ্দেশ্য<br>
+কাউকে বাদ দেওয়া না —<br>
+বরং যারা থাকবে,<br>
+তাদের ফুল ফোটার জন্য<br>
+যথেষ্ট আলো রেখে দেওয়া।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p16">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p17">পরের কবিতা: পাশে দাঁড়ানো মানুষ →</a>
+    </div>
+  </article>
+
+  <div class="khanda" id="k5">
+    <div class="k-icon k-umbrella" aria-hidden="true"></div>
+    <div class="k-label">খণ্ড পাঁচ</div>
+    <h2>যারা থেকে যায়</h2>
+  </div>
+
+  <article class="poem" id="p17">
+    <div class="p-head">
+      <div class="label">কবিতা ১৭</div>
+      <h3>পাশে দাঁড়ানো মানুষ</h3>
+      <div class="meta"><span class="rt" data-for="p17"></span></div>
+    </div>
+    <div class="p-body" id="p17-body">
+      <p class="stanza">সে কখনো বড় বড় কথা বলে না।<br>
+"আমি তোর জন্য জান দিয়ে দেব" —<br>
+এমন কথা তার মুখে কখনো শুনিনি।<br>
+জন্মদিনে তার শুভেচ্ছা সবচেয়ে ছোট,<br>
+"শুভ জন্মদিন, ভালো থাকিস।" ব্যস।<br>
+কোনো লম্বা পোস্ট না, কোনো ছবির কোলাজ না।<br>
+প্রথম প্রথম আমার একটু খারাপও লাগত।<br>
+ভাবতাম, অন্যরা কত সুন্দর করে লেখে,<br>
+আর ও এত কম কথা বলে।<br>
+তারপর জীবন আমাকে শিখিয়েছে,<br>
+কে কত কথা বলে, সেটা না —<br>
+কে কখন পাশে এসে দাঁড়ায়, সেটাই আসল।</p>
+      <p class="stanza">যেদিন আমার চাকরিটা চলে গেল,<br>
+সবাই মেসেজ পাঠাল — "ইশ, খুব খারাপ লাগছে।"<br>
+সে কিছু পাঠাল না।<br>
+সন্ধ্যায় দরজায় কলিং বেল।<br>
+খুলে দেখি সে দাঁড়িয়ে,<br>
+হাতে একটা খাবারের বাক্স,<br>
+আর একটা কাগজে লেখা কয়েকটা অফিসের নাম,<br>
+যেখানে নতুন পদ খালি আছে।<br>
+সে বলল, "খেয়ে নে আগে। তারপর দেখি কী করা যায়।"<br>
+সেই রাতে আমরা দুজন বসে<br>
+আমার নতুন সিভি বানালাম, রাত দুটো পর্যন্ত।</p>
+      <p class="stanza">সে কখনো আমার সমস্যা বড় করে দেখায় না।<br>
+আবার ছোটও করে না।<br>
+"এটা কিছুই না" বলে উড়িয়েও দেয় না,<br>
+"সর্বনাশ!" বলে আতঙ্কও ছড়ায় না।<br>
+সে শুধু শোনে, পুরোটা, মন দিয়ে।<br>
+তারপর জিজ্ঞেস করে,<br>
+"তুই কী চাস? আমি শুধু শুনব,<br>
+নাকি কিছু করব?"<br>
+এই প্রশ্নটা কেউ আমাকে কখনো করেনি।<br>
+সবাই হয় উপদেশ দেয়, নয়তো সহানুভূতি।<br>
+সে জানতে চায় আমার কী দরকার।</p>
+      <p class="stanza">তার সাথে আমার সপ্তাহের পর সপ্তাহ কথা হয় না।<br>
+সে নিজের জীবনে ব্যস্ত, আমি আমার জীবনে।<br>
+কোনো রাগ নেই, কোনো অভিমান নেই।<br>
+আমরা জানি, দরকার হলে একটা ফোন যথেষ্ট।<br>
+একবার মাঝরাতে আমার বাসার পানির পাইপ ফেটে গেল,<br>
+পুরো ঘর পানিতে ভাসছে।<br>
+আমি দিশেহারা হয়ে তাকে ফোন করলাম।<br>
+সে কোনো প্রশ্ন না করে বলল, "আসছি।"<br>
+আধা ঘণ্টা পর সে এলো, সাথে তার ভাই আর একটা রেঞ্চ।<br>
+ভোর পর্যন্ত আমরা তিনজন মেঝে মুছলাম।<br>
+সকালে সে চলে যাওয়ার সময় শুধু বলল,<br>
+"ঘুমা এখন। আমি অফিসে যাচ্ছি।"</p>
+      <p class="stanza">পাশে দাঁড়ানো মানুষেরা নীরব হয়।<br>
+তারা নিজেদের ভালো কাজের ঢোল পেটায় না।<br>
+তারা সাহায্য করে, তারপর ভুলে যায়।<br>
+তুমি ধন্যবাদ দিতে গেলে<br>
+তারা অবাক হয়ে বলে, "আরে, এটা আবার কী?"<br>
+তাদের কাছে বন্ধুত্ব কোনো লেনদেন না,<br>
+কোনো হিসাবের খাতা না।<br>
+এটা একটা স্বাভাবিক জিনিস,<br>
+শ্বাস নেওয়ার মতো।<br>
+তুমি কি কাউকে ধন্যবাদ দাও<br>
+তোমার জন্য শ্বাস নেওয়ার জন্য?</p>
+      <p class="stanza">আমি তার মতো হতে চাই।<br>
+এখনো পারিনি পুরোপুরি।<br>
+এখনো মাঝে মাঝে মনে মনে হিসাব রাখি —<br>
+আমি এত করলাম, সে কী করল?<br>
+এখনো কখনো কখনো বড় কথা বলে<br>
+ছোট কাজ করি।<br>
+কিন্তু চেষ্টা করছি।<br>
+গত মাসে এক কলিগের মা অসুস্থ হলেন।<br>
+আমি কোনো মেসেজ পাঠালাম না।<br>
+হাসপাতালে গেলাম, এক বাক্স ফল নিয়ে,<br>
+আর তাকে বললাম, "আমি আছি। বলো, কী লাগবে।"<br>
+তার চোখে যে আলোটা দেখলাম,<br>
+সেটা আমি চিনি।<br>
+সেই আলোটা আমার চোখেও জ্বলেছিল,<br>
+সেই সন্ধ্যায়, খাবারের বাক্সের সামনে।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p17">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p18">পরের কবিতা: যে বন্ধু সত্যি কথা বলে →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p18">
+    <div class="p-head">
+      <div class="label">কবিতা ১৮</div>
+      <h3>যে বন্ধু সত্যি কথা বলে</h3>
+      <div class="meta"><span class="rt" data-for="p18"></span></div>
+    </div>
+    <div class="p-body" id="p18-body">
+      <p class="stanza">সবাই আমার কবিতার প্রশংসা করে।<br>
+"অসাধারণ!" "মন ছুঁয়ে গেল!" "তুই তো কবি!"<br>
+শুধু একজন বলে,<br>
+"এই লাইনটা দুর্বল। আর শেষটা তাড়াহুড়ো লাগছে।"<br>
+প্রথমবার শুনে আমার খুব রাগ হয়েছিল।<br>
+ভেবেছিলাম, ও হিংসা করে।<br>
+অথবা আমাকে ছোট করতে চায়।<br>
+তিন দিন ওর সাথে কথা বলিনি।<br>
+তারপর সেই কবিতাটা আবার পড়লাম,<br>
+ওর চোখ দিয়ে।<br>
+আর বুঝলাম, ও ঠিক বলেছিল।<br>
+প্রতিটা শব্দে ঠিক।</p>
+      <p class="stanza">সত্যি কথা বলা বন্ধু খুব বিরল।<br>
+বেশির ভাগ মানুষ মিষ্টি কথা বলে,<br>
+কারণ মিষ্টি কথা সহজ, নিরাপদ।<br>
+কেউ রাগ করে না, কেউ কষ্ট পায় না।<br>
+সবাই খুশি থাকে, সম্পর্ক মসৃণ থাকে।<br>
+কিন্তু মিষ্টি কথায় কেউ বড় হয় না।<br>
+একটা গাছকে শুধু চিনি দিলে সে বাঁচে না।<br>
+তার মাটি লাগে, রোদ লাগে,<br>
+আর মাঝে মাঝে একটু কঠিন বাতাস,<br>
+যাতে তার শিকড় গভীরে যায়।</p>
+      <p class="stanza">ও আমাকে অনেক কঠিন কথা বলেছে।<br>
+"তুই ওই সম্পর্কে নিজেকে হারিয়ে ফেলছিস।"<br>
+"তোর রাগটা ন্যায্য, কিন্তু তোর কথাগুলো না।"<br>
+"তুই এই চাকরিতে খুশি না, শুধু ভয়ে ছাড়ছিস না।"<br>
+প্রতিটা কথা একটা আয়নার মতো,<br>
+যেখানে আমি নিজের এমন চেহারা দেখেছি,<br>
+যেটা দেখতে চাইনি।<br>
+প্রতিবার আমি রেগেছি, কেঁদেছি, তর্ক করেছি।<br>
+আর প্রতিবার, কিছুদিন পর,<br>
+চুপচাপ মেনে নিয়েছি।<br>
+কারণ সে ভুল ছিল না।<br>
+কখনো না।</p>
+      <p class="stanza">কিন্তু ওর সত্যিগুলোর একটা বিশেষ রূপ আছে।<br>
+সে কখনো সবার সামনে বলে না।<br>
+সবসময় একা, শান্ত গলায়,<br>
+আমার চোখের দিকে তাকিয়ে।<br>
+সে কখনো আমাকে অপমান করে বলে না।<br>
+বলে যত্ন নিয়ে, ভালোবেসে।<br>
+আর প্রতিটা কঠিন কথার পরে সে থাকে।<br>
+চলে যায় না।<br>
+বলে, "আমি জানি এটা শুনতে খারাপ লাগছে।<br>
+কিন্তু আমি তোর পাশে আছি,<br>
+তুই যা-ই সিদ্ধান্ত নিস।"<br>
+এখানেই পার্থক্য।<br>
+নিষ্ঠুর মানুষ সত্যি বলে আঘাত করতে।<br>
+ভালো বন্ধু সত্যি বলে বাঁচাতে।</p>
+      <p class="stanza">আমি এখন শিখেছি ওকে প্রশ্ন করতে।<br>
+কোনো বড় সিদ্ধান্তের আগে,<br>
+কোনো নতুন লেখা প্রকাশের আগে,<br>
+কোনো রাগী মেসেজ পাঠানোর আগে।<br>
+"সত্যি করে বল, কেমন হয়েছে?"<br>
+আর সে বলে।<br>
+কখনো "দারুণ!" — আর আমি জানি সেটা সত্যি।<br>
+কখনো "আরেকবার ভাব।" — আর আমি ভাবি।<br>
+ওর একটা "দারুণ" আমার কাছে<br>
+হাজারটা অচেনা প্রশংসার চেয়ে দামি।<br>
+কারণ আমি জানি, সে মিথ্যা বলবে না।<br>
+এমনকি আমাকে খুশি করার জন্যও না।</p>
+      <p class="stanza">একদিন আমি ওকে জিজ্ঞেস করেছিলাম,<br>
+"তোর ভয় লাগে না? যদি আমি রাগ করে চলে যাই?"<br>
+ও একটু হেসে বলেছিল,<br>
+"লাগে। প্রতিবার লাগে।<br>
+কিন্তু তোকে মিথ্যা বলে রাখার চেয়ে<br>
+সত্যি বলে হারানো ভালো।<br>
+আর যদি তুই সত্যিকারের বন্ধু হোস,<br>
+তুই ফিরে আসবি।"<br>
+আমি ফিরে এসেছি।<br>
+প্রতিবার।<br>
+আর এখন আমিও চেষ্টা করি<br>
+অন্যদের কাছে এমন একজন হতে —<br>
+যে সত্যি বলে, যত্ন নিয়ে,<br>
+আর তারপর চলে যায় না।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p18">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p19">পরের কবিতা: বিশ্বস্ত একজন →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p19">
+    <div class="p-head">
+      <div class="label">কবিতা ১৯</div>
+      <h3>বিশ্বস্ত একজন</h3>
+      <div class="meta"><span class="rt" data-for="p19"></span></div>
+    </div>
+    <div class="p-body" id="p19-body">
+      <p class="stanza">আমাদের প্রথম দেখা ক্লাস থ্রিতে,<br>
+স্কুলের গেটে, বৃষ্টির দিনে।<br>
+আমার ছাতা ছিল না, ওর ছিল।<br>
+একটা ছোট্ট লাল ছাতা,<br>
+যেটার নিচে দুজন ঠিকমতো ধরে না।<br>
+তবু সে আমাকে ডেকে নিল।<br>
+আমরা দুজন অর্ধেক ভিজে, অর্ধেক শুকনো,<br>
+হাঁটতে হাঁটতে বাসা পর্যন্ত গেলাম।<br>
+সেদিন থেকে আজ পর্যন্ত<br>
+প্রায় পঁচিশ বছর।<br>
+ছাতাটা অনেক আগে হারিয়ে গেছে।<br>
+আমরা হারাইনি।</p>
+      <p class="stanza">এই পঁচিশ বছরে অনেক কিছু বদলেছে।<br>
+আমরা আলাদা স্কুলে গেলাম, আলাদা কলেজে।<br>
+সে চলে গেল অন্য শহরে, আমি থেকে গেলাম।<br>
+তার বিয়ে হলো, আমার হয়নি।<br>
+তার দুটো বাচ্চা, আমার একটা বিড়াল।<br>
+আমাদের জীবন দুটো আলাদা নদীর মতো<br>
+আলাদা দিকে বয়ে গেছে।<br>
+তবু কোথাও না কোথাও, মাটির নিচে,<br>
+দুটো নদী এখনো জোড়া লাগানো।<br>
+একই জলের উৎস, একই পুরনো বৃষ্টি।</p>
+      <p class="stanza">সে আমার সব গোপন কথা জানে।<br>
+পঁচিশ বছরের সব।<br>
+প্রথম প্রেম, প্রথম ভাঙন,<br>
+প্রথম চাকরির ভয়, বাবার অসুখের রাত,<br>
+সেই বোকামি, যেটা আমি আর কাউকে বলিনি।<br>
+সে কখনো একটাও কাউকে বলেনি।<br>
+একবারও না।<br>
+এমনকি আমাদের মধ্যে যখন ঝগড়া হয়েছিল,<br>
+এক বছর কথা বন্ধ ছিল —<br>
+তখনও না।<br>
+রাগের মধ্যেও সে আমার গোপন কথাগুলো<br>
+একটা সিন্দুকে তালা দিয়ে রেখেছিল।<br>
+বিশ্বস্ততা মানে এটাই —<br>
+ভালোবাসার দিনে না, রাগের দিনেও বিশ্বাস রাখা।</p>
+      <p class="stanza">আমাদের ঝগড়াটা ছিল একটা বোকামি নিয়ে।<br>
+এখন আর মনে নেই কী ছিল ঠিক।<br>
+এক বছর কেউ কাউকে ফোন করিনি,<br>
+দুজনেই অভিমানে, দুজনেই অপেক্ষায়।<br>
+তারপর একদিন আমার জ্বর হলো, খুব জ্বর।<br>
+কেউ তাকে খবর দেয়নি,<br>
+তবু সে কীভাবে যেন জেনে গেল।<br>
+দরজায় কলিং বেল, আর সে দাঁড়িয়ে,<br>
+হাতে আমার প্রিয় স্যুপের বাটি,<br>
+যেটা শুধু সে-ই জানে কীভাবে বানাতে হয়।<br>
+কোনো কথা হলো না ঝগড়া নিয়ে।<br>
+সে শুধু বলল, "বোকা। আগে বলিসনি কেন?"<br>
+আর এক বছরের দূরত্ব এক মুহূর্তে গলে গেল।</p>
+      <p class="stanza">বিশ্বস্ত বন্ধু মানে সবসময় পাশে থাকা না।<br>
+সে পাশে নেই, অনেক বছর।<br>
+অন্য শহরে, অন্য সংসারে, অন্য ব্যস্ততায়।<br>
+মাসে হয়তো একবার কথা হয়, কখনো তা-ও না।<br>
+কিন্তু আমি জানি, যেকোনো রাতে,<br>
+যেকোনো বিপদে, যেকোনো আনন্দে,<br>
+একটা ফোন করলে সে ধরবে।<br>
+আর যদি না ধরে, তাহলে জানব<br>
+নিশ্চয়ই কোনো কারণ আছে,<br>
+আর সে যত তাড়াতাড়ি পারে ফোন করবে।<br>
+এই নিশ্চয়তাটুকু — এটাই বিশ্বস্ততা।<br>
+প্রতিদিনের উপস্থিতি না,<br>
+প্রতিটা দিনের ভরসা।</p>
+      <p class="stanza">পঁচিশ বছরে আমি অনেক মুখোশ দেখেছি।<br>
+অনেক মিষ্টি মিথ্যা, অনেক নীরব ছুরি,<br>
+অনেক দরকারের হাসি, অনেক হঠাৎ উধাও।<br>
+প্রতিটা মুখোশ আমাকে একটু ভেঙেছে,<br>
+একটু সতর্ক করেছে, একটু কঠিন করেছে।<br>
+তবু আমি পুরোপুরি বিশ্বাস হারাইনি।<br>
+কারণ প্রতিবার ভেঙে পড়ার পর<br>
+আমি মনে করেছি সেই লাল ছাতাটার কথা।<br>
+বৃষ্টির দিন, ক্লাস থ্রি,<br>
+একটা ছোট্ট মেয়ে, যে কিছু না ভেবে<br>
+নিজের অর্ধেক ছাতা একজন অচেনাকে দিয়েছিল।<br>
+যতদিন পৃথিবীতে এমন একজন আছে,<br>
+ততদিন "বন্ধু" শব্দটা মিথ্যা হতে পারে না।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p19">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#p20">পরের কবিতা: মুখোশ খোলার পরে →</a>
+    </div>
+  </article>
+
+  <article class="poem" id="p20">
+    <div class="p-head">
+      <div class="label">কবিতা ২০</div>
+      <h3>মুখোশ খোলার পরে</h3>
+      <div class="meta"><span class="rt" data-for="p20"></span></div>
+    </div>
+    <div class="p-body" id="p20-body">
+      <p class="stanza">এই বইয়ের প্রথম পাতায় আমি লিখেছিলাম,<br>
+"বন্ধু" শব্দটা একটা মুখোশ।<br>
+এখন শেষ পাতায় এসে<br>
+আমি সেই কথাটা একটু বদলাতে চাই।<br>
+শব্দটা মুখোশ না।<br>
+শব্দটা একটা মুখ —<br>
+একটা সত্যিকারের, উষ্ণ, জীবন্ত মুখ।<br>
+শুধু অনেকে সেই মুখের ওপর<br>
+নিজেদের মুখোশ পরে নেয়,<br>
+কারণ আসল মুখটা এত সুন্দর<br>
+যে সবাই সেটা পরতে চায়।</p>
+      <p class="stanza">আমি অনেক মুখোশ খুলেছি এই পাতাগুলোয়।<br>
+মিষ্টি মিথ্যুক, দরকারের অতিথি,<br>
+হিংসার চোখ, আসরের ভাঁড়,<br>
+হঠাৎ উধাও, চুপিচুপি শত্রু,<br>
+গল্পের ফেরিওয়ালা, পিঠের ছুরি,<br>
+সুতো টানা হাত, দুই মুখের মানুষ,<br>
+ঝামেলার চুম্বক, কিছুদিনের অতিথি।<br>
+আর একটা মুখোশ খুলেছি,<br>
+যেটা খোলা সবচেয়ে কঠিন ছিল —<br>
+আমার নিজের।</p>
+      <p class="stanza">মুখোশ খোলার পরে কী থাকে?<br>
+প্রথমে একটু ফাঁকা লাগে।<br>
+অনেক মানুষ চলে যায়, অনেক সম্পর্ক শেষ হয়।<br>
+ফোনের তালিকা ছোট হয়ে যায়,<br>
+দাওয়াতের সংখ্যা কমে যায়,<br>
+জন্মদিনের শুভেচ্ছা অর্ধেক হয়ে যায়।<br>
+মনে হয়, আমি কি খুব কঠিন হয়ে গেলাম?<br>
+খুব সন্দেহপ্রবণ? খুব একা?<br>
+এই প্রশ্নগুলো আসে, আসাটা স্বাভাবিক।<br>
+কিন্তু তারপর আস্তে আস্তে<br>
+ফাঁকা জায়গাগুলো আলোয় ভরে যায়।</p>
+      <p class="stanza">কারণ মুখোশ খোলার পরে যারা থাকে,<br>
+তারা সত্যিকারের।<br>
+খুব কম, কিন্তু খাঁটি সোনার মতো।<br>
+পাশে দাঁড়ানো মানুষ,<br>
+যে খাবারের বাক্স নিয়ে আসে।<br>
+সত্যি কথা বলা বন্ধু,<br>
+যে কঠিন কথা বলে, আর চলে যায় না।<br>
+লাল ছাতার মেয়েটা,<br>
+যে পঁচিশ বছর ধরে একটা সিন্দুক পাহারা দিচ্ছে।<br>
+আর সেই হাসপাতালের দুজন,<br>
+যারা কমেন্ট না করে সরাসরি চলে এসেছিল।<br>
+এদের নিয়েই আমার পৃথিবী।<br>
+ছোট, কিন্তু সম্পূর্ণ।</p>
+      <p class="stanza">আমি আর মুখোশ পরা মানুষদের ঘৃণা করি না।<br>
+অনেকেই ভয় থেকে মুখোশ পরে —<br>
+হারানোর ভয়, একা হওয়ার ভয়,<br>
+নিজেকে যথেষ্ট না মনে করার ভয়।<br>
+আমিও সেই ভয় চিনি।<br>
+আমিও একসময় পরেছিলাম।<br>
+তাদের জন্য আমার একটা নীরব প্রার্থনা আছে —<br>
+একদিন যেন তারাও এমন কাউকে পায়,<br>
+যার সামনে মুখোশ খুলে রাখা যায়,<br>
+আর যে তাদের আসল মুখটা দেখে<br>
+তবুও থেকে যায়।</p>
+      <p class="stanza">আর তুমি, যে এই বই পড়ছো —<br>
+তোমার জীবনেও নিশ্চয়ই কিছু মুখোশ আছে।<br>
+কাউকে হয়তো চিনেছো এই পাতাগুলোয়,<br>
+কাউকে হয়তো এখনো চেনোনি।<br>
+আমি তোমাকে বলব না সবাইকে সন্দেহ করো।<br>
+সেটা আরেকটা কারাগার।<br>
+শুধু বলব, চোখ খোলা রাখো।<br>
+কথা না, কাজ দেখো।<br>
+সুখের দিনে কে হাসে, সেটা না —<br>
+দুঃখের দিনে কে আসে, সেটা দেখো।<br>
+আর নিজেও এমন একজন হও,<br>
+যার কোনো মুখোশ লাগে না।</p>
+      <p class="stanza">এই বইয়ের শেষ লাইনটা আমি<br>
+সেই পুরনো খাতায় ফিরে গিয়ে লিখতে চাই,<br>
+যেখানে ক্লাস টুর একটা শিশু<br>
+তিনবার লিখেছিল — বন্ধু, বন্ধু, বন্ধু।<br>
+সেই শিশুটা অনেক ঠকেছে, অনেক কেঁদেছে,<br>
+অনেক মুখোশের পেছনে অনেক মুখ দেখেছে।<br>
+তবু সে আজও বিশ্বাস করে।<br>
+একটু সতর্ক হয়ে, একটু বড় হয়ে,<br>
+কিন্তু বিশ্বাস করে।<br>
+তাই আজ সে চতুর্থবার লিখছে শব্দটা,<br>
+এবার অনেক পরিষ্কার হাতে,<br>
+অনেক জেনেশুনে —<br>
+বন্ধু।<br>
+আর এবার সে জানে,<br>
+শব্দটার নিচে কার কার নাম লেখা আছে।</p>
+    </div>
+    <div class="p-foot">
+      <button class="copy-btn" data-copy="p20">⧉ কবিতাটি কপি করুন</button>
+      <a class="next" href="#toc">— শেষ — · সূচিপত্রে ফিরুন ↑</a>
+    </div>
+  </article>
+
+  <div class="author-card reveal">
+    <div class="k-label">কবি পরিচিতি</div>
+    <h3>নুরজাহান আঁখি</h3>
+    <p>চট্টগ্রামের মেয়ে। কবিতা, ছোটগল্প, উপন্যাস, ভূতের গল্প আর গান লেখেন। তাঁর সব লেখা এক জায়গায় রাখা আছে নিজের সাহিত্যভুবন <b>আঁখির লেখালয়</b>-এ।</p>
+    <p style="margin-top:.8rem;color:var(--ink-soft);font-style:italic">আমার শব্দ, আমার গল্প, আমার পৃথিবী।</p>
+  </div>
+
+</main>
+
+<footer>
+  © নুরজাহান আঁখি · <a href="https://akhisliterary-haven.github.io/akhis-lekhaghor/">আঁখির লেখালয়</a>
+</footer>
+
+<a href="#" class="to-top" id="toTop" aria-label="ওপরে যান">↑</a>
+<div class="toast" id="toast">কপি হয়েছে</div>
+
+<script>
+(function(){
+  var bnD = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  function toBn(n){ return String(n).replace(/\d/g,function(d){return bnD[d];}); }
+
+  /* reading time — poems read slower, about 110 words a minute */
+  document.querySelectorAll('.poem').forEach(function(p){
+    var body = document.getElementById(p.id + '-body'); if(!body) return;
+    var words = body.textContent.trim().split(/\s+/).length;
+    var mins = Math.max(1, Math.round(words / 110));
+    document.querySelectorAll('.rt[data-for="'+p.id+'"]').forEach(function(el){
+      el.textContent = 'পড়তে সময় লাগবে প্রায় ' + toBn(mins) + ' মিনিট';
+    });
+  });
+
+  /* text size */
+  var root = document.documentElement;
+  var base = parseFloat(getComputedStyle(root).getPropertyValue('--fs')) || 19, size = base;
+  try{ var s = localStorage.getItem('bm-fs'); if(s) size = parseFloat(s); }catch(e){}
+  function apply(){ root.style.setProperty('--fs', size + 'px'); try{ localStorage.setItem('bm-fs', size); }catch(e){} }
+  apply();
+  document.getElementById('fsUp').onclick = function(){ size = Math.min(28, size + 1); apply(); };
+  document.getElementById('fsDown').onclick = function(){ size = Math.max(14, size - 1); apply(); };
+  document.getElementById('fsReset').onclick = function(){ size = base; apply(); };
+
+  /* night / day */
+  var themeBtn = document.getElementById('theme');
+  try{ if(localStorage.getItem('bm-theme') === 'day') document.body.classList.add('day'); }catch(e){}
+  function syncTheme(){ themeBtn.textContent = document.body.classList.contains('day') ? '☾' : '☀'; }
+  syncTheme();
+  themeBtn.onclick = function(){
+    document.body.classList.toggle('day'); syncTheme();
+    try{ localStorage.setItem('bm-theme', document.body.classList.contains('day') ? 'day' : 'night'); }catch(e){}
+  };
+
+  /* copy a poem */
+  var toast = document.getElementById('toast');
+  function showToast(t){ toast.textContent = t; toast.classList.add('show'); setTimeout(function(){ toast.classList.remove('show'); }, 1800); }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); showToast('কপি হয়েছে'); }catch(e){ showToast('কপি করা গেল না'); }
+    document.body.removeChild(ta);
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.onclick = function(){
+      var id = btn.getAttribute('data-copy'), p = document.getElementById(id);
+      var stanzas = Array.prototype.map.call(document.querySelectorAll('#' + id + '-body .stanza'), function(s){ return s.innerText.trim(); });
+      var text = p.querySelector('.p-head h3').innerText + '\nনুরজাহান আঁখি\n\n' + stanzas.join('\n\n') + '\n\n— বন্ধু নামের মুখোশ';
+      if(navigator.clipboard && window.isSecureContext){
+        navigator.clipboard.writeText(text).then(function(){ showToast('কপি হয়েছে'); }, function(){ fallbackCopy(text); });
+      } else { fallbackCopy(text); }
+    };
+  });
+
+  /* progress + back to top */
+  var bar = document.getElementById('progress'), top = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    var h = document.documentElement.scrollHeight - innerHeight;
+    bar.style.width = (h > 0 ? (scrollY / h) * 100 : 0) + '%';
+    top.classList.toggle('on', scrollY > 900);
+  }, {passive:true});
+})();
+</script>
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+  window.addEventListener('load', function(){ document.body.classList.add('loaded'); });
+  setTimeout(function(){ document.body.classList.add('loaded'); }, 2500);
+  if(reduce || !('IntersectionObserver' in window)){ root.classList.remove('js'); return; }
+
+  document.querySelectorAll('.cover h1 .w').forEach(function(w,i){ w.style.animationDelay = (0.4 + i*0.45) + 's'; });
+
+  var targets = document.querySelectorAll('.stanza, .khanda, .p-head, .p-foot');
+  targets.forEach(function(t){ t.classList.add('reveal'); });
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:.12, rootMargin:'0px 0px -6% 0px'});
+  document.querySelectorAll('.reveal').forEach(function(t){ io.observe(t); });
+
+  /* background: a little slow confetti — circles, triangles and tiny masks in the book's colours */
+  var cv = document.createElement('canvas'); cv.id = 'confetti'; document.body.insertBefore(cv, document.body.firstChild);
+  var ctx = cv.getContext('2d'), W, H, dpr = Math.min(2, window.devicePixelRatio || 1);
+  function size(){ W = innerWidth; H = innerHeight; cv.width = W*dpr; cv.height = H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); }
+  size(); addEventListener('resize', size);
+  var COLS = ['255,122,89','242,193,78','79,195,180','232,106,146'];
+  var P = [], n = W < 600 ? 12 : 22;
+  function mk(first){ return {x:Math.random()*W, y:first ? Math.random()*H : -20, s:3+Math.random()*5, v:.15+Math.random()*.3,
+    r:Math.random()*6.28, vr:(Math.random()-.5)*.012, k:Math.floor(Math.random()*3), c:COLS[Math.floor(Math.random()*COLS.length)], ph:Math.random()*6.28}; }
+  for(var i=0;i<n;i++) P.push(mk(true));
+  function frame(){
+    ctx.clearRect(0,0,W,H);
+    var a = document.body.classList.contains('day') ? .35 : .28;
+    P.forEach(function(p,i){
+      p.y += p.v; p.r += p.vr; p.ph += .01; p.x += Math.sin(p.ph)*.25;
+      if(p.y > H + 20){ P[i] = mk(false); return; }
+      ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.r); ctx.fillStyle = 'rgba('+p.c+','+a+')';
+      ctx.beginPath();
+      if(p.k === 0){ ctx.arc(0,0,p.s*.6,0,Math.PI*2); }
+      else if(p.k === 1){ ctx.moveTo(0,-p.s); ctx.lineTo(p.s*.9,p.s*.6); ctx.lineTo(-p.s*.9,p.s*.6); ctx.closePath(); }
+      else { ctx.ellipse(0,0,p.s*1.4,p.s*.7,0,0,Math.PI*2); ctx.fill(); ctx.globalCompositeOperation='destination-out';
+             ctx.beginPath(); ctx.arc(-p.s*.55,0,p.s*.25,0,Math.PI*2); ctx.arc(p.s*.55,0,p.s*.25,0,Math.PI*2); }
+      ctx.fill(); ctx.restore();
+    });
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
