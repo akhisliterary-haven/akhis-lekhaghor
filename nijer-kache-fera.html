@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="bn" class="js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>নিজের কাছে ফেরা — নুরজাহান আঁখি | আঁখির লেখালয়</title>
+<meta name="description" content="নিজের কাছে ফেরা — নুরজাহান আঁখির লেখা জীবন, মন আর বেঁচে থাকার বই। জীবনদর্শন, আত্মউন্নয়ন, অনুপ্রেরণা আর গভীর ভাবনা, সহজ ভাষায়।">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="আঁখির লেখালয়">
+<meta property="og:title" content="নিজের কাছে ফেরা — নুরজাহান আঁখি | আঁখির লেখালয়">
+<meta property="og:description" content="আমরা সারাজীবন কিছু একটা খুঁজি। এই বই সেই খোঁজার গল্প—জীবন, মন, ভয়, ব্যর্থতা, ক্ষমা আর শান্তি নিয়ে সহজ ভাষার ভাবনা।">
+<meta property="og:url" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/nijer-kache-fera.html">
+<meta property="og:image" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/assets/share/nijer-kache-fera.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="bn_BD">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="নিজের কাছে ফেরা — নুরজাহান আঁখি | আঁখির লেখালয়">
+<meta name="twitter:description" content="আমরা সারাজীবন কিছু একটা খুঁজি। এই বই সেই খোঁজার গল্প—জীবন, মন, ভয়, ব্যর্থতা, ক্ষমা আর শান্তি নিয়ে সহজ ভাষার ভাবনা।">
+<meta name="twitter:image" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/assets/share/nijer-kache-fera.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Noto+Serif+Bengali:wght@400;600;700&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#111520;
+    --bg2:#181d2b;
+    --ink:#ede7dc;
+    --ink-soft:#9ea3b0;
+    --gold:#eaa77a;
+    --gold-soft:rgba(234,167,122,.14);
+    --sage:#86b9a2;
+    --rose:#d98a8f;
+    --line:rgba(237,231,220,.1);
+    --card:rgba(24,29,43,.86);
+    --fs:19px;
+  }
+  body.day{
+    --bg:#f7f2ea;
+    --bg2:#eee6d8;
+    --ink:#22242b;
+    --ink-soft:#656a74;
+    --gold:#a85f33;
+    --gold-soft:rgba(168,95,51,.1);
+    --sage:#3e7a62;
+    --rose:#a24a52;
+    --line:rgba(34,36,43,.12);
+    --card:rgba(255,252,247,.9);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{background:var(--bg);color:var(--ink);font-family:'Noto Serif Bengali','Tiro Bangla',serif;line-height:1.95;transition:background .5s,color .5s;overflow-x:hidden}
+
+  .topbar{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem 1rem;
+    background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);font-family:'Hind Siliguri',sans-serif}
+  .topbar a.home{color:var(--ink-soft);text-decoration:none;font-size:.92rem;white-space:nowrap}
+  .topbar a.home:hover{color:var(--gold)}
+  .controls{display:flex;align-items:center;gap:.35rem}
+  .controls button{font-family:'Hind Siliguri',sans-serif;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;
+    min-width:2.4rem;height:2.1rem;padding:0 .7rem;cursor:pointer;font-size:.95rem;transition:.25s}
+  .controls button:hover{border-color:var(--gold);color:var(--gold)}
+  .controls .lbl{font-size:.82rem;color:var(--ink-soft);margin-right:.15rem}
+  @media (max-width:430px){ .controls .lbl,.topbar a.home span{display:none} }
+  .progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--sage),var(--gold),var(--rose))}
+
+  /* ---------- cover: a winding path at dawn leading to one lit window ---------- */
+  .cover{position:relative;min-height:94vh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
+    text-align:center;padding:13vh 1.5rem 5.5rem;background:#111520}
+  .scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .sun{transform:translateY(120px);transform-box:fill-box}
+  .loaded .sun{animation:rise 7s .4s cubic-bezier(.2,.6,.2,1) forwards}
+  @keyframes rise{to{transform:translateY(0)}}
+  .sunglow{opacity:.15}
+  .loaded .sunglow{animation:glow 7s .4s ease forwards}
+  @keyframes glow{to{opacity:.85}}
+  .path{fill:none;stroke:#f3d2b3;stroke-width:3;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;opacity:.85}
+  .loaded .path{animation:walk 5.5s 1s ease-in-out forwards}
+  @keyframes walk{to{stroke-dashoffset:0}}
+  .pathwide{fill:#2a2f3f;opacity:.75}
+  .win{fill:#ffd9a0;opacity:.2}
+  .loaded .win{animation:lampOn 1.6s 5.8s ease forwards}
+  @keyframes lampOn{0%{opacity:.2}30%{opacity:.9}45%{opacity:.5}100%{opacity:1}}
+  .winhalo{fill:url(#winG);opacity:0}
+  .loaded .winhalo{animation:haloOn 2s 6s ease forwards}
+  @keyframes haloOn{to{opacity:1}}
+  .cover-content{position:relative;z-index:2}
+  .cover .genre{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;letter-spacing:.3em;color:#f3c9a6}
+  .cover h1{font-family:'Tiro Bangla',serif;font-weight:400;font-size:clamp(2.6rem,11vw,5rem);line-height:1.2;margin:.9rem 0 .8rem;color:#fbf3e6;
+    text-shadow:0 2px 28px rgba(20,10,30,.55)}
+  .cover h1 .w{display:inline-block}
+  .cover .whisper{font-size:1.05rem;color:#f0dfcf;font-style:italic}
+  .cover .author{margin-top:1.6rem;font-family:'Hind Siliguri',sans-serif;color:#f3c9a6;font-size:1.05rem;letter-spacing:.08em}
+  .cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(transparent,rgba(17,21,32,.9) 60%,#111520);pointer-events:none}
+  body.day .cover::after{background:linear-gradient(transparent,rgba(247,242,234,.85) 60%,#f7f2ea)}
+  .scroll-hint{position:absolute;bottom:1.4rem;left:50%;transform:translateX(-50%);z-index:3;font-family:'Hind Siliguri',sans-serif;font-size:.85rem;color:#f0dfcf;text-decoration:none;animation:hint 2.4s ease-in-out infinite}
+  body.day .scroll-hint{color:#4a4a50}
+  @keyframes hint{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+  /* title: each word comes out of a blur, like eyes adjusting to morning light */
+  .js .cover .genre,.js .cover h1 .w,.js .cover .whisper,.js .cover .author{opacity:0}
+  .loaded .cover .genre{animation:fadeUp 1.2s .3s forwards}
+  .loaded .cover h1 .w{animation:focusIn 1.8s ease forwards}
+  .loaded .cover .whisper{animation:fadeUp 1.4s 3.6s forwards}
+  .loaded .cover .author{animation:fadeUp 1.4s 4.2s forwards}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  @keyframes focusIn{0%{opacity:0;filter:blur(14px);letter-spacing:.25em}100%{opacity:1;filter:blur(0);letter-spacing:0}}
+
+  .wrap{max-width:740px;margin:0 auto;padding:0 1.25rem;position:relative;z-index:1}
+  .intro{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:16px;padding:1.5rem 1.5rem;margin-top:3.5rem;
+    font-size:calc(var(--fs) * .92);color:var(--ink-soft)}
+  .intro p+p{margin-top:.8em}
+  .intro b{color:var(--ink);font-weight:600}
+  .section-title{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.7rem;text-align:center;margin:4rem 0 1.5rem;color:var(--gold)}
+  .toc{list-style:none;display:grid;gap:.55rem}
+  .toc .part{margin:1.4rem 0 .2rem;font-family:'Hind Siliguri',sans-serif;font-size:.9rem;color:var(--sage);letter-spacing:.05em;display:flex;align-items:center;gap:.7rem}
+  .toc .part:first-child{margin-top:0}
+  .toc .part::after{content:"";flex:1;height:1px;background:var(--line)}
+  .toc li a,.toc li.soon{display:flex;align-items:center;gap:1rem;padding:.85rem 1.1rem;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:.3s}
+  .toc li a:hover{border-color:var(--gold);transform:translateX(4px);box-shadow:0 0 22px var(--gold-soft)}
+  .toc .num{font-family:'Tiro Bangla',serif;font-size:1.35rem;color:var(--gold);width:2rem;text-align:center;flex-shrink:0}
+  .toc .t{flex:1}.toc .t b{display:block;font-weight:600;font-size:1.04rem}
+  .toc .t small{font-family:'Hind Siliguri',sans-serif;color:var(--ink-soft);font-size:.82rem}
+  .toc .arr{color:var(--gold)}
+  .toc li.soon{opacity:.45}
+
+  .part-head{text-align:center;margin:5rem 0 0}
+  .part-head .pl{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;letter-spacing:.25em;color:var(--sage)}
+  .part-head h3{font-family:'Tiro Bangla',serif;font-weight:400;font-size:2rem;color:var(--ink);margin:.3rem 0}
+  .part-head p{font-size:.95rem;color:var(--ink-soft);font-style:italic}
+
+  .chapter{margin-top:2.5rem;padding:2.4rem clamp(1.1rem,5vw,2.6rem) 2rem;background:var(--card);border:1px solid var(--line);border-radius:20px;position:relative}
+  .chapter::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;border-radius:20px 20px 0 0;
+    background:linear-gradient(90deg,var(--sage),var(--gold),var(--rose));opacity:.55}
+  .ch-head{text-align:center;margin-bottom:2rem}
+  .ch-head .orn{font-size:1.5rem;color:var(--gold);line-height:1}
+  .ch-head .label{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;color:var(--ink-soft);margin-top:.5rem;letter-spacing:.06em}
+  .ch-head h2{font-family:'Tiro Bangla',serif;font-weight:400;font-size:clamp(1.9rem,7vw,2.6rem);margin:.3rem 0 .6rem;line-height:1.35}
+  .ch-meta{display:flex;justify-content:center;align-items:center;gap:.8rem;flex-wrap:wrap;font-family:'Hind Siliguri',sans-serif;font-size:.86rem;color:var(--sage)}
+  .copy-btn{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 40%,transparent);
+    border-radius:999px;padding:.3rem 1rem;cursor:pointer;transition:.25s}
+  .copy-btn:hover{background:var(--gold);color:var(--bg)}
+  .ch-body{font-size:var(--fs);line-height:2}
+  .ch-body p{margin:0 0 1.05em}
+  .ch-body h4{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.35em;color:var(--gold);margin:2em 0 .7em}
+  .ch-body blockquote{margin:1.4em 0;padding:.9em 1.2em;border-left:3px solid var(--rose);background:color-mix(in srgb,var(--rose) 8%,transparent);border-radius:0 12px 12px 0;font-style:italic}
+  .ch-body blockquote p{margin:0}
+  .ch-body ol,.ch-body ul{margin:0 0 1.05em 1.4em}
+  .ch-body li{margin-bottom:.45em}
+  .practice{margin:2.2em 0 1em;padding:1.3em 1.4em;border:1px dashed color-mix(in srgb,var(--sage) 60%,transparent);border-radius:16px;background:color-mix(in srgb,var(--sage) 7%,transparent)}
+  .practice .ph{font-family:'Hind Siliguri',sans-serif;font-weight:600;color:var(--sage);font-size:.95em;margin-bottom:.6em;letter-spacing:.04em}
+  .sep{text-align:center;color:var(--gold);margin:1.6em 0;letter-spacing:.6em}
+  .ch-end{text-align:center;margin-top:2.2rem;padding-top:1.4rem;border-top:1px dashed var(--line);font-family:'Hind Siliguri',sans-serif;font-size:.9rem;color:var(--ink-soft)}
+  .ch-end a{color:var(--gold);text-decoration:none}
+  .coming{text-align:center;margin:3rem 0 0;font-family:'Hind Siliguri',sans-serif;color:var(--ink-soft);font-style:italic}
+
+  .author-card{margin-top:2rem;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.6rem;text-align:center;font-size:calc(var(--fs) * .9)}
+  .author-card h3{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.5rem;color:var(--gold);margin-bottom:.5rem}
+  footer{text-align:center;padding:4rem 1rem 3rem;font-family:'Hind Siliguri',sans-serif;font-size:.88rem;color:var(--ink-soft);position:relative;z-index:1}
+  footer a{color:var(--gold);text-decoration:none}
+  .toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,30px);opacity:0;background:var(--gold);color:#111520;font-family:'Hind Siliguri',sans-serif;
+    padding:.6rem 1.3rem;border-radius:999px;transition:.35s;z-index:99;pointer-events:none}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{position:fixed;right:1rem;bottom:1rem;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--card);border:1px solid var(--line);color:var(--gold);
+    display:flex;align-items:center;justify-content:center;text-decoration:none;opacity:0;pointer-events:none;transition:.3s;z-index:40}
+  .to-top.on{opacity:1;pointer-events:auto}
+  #motes{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+  .js .reveal{opacity:0;transform:translateY(14px);transition:opacity 1s ease,transform 1s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .js .reveal,.js .cover .genre,.js .cover h1 .w,.js .cover .whisper,.js .cover .author{opacity:1;transform:none;filter:none}
+    .sun{transform:none}.sunglow{opacity:.85}.path{stroke-dashoffset:0}.win{opacity:1}.winhalo{opacity:1}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="home" href="onnyanno-lekha.html">← <span>অন্যান্য লেখা</span></a>
+  <div class="controls">
+    <span class="lbl">লেখার আকার</span>
+    <button id="fsDown" aria-label="লেখা ছোট করুন">অ−</button>
+    <button id="fsReset" aria-label="লেখা আগের মাপে">অ</button>
+    <button id="fsUp" aria-label="লেখা বড় করুন">অ+</button>
+    <button id="theme" aria-label="রং বদলান">☀</button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<section class="cover">
+  <svg class="scene" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#151a2e"/><stop offset=".35" stop-color="#3a3354"/><stop offset=".55" stop-color="#8a5a6e"/><stop offset=".68" stop-color="#e09a7c"/><stop offset=".74" stop-color="#f4c79a"/>
+      </linearGradient>
+      <radialGradient id="sunG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe7bf" stop-opacity=".9"/><stop offset="1" stop-color="#ffbf8a" stop-opacity="0"/></radialGradient>
+      <radialGradient id="winG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd9a0" stop-opacity=".55"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="1200" height="900" fill="url(#skyG)"/>
+    <circle class="sunglow" cx="600" cy="640" r="330" fill="url(#sunG)"/>
+    <circle class="sun" cx="600" cy="660" r="62" fill="#ffe2b8"/>
+    <!-- far hills -->
+    <path d="M0 660 Q150 600 300 640 T600 625 T900 640 T1200 615 V900 H0Z" fill="#4b3f5c" opacity=".85"/>
+    <path d="M0 700 Q200 655 380 690 T760 680 T1200 690 V900 H0Z" fill="#2d2b40"/>
+    <!-- near ground -->
+    <path d="M0 760 Q300 720 600 745 T1200 735 V900 H0Z" fill="#1a1c2a"/>
+    <!-- the path, from the viewer to the little house -->
+    <path class="pathwide" d="M520 900 C560 850 700 830 690 800 C680 775 560 770 590 748 C610 735 660 733 668 724 L676 724 C672 738 625 742 612 752 C590 772 722 776 716 803 C708 838 600 860 680 900Z"/>
+    <path class="path" d="M600 900 C640 850 715 830 703 802 C692 776 575 772 600 750 C618 736 664 734 672 724"/>
+    <!-- the little house -->
+    <g transform="translate(672 724)">
+      <circle class="winhalo" cx="0" cy="-16" r="40"/>
+      <path d="M-20 0 V-22 L0 -38 L20 -22 V0Z" fill="#101220"/>
+      <rect class="win" x="-6" y="-20" width="12" height="11" rx="1"/>
+    </g>
+    <!-- a few trees -->
+    <g fill="#12131f">
+      <path d="M180 770 l18 -70 l18 70z"/><path d="M215 768 l14 -52 l14 52z"/>
+      <path d="M960 762 l20 -78 l20 78z"/><path d="M1000 766 l13 -48 l13 48z"/><path d="M930 768 l12 -40 l12 40z"/>
+    </g>
+  </svg>
+  <div class="cover-content">
+    <div class="genre">জীবন · মন · অনুপ্রেরণা</div>
+    <h1><span class="w">নিজের</span> <span class="w">কাছে</span> <span class="w">ফেরা</span></h1>
+    <p class="whisper">যা সারাজীবন বাইরে খুঁজেছি, তার ঠিকানা হয়তো ভেতরে।</p>
+    <div class="author">নুরজাহান আঁখি</div>
+  </div>
+  <a class="scroll-hint" href="#toc">↓ সূচিপত্র</a>
+</section>
+
+<main class="wrap">
+
+  <div class="intro reveal">
+    <p>আমরা সবাই কিছু একটা খুঁজছি। কেউ টাকা, কেউ সম্মান, কেউ ভালোবাসা, কেউ একটু ঘুম। কিন্তু খুঁজতে খুঁজতে অনেক সময় ভুলে যাই, <b>আসলে কী খুঁজছিলাম</b>।</p>
+    <p>এই বই কোনো গুরুর উপদেশ না। কোনো কঠিন দর্শনের বইও না। এটা সাধারণ মানুষের সাধারণ দিনের কথা। অফিসের বাস, বাজারের ভিড়, রাতের একা ঘর, হঠাৎ মন খারাপ, আর আবার উঠে দাঁড়ানোর কথা।</p>
+    <p>বইটা চার ভাগে সাজানো। <b>জীবনকে দেখা</b>, <b>নিজেকে গড়া</b>, <b>আবার উঠে দাঁড়ানো</b>, আর <b>গভীরে ভাবা</b>। প্রতিটা অধ্যায়ের শেষে একটা ছোট্ট অনুশীলন আছে। চাইলে করবেন, না চাইলে শুধু পড়বেন। দুটোই ঠিক আছে।</p>
+  </div>
+
+  <h2 class="section-title" id="toc">সূচিপত্র</h2>
+  <ul class="toc">
+    <li class="part">প্রথম ভাগ · জীবনকে দেখা</li>
+    <li><a href="#ch1"><span class="num">১</span><span class="t"><b>আমরা আসলে কী খুঁজছি</b><small class="rt" data-for="ch1"></small></span><span class="arr">→</span></a></li>
+    <li class="soon"><span class="num">২</span><span class="t"><b>সুখ কোথায় থাকে</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">৩</span><span class="t"><b>যে সময় ফেরত আসে না</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">৪</span><span class="t"><b>মৃত্যু, যাকে আমরা ভুলে থাকি</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">৫</span><span class="t"><b>হারানো আর মেনে নেওয়া</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="part">দ্বিতীয় ভাগ · নিজেকে গড়া</li>
+    <li class="soon"><span class="num">৬</span><span class="t"><b>ছোট অভ্যাসের বড় শক্তি</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">৭</span><span class="t"><b>রাগ, যে আগুন নিজেকেই পোড়ায়</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">৮</span><span class="t"><b>মাথার ভেতরের কণ্ঠস্বর</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">৯</span><span class="t"><b>না বলতে শেখা</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">১০</span><span class="t"><b>একা থাকা আর নিঃসঙ্গ হওয়া এক না</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="part">তৃতীয় ভাগ · আবার উঠে দাঁড়ানো</li>
+    <li class="soon"><span class="num">১১</span><span class="t"><b>ব্যর্থতা একটা স্টেশন, শেষ গন্তব্য না</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">১২</span><span class="t"><b>ভয়কে সাথে নিয়ে হাঁটা</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">১৩</span><span class="t"><b>তুলনার ফাঁদ</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">১৪</span><span class="t"><b>শুরু করার সবচেয়ে ভালো দিন</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">১৫</span><span class="t"><b>যখন খুব ক্লান্ত লাগে</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="part">চতুর্থ ভাগ · গভীরে ভাবা</li>
+    <li class="soon"><span class="num">১৬</span><span class="t"><b>নীরবতার ভাষা</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">১৭</span><span class="t"><b>মানুষ কেন মানুষকে কষ্ট দেয়</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">১৮</span><span class="t"><b>কৃতজ্ঞ থাকার শক্তি</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">১৯</span><span class="t"><b>ক্ষমা, নিজের জন্য</b><small>শীঘ্রই আসছে</small></span></li>
+    <li class="soon"><span class="num">২০</span><span class="t"><b>নিজের কাছে ফেরা</b><small>শীঘ্রই আসছে</small></span></li>
+  </ul>
+
+  <div class="part-head reveal">
+    <div class="pl">প্রথম ভাগ</div>
+    <h3>জীবনকে দেখা</h3>
+    <p>দৌড়ানোর আগে একবার থেমে দেখা, পথটা কোন দিকে গেছে।</p>
+  </div>
+
+  <article class="chapter" id="ch1">
+    <div class="ch-head">
+      <div class="orn">✦</div>
+      <div class="label">অধ্যায় এক</div>
+      <h2>আমরা আসলে কী খুঁজছি</h2>
+      <div class="ch-meta">
+        <span class="rt" data-for="ch1"></span>
+        <button class="copy-btn" data-copy="ch1">⧉ কপি করুন</button>
+      </div>
+    </div>
+    <div class="ch-body" id="ch1-body">
+<p>ভোর সাড়ে ছয়টা। শহর তখনো পুরোপুরি জাগেনি। কিন্তু রাস্তায় মানুষ নেমে গেছে।</p>
+<p>বাসস্ট্যান্ডে কয়েক মিনিট দাঁড়ালে একটা জিনিস চোখে পড়ে। সবাই তাড়ায় আছে। কেউ ফোনে কথা বলতে বলতে হাঁটছে। কেউ বারবার ঘড়ি দেখছে। কেউ চলন্ত বাসের দরজায় এক পা দিয়ে ঝুলে পড়ছে। এক মা বাচ্চার হাত ধরে প্রায় দৌড়াচ্ছেন, বাচ্চার পিঠে বইয়ের ব্যাগ লাফাচ্ছে। এক বয়স্ক মানুষ রাস্তা পার হওয়ার জন্য দাঁড়িয়ে আছেন অনেকক্ষণ। কেউ থামছে না।</p>
+<p>সবাই কোথাও যাচ্ছে।</p>
+<p>এখন যদি ওদের একজনকে থামিয়ে জিজ্ঞেস করা হয়, "ভাই, কোথায় যাচ্ছেন?" উত্তর আসবে খুব সহজ। "অফিসে।" "কলেজে।" "হাসপাতালে।" "কাজে।"</p>
+<p>উত্তরটা ভুল না। কিন্তু পুরোটাও না।</p>
+<p>কারণ অফিস একটা জায়গা মাত্র। আমরা অফিসে যাই বেতনের জন্য। বেতন দরকার সংসার চালাতে। সংসার চালাতে চাই, যাতে ঘরের মানুষগুলো ভালো থাকে, নিজেও ভালো থাকি। প্রশ্নটা একটু একটু করে ভেতরের দিকে নিয়ে গেলে শেষে গিয়ে একটা জায়গায় এসে থামে।</p>
+<p>আমরা ভালো থাকতে চাই।</p>
+<p>এত দৌড়, এত ঘাম, এত রাত জাগা, সবকিছুর নিচে চাপা পড়ে আছে এই ছোট্ট চাওয়াটা। ভালো থাকা। শান্তিতে থাকা।</p>
+<p>অথচ মজার ব্যাপার হলো, এই কথাটা আমরা প্রায় কখনো মুখে বলি না। নিজেকেও বলি না। আমরা বলি, "এই প্রমোশনটা দরকার।" "এই জমিটা কিনতে হবে।" "মেয়েটার বিয়েটা ভালো জায়গায় দিতে হবে।" আসল চাওয়াটা পর্দার আড়ালে থেকে যায়। আর আমরা ব্যস্ত থাকি পর্দার সামনের জিনিসগুলো নিয়ে।</p>
+<p>এই বইয়ের শুরুটা সেই পর্দা একটু সরানো দিয়ে।</p>
+
+<h4>দশটা চাওয়ার তালিকা</h4>
+<p>একটা ছোট্ট খেলা খেলি।</p>
+<p>ধরুন, আপনার হাতে একটা কাগজ আর কলম। আপনাকে বলা হলো, জীবনে যা যা পেতে চান, তার মধ্যে সবচেয়ে বড় দশটা জিনিস লিখুন। ভাবার জন্য বেশি সময় নেবেন না। যা প্রথমে মনে আসে, তাই লিখুন।</p>
+<p>বেশিরভাগ মানুষের তালিকা মোটামুটি এরকম দাঁড়ায়:</p>
+<ol>
+<li>একটা ভালো, স্থায়ী চাকরি বা ব্যবসা</li>
+<li>নিজের একটা বাড়ি বা ফ্ল্যাট</li>
+<li>সুস্থ শরীর</li>
+<li>একজন বোঝার মতো মানুষ, যে পাশে থাকবে</li>
+<li>পরিবারের সবাই ভালো থাকুক</li>
+<li>মানুষ যেন সম্মান করে</li>
+<li>ঋণ ছাড়া, টেনশন ছাড়া জীবন</li>
+<li>ছেলেমেয়ের নিশ্চিত ভবিষ্যৎ</li>
+<li>বছরে একবার কোথাও ঘুরতে যাওয়া</li>
+<li>রাতে একটা নিশ্চিন্ত ঘুম</li>
+</ol>
+<p>আপনার তালিকা হয়তো একটু আলাদা। হয়তো সেখানে একটা গাড়ি আছে, বা বিদেশ যাওয়া, বা নিজের নামে একটা দোকান। সমস্যা নেই। এবার আসল খেলাটা শুরু।</p>
+<p>তালিকার প্রতিটা জিনিসের পাশে একটা প্রশ্ন করুন। <b>কেন?</b></p>
+<p>তারপর যে উত্তর আসে, তাকেও জিজ্ঞেস করুন, কেন? যতক্ষণ না আর কোনো উত্তর বের হয়, ততক্ষণ চালিয়ে যান।</p>
+<p>প্রথম জিনিসটা দিয়ে দেখি।</p>
+<p>ভালো চাকরি কেন চাই? টাকার জন্য। টাকা কেন চাই? যেন অভাবে না পড়ি। অভাবে না পড়লে কী হবে? মাথায় দুশ্চিন্তা থাকবে না। দুশ্চিন্তা না থাকলে কী হবে? মনটা হালকা থাকবে। শান্তিতে থাকব।</p>
+<p>এবার দ্বিতীয়টা। নিজের বাড়ি কেন চাই? ভাড়া দিতে হবে না, বাড়িওয়ালার কথা শুনতে হবে না। তাতে কী হবে? মনে হবে, এই জায়গাটা আমার। কেউ আমাকে সরিয়ে দিতে পারবে না। তাতে কী হবে? নিরাপদ লাগবে। শান্তি লাগবে।</p>
+<p>চতুর্থটা। পাশে থাকার মতো একজন মানুষ কেন চাই? কারণ একা একা সব বয়ে বেড়াতে কষ্ট হয়। কেউ একজন থাকলে কী হবে? মনে হবে, আমি কারো কাছে জরুরি। কেউ আমাকে দেখছে, বুঝছে। তাতে কী হবে? ভেতরটা ভরা ভরা লাগবে।</p>
+<p>ষষ্ঠটা। সম্মান কেন চাই? যেন মানুষ আমার কথার দাম দেয়। দাম দিলে কী হবে? মনে হবে, আমার বেঁচে থাকার একটা মানে আছে। আমি অকারণে নেই।</p>
+<p>এভাবে দশটা জিনিসের পেছনেই যদি "কেন" জিজ্ঞেস করতে থাকেন, একটা অবাক করার মতো ব্যাপার ঘটবে। দেখবেন, দশটা আলাদা রাস্তা শেষে গিয়ে মাত্র দু-তিনটা মোড়ে এসে মিলে যাচ্ছে।</p>
+<p>নিরাপদ বোধ করা। কারো কাছে জরুরি হওয়া। আর জীবনটার একটা মানে খুঁজে পাওয়া। আর এই তিনটারও নিচে একটা জিনিস: <b>ভেতরে শান্তি।</b></p>
+<blockquote><p>তালিকাটা আসলে দশটা জিনিসের না। দু-তিনটা চাওয়ার, যারা দশটা আলাদা জামা পরে আমাদের সামনে দাঁড়িয়ে আছে।</p></blockquote>
+<p>এই কথাটা প্রথমবার শুনলে খুব সাধারণ মনে হতে পারে। "এ আর নতুন কী? সবাই তো শান্তিই চায়।" ঠিক। কিন্তু এর ভেতরে একটা বড় ব্যাপার লুকিয়ে আছে। সেটা পরের অংশে বলি।</p>
+
+<h4>যে ফিনিশ লাইন সরে যায়</h4>
+<p>ছোটবেলার কথা মনে করুন।</p>
+<p>স্কুলে পড়ার সময় অনেকেই ভাবতাম, এসএসসি পরীক্ষাটা শেষ হলেই শান্তি। পরীক্ষা শেষ হলো। কয়েক সপ্তাহ সত্যিই ভালো লাগল। তারপর শুরু হলো রেজাল্টের টেনশন। তারপর কলেজে ভর্তি। তারপর মনে হলো, এইচএসসিটা ভালোয় ভালোয় পার হলেই শান্তি।</p>
+<p>তারপর ভার্সিটি। তারপর চাকরি খোঁজা। "একটা চাকরি পেলেই হলো, আর কিছু চাই না।" চাকরি হলো। কয়েক মাস পরে মনে হলো, বেতনটা কম। আরেকটু ভালো চাকরি হলে শান্তি। তারপর বিয়ে। তারপর সংসার। তারপর বাচ্চার স্কুল। তারপর নিজের ফ্ল্যাট। তারপর বাচ্চার বিয়ে। তারপর...</p>
+<p>দেখুন, প্রতিবার আমরা একটা ফিনিশ লাইন এঁকেছি। মনে মনে বলেছি, "ওই লাইনটা পার হলেই আমি ভালো থাকব।" আর প্রতিবার লাইনটা পার হওয়ার পর দেখেছি, সামনে আরেকটা লাইন আঁকা। ফিনিশ লাইনটা যেন আমাদের সাথে সাথেই হাঁটছে। আমরা যত এগোই, সেও তত এগোয়।</p>
+<p>এর মানে কি এই যে চাওয়াগুলো ভুল ছিল? না। পরীক্ষায় পাস করা দরকার ছিল। চাকরি দরকার ছিল। ঘর দরকার ছিল। এগুলো জীবনের আসল প্রয়োজন।</p>
+<p>ভুলটা হয়েছিল অন্য জায়গায়। আমরা প্রতিটা জিনিসের কাছে এমন একটা জিনিস চেয়ে বসেছিলাম, যেটা দেওয়ার ক্ষমতা তার নেই।</p>
+<p>একটা গল্প বলি।</p>
+
+<div class="sep">✦ ✦ ✦</div>
+
+<p>জামাল সাহেবের বাড়ি ছিল ভোলার এক চরে। ষোলো বছর বয়সে এক জোড়া স্যান্ডেল আর একটা পুঁটলি নিয়ে চট্টগ্রামে এসেছিলেন। প্রথমে বন্দরের পাশে এক গুদামে মাল টানার কাজ। রাতে ঘুমাতেন গুদামেরই এক কোণে, চটের বস্তার ওপর।</p>
+<p>সেই সময় থেকে তাঁর মাথায় একটাই স্বপ্ন। নিজের একটা বাড়ি। ছাদওয়ালা বাড়ি। যেখানে বর্ষায় পানি ঢুকবে না, কেউ এসে বলবে না, "কাল থেকে জায়গা খালি করো।"</p>
+<p>তারপর পঁচিশ বছর। গুদাম থেকে দোকানের কর্মচারী, কর্মচারী থেকে ছোট্ট নিজের দোকান, দোকান থেকে পাইকারি ব্যবসা। এই পঁচিশ বছরে তিনি কোনোদিন ভালো একটা জামা কেনেননি। ঈদে বাড়ি যাননি তিন বছর, ভাড়ার টাকা বাঁচাতে। ছেলেমেয়ের সাথে বসে গল্প করার সময় পাননি। সব টাকা, সব সময়, সব ঘুম জমা হয়েছে একটা খাতায়। বাড়ির খাতা।</p>
+<p>অবশেষে হালিশহরে তিনতলা একটা বাড়ি উঠল। নিজের নামে।</p>
+<p>যেদিন নতুন বাড়িতে উঠলেন, সেদিন মিলাদ হলো। আত্মীয়স্বজন এল। সবাই খেল, দোয়া করল, প্রশংসা করল। "জামাল ভাই তো দেখিয়ে দিলেন!" রাত এগারোটার দিকে সবাই চলে গেল। বাড়িটা চুপ হয়ে গেল।</p>
+<p>জামাল সাহেব একা ছাদে উঠলেন। রেলিং ধরে দাঁড়ালেন। নিচে রাস্তার আলো, দূরে বন্দরের ক্রেনের লাল বাতি। পঁচিশ বছর আগে ওই বন্দরের পাশের গুদামে তিনি বস্তার ওপর শুয়ে এই রাতটার স্বপ্ন দেখতেন।</p>
+<p>আজ সেই রাত।</p>
+<p>তিনি অপেক্ষা করলেন। ভেতরে কিছু একটা হবে। বিরাট একটা আনন্দ, একটা ভারমুক্তি, একটা "এই তো, পেয়ে গেছি" অনুভূতি। পঁচিশ বছর ধরে যেটার জন্য অপেক্ষা।</p>
+<p>কিছু হলো না।</p>
+<p>মানে, ভালো লাগছিল। গর্ব হচ্ছিল। কিন্তু যেটার আশায় ছিলেন, সেই গভীর শান্তিটা এল না। বরং বুকের ভেতর একটা অদ্ভুত ফাঁকা জায়গা টের পেলেন। আর মাথার ভেতর ছোট্ট একটা প্রশ্ন, যেটা তাঁকে ভয় পাইয়ে দিল।</p>
+<p>"এই?"</p>
+<p>সেই রাতে জামাল সাহেব অনেকক্ষণ ছাদে বসে ছিলেন। পরে এক বন্ধুকে বলেছিলেন, "বাড়িটা আমাকে ছাদ দিয়েছে, দেয়াল দিয়েছে। কিন্তু যেটা চেয়েছিলাম, সেটা দেয়নি। আর আমি বুঝতেই পারিনি, আমি আসলে বাড়ির কাছে একটা বাড়ির চেয়ে বেশি কিছু চাইছিলাম।"</p>
+
+<div class="sep">✦ ✦ ✦</div>
+
+<p>জামাল সাহেবের ভুল কোথায় ছিল? বাড়ি চাওয়ায় না। বাড়ি খুব দরকারি জিনিস। ভুল ছিল এই আশায় যে বাড়িটাই তাঁর ভেতরের সব ভয়, সব একাকিত্ব, সব না-পাওয়ার কষ্ট মুছে দেবে।</p>
+<p>এটা অনেকটা আমগাছের কাছে কাঁঠাল চাওয়ার মতো। আমগাছ খারাপ না। খুব ভালো গাছ। মিষ্টি আম দেয়, ছায়া দেয়। কিন্তু কাঁঠাল দেওয়া তার কাজ না। আপনি যদি সারাজীবন আমগাছের নিচে কাঁঠালের জন্য বসে থাকেন, শেষে দোষটা গাছের না।</p>
+<p>টাকা নিরাপত্তা দিতে পারে, শান্তি দেওয়ার গ্যারান্টি দিতে পারে না। বাড়ি আশ্রয় দিতে পারে, ভেতরের ফাঁকা জায়গা ভরাতে পারে না। একজন ভালো মানুষ পাশে থাকলে জীবন সুন্দর হয়, কিন্তু নিজের সাথে নিজের যে ঝগড়া, সেটা সে মেটাতে পারে না। সম্মান মনকে খুশি রাখে, কিন্তু ভেতরে যদি নিজেকে নিয়ে লজ্জা থাকে, হাজার মানুষের হাততালিও সেটা ঢাকতে পারে না।</p>
+<blockquote><p>জিনিস খারাপ না। ভুলটা হয় যখন জিনিসের কাছে এমন কিছু চাই, যেটা দেওয়ার ক্ষমতা তার নেই।</p></blockquote>
+
+<h4>তিনটা ক্ষুধা</h4>
+<p>তাহলে মানুষ আসলে কী চায়? আগের খেলায় আমরা দেখেছি, দশটা চাওয়া গিয়ে মিলেছে তিনটা জায়গায়। এই তিনটাকে আমি বলি মনের তিনটা ক্ষুধা। পেটের যেমন ক্ষুধা আছে, মনেরও আছে। আর পেটের ক্ষুধার মতোই, এগুলোকে চেপে রাখা যায় না।</p>
+<p><b>প্রথম ক্ষুধা: নিরাপদ বোধ করা।</b></p>
+<p>মানুষ চায় ভয় ছাড়া বাঁচতে। কাল কী খাব, অসুখ হলে কী হবে, চাকরি চলে গেলে কোথায় যাব, এই প্রশ্নগুলো যেন সারাক্ষণ মাথার ওপর ঝুলে না থাকে। এই ক্ষুধা থেকেই আমরা টাকা জমাই, ঘর বানাই, বীমা করি, ভালো রেজাল্টের পেছনে ছুটি।</p>
+<p>কিন্তু একটা জিনিস খেয়াল করুন। একই বেতন পান, এমন দুজন মানুষকে পাশাপাশি রাখুন। একজন রাতে নিশ্চিন্তে ঘুমান। আরেকজন সারারাত হিসাব কষেন, কী হবে যদি এটা হয়, কী হবে যদি ওটা হয়। দুজনের ব্যাংকে টাকা সমান। কিন্তু নিরাপদ লাগার অনুভূতিটা সমান না।</p>
+<p>তার মানে, নিরাপত্তার একটা অংশ আসে বাইরে থেকে। টাকা, ঘর, চাকরি। আর আরেকটা অংশ, বড় একটা অংশ, তৈরি হয় ভেতরে। আমরা অনিশ্চয়তার সাথে কতটা বন্ধুত্ব করতে পেরেছি, তার ওপর।</p>
+<p><b>দ্বিতীয় ক্ষুধা: কারো কাছে জরুরি হওয়া।</b></p>
+<p>মানুষ একা বাঁচার জন্য তৈরি না। আমরা চাই কেউ একজন আমাদের দেখুক। আমাদের কথা শুনুক। আমরা না থাকলে কারো কিছু একটা কম পড়ুক। এই ক্ষুধা থেকে আমরা বন্ধু খুঁজি, প্রেমে পড়ি, পরিবার আঁকড়ে ধরি, ফেসবুকে ছবি দিয়ে বারবার দেখি কতজন লাইক দিল।</p>
+<p>কিন্তু এখানেও সেই একই ব্যাপার। অনেক মানুষের ভিড়ের মধ্যে থেকেও কেউ কেউ ভীষণ একা। আবার কেউ কেউ একা একটা ঘরে থেকেও ভেতরে ভরা। কারণ সংযোগের অনুভূতি শুধু কতজন মানুষ আছে তার ওপর নির্ভর করে না। নির্ভর করে, আমরা নিজেদের কতটা খুলে দিতে পারি, আর নিজের সাথে নিজের সম্পর্কটা কেমন।</p>
+<p><b>তৃতীয় ক্ষুধা: একটা মানে খুঁজে পাওয়া।</b></p>
+<p>এটা সবচেয়ে চুপচাপ ক্ষুধা। অনেকে সারাজীবন টেরই পান না যে এটা আছে। কিন্তু হঠাৎ কোনো এক রাতে, অসুখের বিছানায় বা কারো জানাজা থেকে ফেরার পথে, প্রশ্নটা মাথা তোলে। "আমি এতদিন কী করলাম? আমার থাকা না-থাকায় কী আসে যায়?"</p>
+<p>মানুষ চায় তার জীবনটা কোনো একটা কাজে লাগুক। কারো উপকারে আসুক। শুধু খাওয়া, ঘুমানো, কাজ করা আর মরে যাওয়ার চেয়ে একটু বেশি কিছু হোক। এই ক্ষুধা থেকেই কেউ গাছ লাগায়, কেউ গরিব বাচ্চাদের পড়ায়, কেউ লেখে, কেউ গান বানায়, কেউ নামাজে দাঁড়িয়ে নিজের চেয়ে বড় কিছুর কাছে মাথা নোয়ায়।</p>
+<p>এই তিনটা ক্ষুধা মিটলে মনের ভেতর একটা জিনিস তৈরি হয়। সেটার নাম আমরা দিই শান্তি। আর শান্তি কোনো দোকানে বিক্রি হয় না। সেটা তৈরি হয় ভেতরে।</p>
+
+<h4>পকেটের লাইটার</h4>
+<p>এখানে একটা ভুল বোঝাবুঝি হতে পারে। তাই একটু থামি।</p>
+<p>আমি বলছি না যে চাকরি ছেড়ে দিন। টাকা কামানো বন্ধ করুন। পাহাড়ে গিয়ে বসে থাকুন। মোটেও না। পেট চালাতে হবে, বিল দিতে হবে, ঘরের মানুষগুলোর দেখাশোনা করতে হবে। এগুলো জীবনের অংশ। এগুলো থেকে পালানো কোনো সমাধান না।</p>
+<p>আমি শুধু বলছি, কোন জিনিস কোথায় খুঁজছি, সেটা একটু খেয়াল করতে।</p>
+<p>সন্ধ্যায় হঠাৎ কারেন্ট চলে গেছে, এমন একটা দৃশ্য ভাবুন। পুরো ঘর অন্ধকার। আপনি মোমবাতি জ্বালাবেন, কিন্তু লাইটার পাচ্ছেন না। রান্নাঘরের তাক হাতড়াচ্ছেন। টেবিলের ড্রয়ার উল্টে ফেলছেন। বিছানার নিচে ফোনের আলো ফেলে খুঁজছেন। দশ মিনিট পর বিরক্ত হয়ে হাত দুটো পকেটে ঢোকালেন। আর আঙুলে লাগল ঠান্ডা, শক্ত, চেনা জিনিসটা।</p>
+<p>লাইটার এতক্ষণ আপনার পকেটেই ছিল।</p>
+<p>আমাদের শান্তির খোঁজটাও অনেক সময় এমন। আমরা ঘরের সব তাক, সব ড্রয়ার, সব কোণ খুঁজে ফেলি। নতুন ফোন, নতুন সম্পর্ক, নতুন শহর, নতুন চাকরি। একটু আলো মেলে, তারপর আবার অন্ধকার। কারণ যেটা খুঁজছি, তার একটা বড় অংশ রাখা আছে নিজের কাছেই। শুধু হাতটা নিজের দিকে ফেরানো হয়নি।</p>
+<p>নিজের কাছে ফেরা মানে এটাই। বাইরের কাজ বাইরে চলবে। কিন্তু ভেতরের খোঁজটা ভেতরে করতে হবে।</p>
+
+<h4>ছোট মুহূর্তের ভেতর লুকানো উত্তর</h4>
+<p>আপনার জীবনের এমন কিছু মুহূর্তের কথা ভাবুন, যখন হঠাৎ মনে হয়েছিল, "এই তো, ভালো আছি।"</p>
+<p>হয়তো সারাদিন খাটুনির পর বাসায় ফিরে গরম ভাত আর মাছের ঝোল দিয়ে প্রথম লোকমাটা মুখে দেওয়ার মুহূর্ত। হয়তো টিনের চালে বৃষ্টির শব্দ শুনতে শুনতে চোখ বুজে আসা। হয়তো অনেকদিন পর কোনো পুরনো বন্ধুর হঠাৎ ফোন, আর ফোনের ওপাশে চেনা হাসি। হয়তো পাহাড়ের চূড়ায় দাঁড়িয়ে নিচের মেঘ দেখা। হয়তো ছোট্ট একটা বাচ্চা কোনো কারণ ছাড়াই আপনার আঙুল চেপে ধরেছিল।</p>
+<p>এবার একটা প্রশ্ন। ওই মুহূর্তগুলোতে কি বড় কিছু ঘটেছিল? প্রমোশন হয়েছিল? বাড়ি কেনা হয়েছিল? লটারি জিতেছিলেন?</p>
+<p>না। বেশিরভাগ সময় কিছুই ঘটেনি। খুব সাধারণ একটা মুহূর্ত। কিন্তু সেই মুহূর্তে মনটা আর কোথাও ছিল না। না অতীতের আফসোসে, না ভবিষ্যতের ভয়ে। মনটা ছিল ঠিক ওখানেই, যেখানে শরীরটা ছিল।</p>
+<p>এখান থেকে একটা জরুরি শিক্ষা পাওয়া যায়। শান্তি কোনো দৌড়ের শেষে রাখা পুরস্কার না। সেটা দৌড়ের মাঝখানেও পাওয়া যায়। ছোট ছোট টুকরো হয়ে ছড়িয়ে থাকে সারাদিনের ভেতর। আমরা মিস করি, কারণ তখন আমাদের মন অন্য কোথাও। পরের কাজে, পরের টেনশনে, পরের ফিনিশ লাইনে।</p>
+<p>জামাল সাহেবের কথা আবার মনে করুন। পঁচিশ বছরে তাঁর জীবনে এমন কত মুহূর্ত এসেছিল। ছেলের প্রথম হাঁটা, মেয়ের প্রথম স্কুলে যাওয়া, ঈদের সকালে সবার একসাথে বসা। কিন্তু তাঁর চোখ সবসময় আটকে ছিল দূরের একটা ছাদওয়ালা বাড়ির দিকে। তাই কাছের আলোগুলো চোখে পড়েনি।</p>
+<blockquote><p>আমরা ভাবি, পৌঁছে গেলে ভালো থাকব। অথচ যে পথে হাঁটছি, ভালো থাকার অনেকটা সেই পথেই ছড়িয়ে আছে।</p></blockquote>
+
+<h4>ধার করা চাওয়া</h4>
+<p>আরেকটা কথা না বললে এই অধ্যায় অসম্পূর্ণ থেকে যাবে।</p>
+<p>আমাদের চাওয়ার তালিকায় এমন কিছু জিনিস থাকে, যেগুলো আসলে আমাদের নিজের চাওয়া না। ধার করা চাওয়া। অন্যের মুখ থেকে শুনতে শুনতে, অন্যের চোখে দেখতে দেখতে কখন যে নিজের বলে মনে হতে শুরু করেছে, টেরই পাইনি।</p>
+<p>একটু ভেবে দেখুন। ছোটবেলা থেকে আমরা কত কথা শুনেছি।</p>
+<p>"ডাক্তার না হলে মানুষ দাম দেবে না।" "সরকারি চাকরি না পেলে জীবন বৃথা।" "এত বয়স হলো, এখনো বিয়ে করলে না?" "অমুকের ছেলে গাড়ি কিনেছে, তুমি কী করলে?" "মেয়ে মানুষ এত দূরে চাকরি করবে কেন?" "নিজের বাড়ি না থাকলে আত্মীয়রা হাসবে।"</p>
+<p>এই কথাগুলো বছরের পর বছর কানে বাজতে বাজতে একসময় ভেতরে বসে যায়। তারপর একদিন আমরা নিজেরাই বলতে শুরু করি, "আমাকে এটা পেতেই হবে।" অথচ নিজের মনকে চুপ করে জিজ্ঞেস করলে হয়তো সে বলত, "আমি তো এটা কখনো চাইনি। আমি তো শুধু চেয়েছিলাম কেউ আমাকে নিয়ে হাসাহাসি না করুক।"</p>
+<p>ধার করা চাওয়ার সবচেয়ে বড় সমস্যা হলো, এটা পূরণ হলেও মন ভরে না। কারণ ক্ষুধাটা ছিল অন্য জায়গায়। ক্ষুধাটা ছিল সম্মান পাওয়ার, মেনে নেওয়ার, "তুমি যথেষ্ট" কথাটা শোনার। আর সেই ক্ষুধা মেটাতে আমরা এমন একটা লক্ষ্যের পেছনে ছুটেছি, যেটা আসলে আমাদের কোনোদিনই টানেনি।</p>
+<p>একজন মানুষের কথা ভাবুন, নাম ধরি রুবিনা। ছোটবেলা থেকে ছবি আঁকতে ভালোবাসত। খাতার পেছনের পাতা ভরে যেত নদী, নৌকা আর মুখের ছবিতে। কিন্তু বাসার সবাই বলত, "এসব আঁকাআঁকি দিয়ে পেট চলবে না। ব্যাংকে চাকরি করো, নিশ্চিন্ত থাকবে।"</p>
+<p>রুবিনা তাই করল। ভালো রেজাল্ট, ভালো ব্যাংক, ভালো বেতন। বাইরে থেকে দেখলে একদম সফল জীবন। আত্মীয়রা উদাহরণ দেয়, "দেখো, রুবিনা কত ভালো করেছে।" কিন্তু প্রতিদিন সন্ধ্যায় অফিস থেকে ফেরার পথে রিকশায় বসে তার মনে হতো, সারাদিন সে অন্য কারো জীবন যাপন করে এল। নিজেরটা কোথাও একটা আলমারিতে তালাবন্ধ পড়ে আছে।</p>
+<p>এখানে আমি বলছি না যে রুবিনার চাকরি ছেড়ে দেওয়া উচিত ছিল। সংসারের দায়িত্ব সত্যি। নিরাপত্তার দরকারও সত্যি। কিন্তু রুবিনা যদি কখনো থেমে নিজেকে জিজ্ঞেস করত, "এর মধ্যে কোনটা আমার চাওয়া, আর কোনটা অন্যের?", তাহলে হয়তো সে চাকরির পাশাপাশি সপ্তাহে একটা দিন রং-তুলি নিয়ে বসত। আর ওই একটা দিনই হয়তো তার বাকি ছয় দিনকে বাঁচিয়ে রাখত।</p>
+<p>নিজের চাওয়া আর ধার করা চাওয়া আলাদা করার একটা সহজ পরীক্ষা আছে। নিজেকে জিজ্ঞেস করুন:</p>
+<blockquote><p>পৃথিবীর কেউ যদি কোনোদিন জানতে না পারত যে আমি এটা পেয়েছি, তবুও কি আমি এটা চাইতাম?</p></blockquote>
+<p>উত্তর যদি হয় "হ্যাঁ", তাহলে চাওয়াটা সম্ভবত আপনার নিজের। উত্তর যদি হয় "তাহলে আর পেয়ে লাভ কী", তাহলে বুঝবেন, এখানে আসল চাওয়াটা জিনিসটা না। আসল চাওয়াটা অন্যের চোখে নিজেকে একটু বড় দেখানো। সেটাও মানুষের স্বাভাবিক ক্ষুধা, লজ্জার কিছু না। কিন্তু অন্তত জানা থাকুক, আপনি আসলে কী কিনছেন, আর তার দাম হিসেবে জীবনের কতগুলো বছর দিচ্ছেন।</p>
+<p>জীবন খুব লম্বা না। সেই অল্প সময়ের পুরোটা অন্যের লেখা তালিকা পূরণ করতে খরচ হয়ে গেলে, শেষে নিজের তালিকাটা পড়ার সময়ই আর থাকে না।</p>
+
+<h4>তাহলে কী করব?</h4>
+<p>এই অধ্যায়টা কোনো বড় সমাধান দেওয়ার জন্য না। এটা শুধু একটা দরজা খোলার জন্য। পুরো বইটা জুড়ে আমরা ধীরে ধীরে সেই দরজার ভেতরে ঢুকব। তবে আজকের জন্য তিনটা ছোট বদলের কথা বলা যায়।</p>
+<p><b>এক. বড় চাওয়াগুলোর পেছনে "কেন" জিজ্ঞেস করুন।</b> যখনই মনে হবে, "এটা না পেলে আমার চলবেই না," একটু থামুন। নিজেকে জিজ্ঞেস করুন, এটা দিয়ে আসলে কোন ক্ষুধা মেটাতে চাইছি? নিরাপত্তা? কারো ভালোবাসা? নাকি জীবনের একটা মানে? উত্তরটা জানলে দেখবেন, অনেক সময় সেই ক্ষুধা মেটানোর আরও সহজ, আরও কাছের পথ আছে।</p>
+<p><b>দুই. "পৌঁছালে ভালো থাকব" কথাটা বদলে দিন।</b> বলুন, "পৌঁছানোর চেষ্টা করব, আর পথেও ভালো থাকার চেষ্টা করব।" লক্ষ্য রাখুন, স্বপ্ন রাখুন। কিন্তু নিজের সব খুশি ভবিষ্যতের কোনো এক দিনের কাছে বন্ধক রাখবেন না। কারণ সেই দিনটা যখন আসবে, আপনি হয়তো আরেকটা দিনের অপেক্ষায় থাকবেন।</p>
+<p><b>তিন. প্রতিদিন কয়েক মিনিট নিজের সাথে থাকুন।</b> ফোন না, টিভি না, কারো সাথে কথা না। শুধু আপনি। জানালার পাশে বা বারান্দায় বসুন। কিছু করার দরকার নেই। শুধু খেয়াল করুন, মনের ভেতর কী চলছে। প্রথম প্রথম অস্বস্তি লাগবে। মনে হবে সময় নষ্ট। কিন্তু যে মানুষ নিজের সাথে পাঁচ মিনিট বসতে পারে না, সে সারাজীবন নিজের কাছ থেকে পালিয়েই বেড়ায়।</p>
+
+<div class="practice">
+<div class="ph">✎ ছোট্ট অনুশীলন</div>
+<p>আজ রাতে ঘুমানোর আগে একটা কাগজ নিন।</p>
+<ol>
+<li>এই মুহূর্তে জীবনে সবচেয়ে বেশি যে তিনটা জিনিস চাইছেন, সেগুলো লিখুন।</li>
+<li>প্রতিটার পাশে অন্তত তিনবার "কেন?" জিজ্ঞেস করুন। শেষ উত্তরটা লিখে রাখুন।</li>
+<li>খেয়াল করুন, শেষ উত্তরগুলো কোন ক্ষুধার দিকে যাচ্ছে। নিরাপত্তা, কারো কাছে জরুরি হওয়া, নাকি একটা মানে খোঁজা?</li>
+<li>আজকের দিনের এমন একটা মুহূর্ত খুঁজে বের করুন, যখন কিছু না পেয়েও একটু ভালো লেগেছিল। সেটাও লিখুন।</li>
+</ol>
+<p>কাগজটা ফেলে দেবেন না। বইয়ের শেষ অধ্যায়ে এটা আবার লাগবে।</p>
+</div>
+
+<p>শেষ করার আগে আবার সেই ভোরের বাসস্ট্যান্ডে ফিরে যাই।</p>
+<p>কাল সকালেও আপনি হয়তো তাড়াহুড়ো করে বের হবেন। বাস ধরবেন, কাজে যাবেন, ঘাম ঝরাবেন। তাতে কোনো দোষ নেই। জীবন এভাবেই চলে।</p>
+<p>শুধু একটা জিনিস চেষ্টা করে দেখবেন। বাসের জানালা দিয়ে বাইরে তাকিয়ে, বা রাস্তা পার হওয়ার জন্য দাঁড়িয়ে, নিজেকে একবার আস্তে করে জিজ্ঞেস করবেন:</p>
+<p>"আমি আসলে কী খুঁজছি?"</p>
+<p>উত্তর এখনই না পেলেও চলবে। প্রশ্নটা করতে শেখাই প্রথম পা। খোঁজা থামানোর দরকার নেই। শুধু জানা দরকার, কী খুঁজছি, আর কোথায় খুঁজছি।</p>
+<p>পরের অধ্যায়ে আমরা সেই জিনিসটা নিয়ে কথা বলব, যেটার পেছনে পৃথিবীর প্রায় সব মানুষ ছুটছে, অথচ খুব কম মানুষই ঠিকমতো জানে সেটা কোথায় থাকে।</p>
+<p>সুখ।</p>
+    </div>
+    <div class="ch-end">— অধ্যায় এক শেষ —<br><a href="#toc">↑ সূচিপত্রে ফিরুন</a></div>
+  </article>
+  <div class="coming">পরের অধ্যায় শীঘ্রই আসছে।</div>
+
+  <h2 class="section-title">লেখক পরিচিতি</h2>
+  <div class="author-card">
+    <h3>নুরজাহান আঁখি</h3>
+    <p>চট্টগ্রামের মেয়ে। কবিতা, ছোটগল্প, উপন্যাস, ভূতের গল্প, রহস্য, ইতিহাস আর গান লেখেন। তাঁর সব লেখা এক জায়গায় রাখা আছে নিজের সাহিত্যভুবন আঁখির লেখালয়ে।</p>
+    <p style="margin-top:.8rem;font-style:italic">আমার শব্দ, আমার গল্প, আমার পৃথিবী।</p>
+  </div>
+
+</main>
+
+<footer>
+  © নুরজাহান আঁখি · <a href="index.html">আঁখির লেখালয়</a> · <a href="onnyanno-lekha.html">অন্যান্য লেখা</a>
+</footer>
+
+<a href="#" class="to-top" id="toTop" aria-label="ওপরে যান">↑</a>
+<div class="toast" id="toast">কপি হয়েছে</div>
+
+<script>
+(function(){
+  var bnD = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  function toBn(n){ return String(n).replace(/\d/g, function(d){ return bnD[d]; }); }
+  /* reading time, about 150 words a minute */
+  document.querySelectorAll('.chapter').forEach(function(ch){
+    var body = document.getElementById(ch.id + '-body'); if(!body) return;
+    var words = body.textContent.trim().split(/\s+/).length;
+    var mins = Math.max(1, Math.round(words / 150));
+    document.querySelectorAll('.rt[data-for="' + ch.id + '"]').forEach(function(el){ el.textContent = 'পড়তে সময় লাগবে প্রায় ' + toBn(mins) + ' মিনিট'; });
+  });
+  var root = document.documentElement;
+  var base = parseFloat(getComputedStyle(root).getPropertyValue('--fs')) || 19, size = base;
+  try{ var s = localStorage.getItem('nkf-fs'); if(s) size = parseFloat(s); }catch(e){}
+  function apply(){ root.style.setProperty('--fs', size + 'px'); try{ localStorage.setItem('nkf-fs', size); }catch(e){} }
+  apply();
+  document.getElementById('fsUp').onclick = function(){ size = Math.min(28, size + 1); apply(); };
+  document.getElementById('fsDown').onclick = function(){ size = Math.max(14, size - 1); apply(); };
+  document.getElementById('fsReset').onclick = function(){ size = base; apply(); };
+  var themeBtn = document.getElementById('theme');
+  try{ if(localStorage.getItem('nkf-theme') === 'day') document.body.classList.add('day'); }catch(e){}
+  function syncTheme(){ themeBtn.textContent = document.body.classList.contains('day') ? '☾' : '☀'; }
+  syncTheme();
+  themeBtn.onclick = function(){ document.body.classList.toggle('day'); syncTheme();
+    try{ localStorage.setItem('nkf-theme', document.body.classList.contains('day') ? 'day' : 'night'); }catch(e){} };
+  var toast = document.getElementById('toast');
+  function showToast(t){ toast.textContent = t; toast.classList.add('show'); setTimeout(function(){ toast.classList.remove('show'); }, 1800); }
+  function fallbackCopy(text){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); showToast('কপি হয়েছে'); }catch(e){ showToast('কপি করা গেল না'); } document.body.removeChild(ta); }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.onclick = function(){
+      var id = btn.getAttribute('data-copy'), ch = document.getElementById(id);
+      var parts = Array.prototype.map.call(document.querySelectorAll('#' + id + '-body > p, #' + id + '-body h4, #' + id + '-body blockquote, #' + id + '-body li, #' + id + '-body .practice .ph, #' + id + '-body .practice p'), function(p){ return p.innerText.trim(); });
+      var text = ch.querySelector('.label').innerText + ': ' + ch.querySelector('h2').innerText + '\n\n' + parts.join('\n\n') + '\n\n— নিজের কাছে ফেরা · নুরজাহান আঁখি';
+      if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(text).then(function(){ showToast('কপি হয়েছে'); }, function(){ fallbackCopy(text); }); }
+      else fallbackCopy(text);
+    };
+  });
+  var bar = document.getElementById('progress'), top = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){ var h = document.documentElement.scrollHeight - innerHeight;
+    bar.style.width = (h > 0 ? (scrollY / h) * 100 : 0) + '%'; top.classList.toggle('on', scrollY > 900); }, {passive:true});
+})();
+</script>
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+  window.addEventListener('load', function(){ document.body.classList.add('loaded'); });
+  setTimeout(function(){ document.body.classList.add('loaded'); }, 2500);
+  if(reduce || !('IntersectionObserver' in window)){ root.classList.remove('js'); return; }
+  document.querySelectorAll('.cover h1 .w').forEach(function(w,i){ w.style.animationDelay = (1.4 + i*0.6) + 's'; });
+  document.querySelectorAll('.ch-head, .ch-end, .toc li, .practice').forEach(function(t){ t.classList.add('reveal'); });
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(t){ io.observe(t); });
+  /* background: small lantern-like lights drifting slowly upward */
+  var cv = document.createElement('canvas'); cv.id = 'motes'; document.body.insertBefore(cv, document.body.firstChild);
+  var ctx = cv.getContext('2d'), W, H, dpr = Math.min(2, window.devicePixelRatio || 1);
+  function size(){ W = innerWidth; H = innerHeight; cv.width = W*dpr; cv.height = H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); }
+  size(); addEventListener('resize', size);
+  var M = [], n = W < 600 ? 14 : 26;
+  function spawn(m, anywhere){ m.x = Math.random()*W; m.y = anywhere ? Math.random()*H : H + 10; m.r = 1 + Math.random()*1.8; m.vy = .12 + Math.random()*.22; m.sw = Math.random()*6.28; m.a = .1 + Math.random()*.25; return m; }
+  for(var i=0;i<n;i++) M.push(spawn({}, true));
+  function frame(){
+    ctx.clearRect(0,0,W,H);
+    var day = document.body.classList.contains('day');
+    var c = day ? '168,95,51' : '234,167,122';
+    M.forEach(function(m){ m.y -= m.vy; m.sw += .01; m.x += Math.sin(m.sw)*.25;
+      if(m.y < -10) spawn(m, false);
+      var g = ctx.createRadialGradient(m.x,m.y,0,m.x,m.y,m.r*4);
+      g.addColorStop(0,'rgba(' + c + ',' + m.a + ')'); g.addColorStop(1,'rgba(' + c + ',0)');
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(m.x,m.y,m.r*4,0,Math.PI*2); ctx.fill(); });
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+<script src="assets/book-tools.js" defer></script>
+</body>
+</html>
