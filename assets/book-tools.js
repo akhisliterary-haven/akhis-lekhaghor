@@ -54,7 +54,22 @@
     '.akbt-toast{position:fixed;left:50%;top:22px;transform:translate(-50%,-20px);z-index:9999;background:#2a221d;color:#f6ead2;padding:10px 18px;border-radius:999px;' +
     'font-weight:500;font-size:14px;line-height:1.3;font-family:inherit;opacity:0;transition:all .3s;pointer-events:none;box-shadow:0 6px 18px rgba(0,0,0,.25);max-width:90vw;text-align:center}' +
     '.akbt-toast.on{opacity:1;transform:translate(-50%,0)}' +
-    '@media print{.akbt-fab,.akbt-veil,.akbt-sheet,.akbt-toast{display:none!important}}';
+    '@media print{.akbt-fab,.akbt-veil,.akbt-sheet,.akbt-toast{display:none!important}}' +
+    '.akbt-po{display:none}' +
+    '@media print{' +
+    '@page{margin:16mm 14mm}' +
+    'html.akbt-print,html.akbt-print body{background:#fff!important}' +
+    'html.akbt-print *{color:#151515!important;-webkit-text-fill-color:#151515!important;background-color:transparent!important;background-image:none!important;' +
+    'box-shadow:none!important;text-shadow:none!important;opacity:1!important;transform:none!important;animation:none!important;transition:none!important;' +
+    'filter:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;content-visibility:visible!important;max-height:none!important}' +
+    'html.akbt-print .akbt-np,html.akbt-print button,html.akbt-print svg,html.akbt-print canvas,html.akbt-print video,html.akbt-print iframe,html.akbt-print input,html.akbt-print select{display:none!important}' +
+    'html.akbt-print img{max-width:100%!important;break-inside:avoid}' +
+    'html.akbt-print h1,html.akbt-print h2,html.akbt-print h3,html.akbt-print h4{break-after:avoid;page-break-after:avoid}' +
+    'html.akbt-print p{orphans:3;widows:3}' +
+    'html.akbt-print a{text-decoration:none!important}' +
+    'html.akbt-print .akbt-po{display:block!important;margin-top:28px;padding-top:12px;border-top:1px solid #999;font-size:12px;text-align:center}' +
+    '}' +
+    '.akbt-dl+.akbt-dl{margin-top:10px}';
   var st = document.createElement('style');
   st.textContent = css;
   document.head.appendChild(st);
@@ -69,6 +84,7 @@
     x: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.3L5.3 21H2.2l7.2-8.3L1.8 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.2 4.7H5.4l11.3 14.5z"/></svg>',
     link: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M10 13.5a4.5 4.5 0 0 0 6.4.4l2.7-2.7a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"/><path d="M14 10.5a4.5 4.5 0 0 0-6.4-.4l-2.7 2.7a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"/></svg>',
     more: '<svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="19" cy="12" r="2.2"/></svg>',
+    pdf: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z"/><path d="M14 3v5h5"/><path d="M8.5 13h7M8.5 16.5h5"/></svg>',
     dl: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10.5l5 5 5-5"/><path d="M4 17v2.5A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5V17"/></svg>'
   };
 
@@ -188,6 +204,39 @@
     });
   }
 
+  /* ---------- PDF (প্রিন্ট → Save as PDF) ---------- */
+  function prepPrint() {
+    var root = document.documentElement;
+    root.classList.add('akbt-print');
+    Array.prototype.forEach.call(document.body.querySelectorAll('*'), function (e) {
+      if (e.closest('.akbt-sheet,.akbt-veil,.akbt-fab,.akbt-po')) return;
+      var pos = getComputedStyle(e).position;
+      if (pos === 'fixed' || pos === 'sticky') e.classList.add('akbt-np');
+    });
+    document.querySelectorAll('details:not([open])').forEach(function (d) { d.setAttribute('open', ''); });
+    document.querySelectorAll('img[loading="lazy"]').forEach(function (im) { im.loading = 'eager'; });
+    if (!document.querySelector('.akbt-po')) {
+      var po = document.createElement('div');
+      po.className = 'akbt-po';
+      po.textContent = '“' + bookName + '” — নুরজাহান আঁখি · আঁখির লেখালয় · ' + url;
+      document.body.appendChild(po);
+    }
+  }
+  window.addEventListener('beforeprint', prepPrint);
+
+  function doPdf() {
+    if (inApp) {
+      toast('PDF করতে বইটি Chrome বা অন্য ব্রাউজারে খুলুন');
+      copy(url);
+      return;
+    }
+    hide();
+    prepPrint();
+    setTimeout(function () {
+      try { window.print(); } catch (e) { toast('এই ব্রাউজারে PDF হচ্ছে না — Chrome-এ খুলে চেষ্টা করুন'); }
+    }, 450);
+  }
+
   /* ---------- UI ---------- */
   var fab = document.createElement('button');
   fab.type = 'button';
@@ -235,7 +284,9 @@
     '<p class="akbt-sec">ডাউনলোড</p>' +
     '<button type="button" class="akbt-dl">' + I.dl +
     '<span class="akbt-dlt">পুরো বইটি ডাউনলোড করুন<small>একটি ফাইল — ফোন বা কম্পিউটারের ব্রাউজারে খুলে ইন্টারনেট ছাড়াই পড়া যাবে</small></span></button>' +
-    (inApp ? '<p class="akbt-note">Facebook/Messenger-এর ভেতরের ব্রাউজার থেকে ডাউনলোড হয় না। ওপরের ⋮ মেনু থেকে “ব্রাউজারে খুলুন” বেছে নিয়ে আবার চেষ্টা করুন।</p>' : '');
+    '<button type="button" class="akbt-dl akbt-pdf">' + I.pdf +
+    '<span>PDF হিসেবে সেভ করুন<small>প্রিন্টের পাতা খুলবে — সেখানে “Save as PDF” / “PDF হিসেবে সংরক্ষণ” বেছে নিন</small></span></button>' +
+    (inApp ? '<p class="akbt-note">Facebook/Messenger-এর ভেতরের ব্রাউজার থেকে ডাউনলোড বা PDF হয় না। ওপরের ⋮ মেনু থেকে “ব্রাউজারে খুলুন” বেছে নিয়ে আবার চেষ্টা করুন।</p>' : '');
 
   var open = false;
   function show() {
@@ -265,6 +316,7 @@
       }
       return;
     }
+    if (e.target.closest('.akbt-pdf')) { doPdf(); return; }
     var d = e.target.closest('.akbt-dl');
     if (d) doDownload(d);
   });
