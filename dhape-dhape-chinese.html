@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="bn" class="js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ধাপে ধাপে চায়নিজ — নুরজাহান আঁখি | আঁখির লেখালয়</title>
+<meta name="description" content="বাংলা থেকে চায়নিজ ভাষা শেখার সহজ বই। উচ্চারণ, টোন, শব্দ, বাক্য আর রোজকার কথা, একদম শুরু থেকে। প্রতিটা শব্দ শুনে শেখার সুবিধা সহ।">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="আঁখির লেখালয়">
+<meta property="og:title" content="ধাপে ধাপে চায়নিজ — নুরজাহান আঁখি | আঁখির লেখালয়">
+<meta property="og:description" content="বাংলা থেকে চায়নিজ ভাষা শেখার সহজ বই। উচ্চারণ, টোন, শব্দ, বাক্য আর রোজকার কথা, একদম শুরু থেকে। প্রতিটা শব্দ শুনে শেখার সুবিধা সহ।">
+<meta property="og:url" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/dhape-dhape-chinese.html">
+<meta property="og:image" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/assets/share/dhape-dhape-chinese.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="bn_BD">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ধাপে ধাপে চায়নিজ — নুরজাহান আঁখি | আঁখির লেখালয়">
+<meta name="twitter:description" content="বাংলা থেকে চায়নিজ ভাষা শেখার সহজ বই। উচ্চারণ, টোন, শব্দ, বাক্য আর রোজকার কথা, একদম শুরু থেকে। প্রতিটা শব্দ শুনে শেখার সুবিধা সহ।">
+<meta name="twitter:image" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/assets/share/dhape-dhape-chinese.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Noto+Serif+Bengali:wght@400;600;700&family=Hind+Siliguri:wght@400;500;600&family=Noto+Sans+SC:wght@400;700&family=Noto+Serif+SC:wght@900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#111520;--bg2:#181d2b;--ink:#ede7dc;--ink-soft:#9ea3b0;
+    --gold:#eaa77a;--gold-soft:rgba(234,167,122,.14);--sage:#86b9a2;--rose:#e8857a;
+    --line:rgba(237,231,220,.1);--card:rgba(24,29,43,.86);--fs:19px;
+  }
+  body.day{
+    --bg:#f7f2ea;--bg2:#eee6d8;--ink:#22242b;--ink-soft:#656a74;
+    --gold:#a85f33;--gold-soft:rgba(168,95,51,.1);--sage:#2f7259;--rose:#b2352e;
+    --line:rgba(34,36,43,.12);--card:rgba(255,252,247,.92);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{background:var(--bg);color:var(--ink);font-family:'Noto Serif Bengali','Tiro Bangla',serif;line-height:1.95;transition:background .5s,color .5s;overflow-x:hidden}
+  .zh{font-family:'Noto Sans SC',sans-serif}
+
+  .topbar{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem 1rem;
+    background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);font-family:'Hind Siliguri',sans-serif}
+  .topbar a.home{color:var(--ink-soft);text-decoration:none;font-size:.92rem;white-space:nowrap}
+  .topbar a.home:hover{color:var(--gold)}
+  .controls{display:flex;align-items:center;gap:.35rem;flex-shrink:0}
+  .controls button{font-family:'Hind Siliguri',sans-serif;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;
+    min-width:2.4rem;height:2.3rem;padding:0 .7rem;cursor:pointer;font-size:.95rem;transition:.25s}
+  .controls button:hover{border-color:var(--gold);color:var(--gold)}
+  .controls button[aria-pressed=true]{background:var(--sage);border-color:var(--sage);color:var(--bg)}
+  .controls .lbl{font-size:.82rem;color:var(--ink-soft);margin-right:.15rem}
+  @media (max-width:520px){ .controls .lbl,.topbar a.home span{display:none} }
+  .progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--sage),var(--gold),var(--rose))}
+
+  /* ---------- cover: ink mountains at dusk, a red seal moon, paper lanterns drifting up ---------- */
+  .cover{position:relative;min-height:94vh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
+    text-align:center;padding:13vh 1.5rem 5.5rem;background:#111520}
+  .scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .lan{transform-box:fill-box;transform-origin:center}
+  .loaded .lan{animation:float 14s linear infinite}
+  .lan.l2{animation-delay:-4s!important;animation-duration:17s!important}
+  .lan.l3{animation-delay:-9s!important;animation-duration:20s!important}
+  .lan.l4{animation-delay:-2s!important;animation-duration:22s!important}
+  @keyframes float{0%{transform:translate(0,140px);opacity:0}10%{opacity:1}50%{transform:translate(14px,-160px)}90%{opacity:.9}100%{transform:translate(-6px,-460px);opacity:0}}
+  .seal{width:5.2rem;height:5.2rem;margin:0 auto 1.4rem;display:grid;place-items:center;background:#c8102e;color:#fbf3e6;border-radius:14px;font:900 3.6rem/1 'Noto Serif SC',serif;box-shadow:0 8px 30px rgba(200,16,46,.35);opacity:0;transform:scale(.6) rotate(-6deg)}
+  .loaded .seal{animation:stamp .9s 1.2s cubic-bezier(.3,1.6,.5,1) forwards}
+  @keyframes stamp{to{opacity:1;transform:scale(1) rotate(-6deg)}}
+  .cover-content{position:relative;z-index:2}
+  .cover .genre{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;letter-spacing:.3em;color:#f3c9a6}
+  .cover h1{font-family:'Tiro Bangla',serif;font-weight:400;font-size:clamp(2.6rem,11vw,5rem);line-height:1.2;margin:.9rem 0 .8rem;color:#fbf3e6;text-shadow:0 2px 28px rgba(20,10,30,.55)}
+  .cover h1 .w{display:inline-block}
+  .cover .whisper{font-size:1.1rem;color:#f0dfcf;font-style:italic}
+  .cover .whisper .zh{font-style:normal}
+  .cover .author{margin-top:1.6rem;font-family:'Hind Siliguri',sans-serif;color:#f3c9a6;font-size:1.05rem;letter-spacing:.08em}
+  .cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(transparent,rgba(17,21,32,.9) 60%,#111520);pointer-events:none}
+  body.day .cover::after{background:linear-gradient(transparent,rgba(247,242,234,.85) 60%,#f7f2ea)}
+  .scroll-hint{position:absolute;bottom:1.4rem;left:50%;transform:translateX(-50%);z-index:3;font-family:'Hind Siliguri',sans-serif;font-size:.85rem;color:#f0dfcf;text-decoration:none;animation:hint 2.4s ease-in-out infinite}
+  body.day .scroll-hint{color:#4a4a50}
+  @keyframes hint{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+  .js .cover .genre,.js .cover h1 .w,.js .cover .whisper,.js .cover .author{opacity:0}
+  .loaded .cover .genre{animation:fadeUp 1.2s .3s forwards}
+  .loaded .cover h1 .w{animation:focusIn 1.8s ease forwards}
+  .loaded .cover .whisper{animation:fadeUp 1.4s 3.2s forwards}
+  .loaded .cover .author{animation:fadeUp 1.4s 3.8s forwards}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  @keyframes focusIn{0%{opacity:0;filter:blur(14px);letter-spacing:.25em}100%{opacity:1;filter:blur(0);letter-spacing:0}}
+
+  .wrap{max-width:740px;margin:0 auto;padding:0 1.25rem;position:relative;z-index:1}
+  .intro{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:16px;padding:1.5rem;margin-top:3.5rem;
+    font-size:calc(var(--fs) * .92);color:var(--ink-soft)}
+  .intro p+p{margin-top:.8em}
+  .intro b{color:var(--ink);font-weight:600}
+  .intro details{margin-top:1em;border-top:1px dashed var(--line);padding-top:.8em}
+  .intro summary{cursor:pointer;color:var(--sage);font-family:'Hind Siliguri',sans-serif;font-weight:600;min-height:2.4rem;display:flex;align-items:center}
+  .intro details p{margin-top:.6em}
+  #voiceWarn{display:none;margin-top:1.2rem;padding:1rem 1.2rem;border-radius:14px;background:color-mix(in srgb,var(--rose) 14%,transparent);border-left:3px solid var(--rose);font-size:calc(var(--fs) * .9)}
+  .section-title{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.7rem;text-align:center;margin:4rem 0 1.5rem;color:var(--gold)}
+  .toc{list-style:none;display:grid;gap:.55rem}
+  .toc li a,.toc li.soon{display:flex;align-items:center;gap:1rem;padding:.85rem 1.1rem;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:.3s}
+  .toc li a:hover{border-color:var(--gold);transform:translateX(4px);box-shadow:0 0 22px var(--gold-soft)}
+  .toc .num{font-family:'Tiro Bangla',serif;font-size:1.35rem;color:var(--gold);width:2rem;text-align:center;flex-shrink:0}
+  .toc .t{flex:1}.toc .t b{display:block;font-weight:600;font-size:1.04rem}
+  .toc .t small{font-family:'Hind Siliguri',sans-serif;color:var(--ink-soft);font-size:.82rem}
+  .toc .arr{color:var(--gold)}
+  .toc li.soon{opacity:.45}
+
+  .chapter{margin-top:2.5rem;padding:2.4rem clamp(1.1rem,5vw,2.6rem) 2rem;background:var(--card);border:1px solid var(--line);border-radius:20px;position:relative}
+  .chapter::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;border-radius:20px 20px 0 0;background:linear-gradient(90deg,var(--sage),var(--gold),var(--rose));opacity:.55}
+  .ch-head{text-align:center;margin-bottom:2rem}
+  .ch-head .orn{font-size:1.5rem;color:var(--gold);line-height:1}
+  .ch-head .label{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;color:var(--ink-soft);margin-top:.5rem;letter-spacing:.06em}
+  .ch-head h2{font-family:'Tiro Bangla',serif;font-weight:400;font-size:clamp(1.9rem,7vw,2.6rem);margin:.3rem 0 .6rem;line-height:1.35}
+  .ch-meta{display:flex;justify-content:center;align-items:center;gap:.8rem;flex-wrap:wrap;font-family:'Hind Siliguri',sans-serif;font-size:.86rem;color:var(--sage)}
+  .copy-btn{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 40%,transparent);
+    border-radius:999px;padding:.3rem 1rem;cursor:pointer;transition:.25s;min-height:2.3rem}
+  .copy-btn:hover{background:var(--gold);color:var(--bg)}
+  .ch-body{font-size:var(--fs);line-height:2}
+  .ch-body p{margin:0 0 1.05em}
+  .ch-body h3{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.35em;color:var(--gold);margin:2em 0 .7em;line-height:1.4}
+  .ch-body h3 small{font-size:.8em;color:var(--sage);margin-right:.4em}
+  .ch-body ol{margin:0 0 1.05em 1.4em}
+  .ch-body li{margin-bottom:.45em}
+  .ch-body b{font-weight:600}
+  .box{margin:1.4em 0;padding:1.1em 1.3em;border-radius:16px;background:color-mix(in srgb,var(--ink) 4%,transparent);border:1px solid var(--line)}
+  .rule{margin:1.4em 0;padding:1.1em 1.3em;border-radius:0 16px 16px 0;background:var(--gold-soft);border-left:3px solid var(--gold)}
+  .rule b{color:var(--gold)}
+  .s{display:inline-flex;align-items:center;gap:.35em;font-family:'Hind Siliguri',sans-serif;font-size:.78em;font-weight:600;background:color-mix(in srgb,var(--sage) 14%,transparent);color:var(--sage);
+    border:1px solid color-mix(in srgb,var(--sage) 45%,transparent);border-radius:999px;padding:0 .9em;min-height:2.3rem;cursor:pointer;transition:.25s;vertical-align:middle;white-space:nowrap}
+  .s::before{content:"♪"}
+  .s:hover,.s.on{background:var(--sage);color:var(--bg)}
+  .scroll{overflow-x:auto;margin:1.2em 0}
+  table{width:100%;border-collapse:collapse;font-size:.86em;line-height:1.6}
+  th,td{text-align:left;padding:.6em .55em;border-bottom:1px solid var(--line);vertical-align:middle}
+  th{font-family:'Hind Siliguri',sans-serif;font-size:.85em;color:var(--ink-soft);font-weight:600}
+  td.py{font-family:'Hind Siliguri',sans-serif;font-weight:600;font-size:1.15em;color:var(--rose);white-space:nowrap}
+  td .zh{font-size:1.2em}
+  .big{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.7rem;margin:1.2em 0}
+  .tile{background:color-mix(in srgb,var(--ink) 4%,transparent);border:1px solid var(--line);border-radius:14px;padding:.9em .6em;text-align:center;line-height:1.5}
+  .tile .zh{display:block;font-size:2.1em;line-height:1.25}
+  .tile .p{font-family:'Hind Siliguri',sans-serif;font-weight:600;color:var(--rose);font-size:1.05em}
+  .tile .m{font-size:.75em;color:var(--ink-soft);margin:.2em 0 .6em}
+  .line{display:flex;flex-wrap:wrap;align-items:center;gap:.4em .8em;padding:.6em 0;border-bottom:1px dashed var(--line)}
+  .line .zh{font-size:1.3em}
+  .line .p{font-family:'Hind Siliguri',sans-serif;color:var(--rose);font-weight:600}
+  .line .b{color:var(--ink-soft);font-size:.92em}
+  .ans{margin:.6em 0 1.6em;padding:.2em 1.1em;border:1px dashed color-mix(in srgb,var(--sage) 60%,transparent);border-radius:14px;background:color-mix(in srgb,var(--sage) 7%,transparent)}
+  .ans summary{font-family:'Hind Siliguri',sans-serif;font-weight:600;color:var(--sage);cursor:pointer;min-height:2.6rem;display:flex;align-items:center}
+  .ans[open]{padding-bottom:.8em}
+  .ch-end{text-align:center;margin-top:2.2rem;padding-top:1.4rem;border-top:1px dashed var(--line);font-family:'Hind Siliguri',sans-serif;font-size:.9rem;color:var(--ink-soft)}
+  .ch-end a{color:var(--gold);text-decoration:none}
+  .coming{text-align:center;margin:3rem 0 0;font-family:'Hind Siliguri',sans-serif;color:var(--ink-soft);font-style:italic}
+  @media (max-width:600px){
+    .stack thead{display:none}
+    .stack tr{display:grid;padding:.7em 0;border-bottom:1px solid var(--line)}
+    .stack td{display:flow-root;border:0;padding:.15em 0;padding-inline-start:7.2em}
+    .stack td::before{content:attr(data-l);float:inline-start;width:6.8em;margin-inline-start:-7.2em;color:var(--ink-soft);font-family:'Hind Siliguri',sans-serif;font-size:.8em;font-weight:600}
+    .stack td:empty{display:none}
+    .drill tr{grid-template-columns:3.2em minmax(0,1fr) auto;column-gap:.7em;align-items:center}
+    .drill td{padding:.05em 0!important}
+    .drill td::before{display:none}
+    .drill td.py{grid-row:1/span 3;grid-column:1;font-size:1.45em;text-align:center}
+    .drill td:nth-child(2){grid-column:2;grid-row:1;font-size:.92em;color:var(--ink-soft)}
+    .drill td:nth-child(3){grid-column:2;grid-row:2}
+    .drill td:nth-child(4){grid-column:2;grid-row:3;font-size:.92em}
+    .drill td:nth-child(4)::before{display:inline!important;content:"মানে: ";float:none;width:auto;margin:0;font-size:1em;font-weight:400}
+    .drill td:nth-child(5){grid-column:3;grid-row:1/span 3}
+  }
+
+  .author-card{margin-top:2rem;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.6rem;text-align:center;font-size:calc(var(--fs) * .9)}
+  .author-card h3{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.5rem;color:var(--gold);margin-bottom:.5rem}
+  footer a{color:var(--gold);text-decoration:none}
+  footer{text-align:center;padding:4rem 1rem 3rem;font-family:'Hind Siliguri',sans-serif;font-size:.88rem;color:var(--ink-soft);position:relative;z-index:1}
+  .toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,30px);opacity:0;background:var(--gold);color:#111520;font-family:'Hind Siliguri',sans-serif;
+    padding:.6rem 1.3rem;border-radius:999px;transition:.35s;z-index:99;pointer-events:none}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{position:fixed;right:1rem;bottom:1rem;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--card);border:1px solid var(--line);color:var(--gold);
+    display:flex;align-items:center;justify-content:center;text-decoration:none;opacity:0;pointer-events:none;transition:.3s;z-index:40}
+  .to-top.on{opacity:1;pointer-events:auto}
+  #motes{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+  .js .reveal{opacity:0;transform:translateY(14px);transition:opacity 1s ease,transform 1s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .js .reveal,.js .cover .genre,.js .cover h1 .w,.js .cover .whisper,.js .cover .author{opacity:1;transform:none;filter:none}
+    .seal{opacity:1;transform:rotate(-6deg)}.lan{opacity:.9}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="home" href="onnyanno-lekha.html">← <span>অন্যান্য লেখা</span></a>
+  <div class="controls">
+    <span class="lbl">লেখার আকার</span>
+    <button id="fsDown" aria-label="লেখা ছোট করুন">অ−</button>
+    <button id="fsReset" aria-label="লেখা আগের মাপে">অ</button>
+    <button id="fsUp" aria-label="লেখা বড় করুন">অ+</button>
+    <button id="slow" aria-pressed="false" aria-label="ধীরে উচ্চারণ">ধীরে</button>
+    <button id="theme" aria-label="রং বদলান">☀</button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<section class="cover">
+  <svg class="scene" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#0e1222"/><stop offset=".55" stop-color="#2a1e33"/><stop offset="1" stop-color="#5a2b2e"/>
+      </linearGradient>
+      <radialGradient id="lanG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffb36b" stop-opacity=".55"/><stop offset="1" stop-color="#ffb36b" stop-opacity="0"/></radialGradient>
+      <g id="lantern">
+        <circle r="46" fill="url(#lanG)"/>
+        <rect x="-4" y="-30" width="8" height="6" rx="1" fill="#3b1a12"/>
+        <ellipse rx="18" ry="22" fill="#d8342a"/>
+        <ellipse rx="10" ry="22" fill="#f05a3d" opacity=".7"/>
+        <rect x="-11" y="-24" width="22" height="4" rx="1.5" fill="#f2c14e"/>
+        <rect x="-11" y="20" width="22" height="4" rx="1.5" fill="#f2c14e"/>
+        <path d="M0 24 V40" stroke="#f2c14e" stroke-width="2"/>
+      </g>
+    </defs>
+    <rect width="1200" height="900" fill="url(#skyG)"/>
+    <g fill="#fff" opacity=".55">
+      <circle cx="140" cy="120" r="1.4"/><circle cx="320" cy="70" r="1"/><circle cx="520" cy="150" r="1.2"/><circle cx="760" cy="90" r="1"/><circle cx="1010" cy="160" r="1.5"/><circle cx="1110" cy="60" r="1"/><circle cx="640" cy="40" r="1.3"/>
+    </g>
+    <path d="M0 640 C120 560 220 520 330 580 C420 470 520 430 610 520 C700 450 790 400 900 500 C1000 430 1100 460 1200 520 V900 H0Z" fill="#241a2b" opacity=".9"/>
+    <path d="M0 720 C140 640 260 650 380 700 C480 620 600 600 720 680 C820 630 940 620 1060 690 C1120 660 1170 660 1200 670 V900 H0Z" fill="#1a1724"/>
+    <path d="M0 800 C200 760 380 780 560 800 C760 770 960 760 1200 790 V900 H0Z" fill="#111520"/>
+    <g opacity=".95">
+      <use href="#lantern" class="lan" x="230" y="640"/>
+      <use href="#lantern" class="lan l2" x="470" y="700" transform="scale(1)"/>
+      <use href="#lantern" class="lan l3" x="760" y="680"/>
+      <use href="#lantern" class="lan l4" x="1040" y="720"/>
+    </g>
+  </svg>
+  <div class="cover-content">
+    <div class="seal" aria-hidden="true">中</div>
+    <div class="genre">ভাষা শিক্ষা</div>
+    <h1><span class="w">ধাপে</span> <span class="w">ধাপে</span> <span class="w">চায়নিজ</span></h1>
+    <div class="whisper"><span class="zh">你好！</span> নি হাও! বাংলা থেকে চায়নিজ, একদম শুরু থেকে।</div>
+    <div class="author">নুরজাহান আঁখি</div>
+  </div>
+  <a href="#toc" class="scroll-hint">↓ পড়া শুরু করুন</a>
+</section>
+
+<main class="wrap">
+  <div class="intro">
+    <p>চায়নিজ শেখা শুরু করলাম কাজের দরকারে, একদম শূন্য থেকে। শিখতে শিখতে মনে হলো, যা শিখছি তা গুছিয়ে রাখি, যাতে আমার মতো আরও কেউ সহজে শুরু করতে পারেন। এই বই সেই খাতা।</p>
+    <p>ঠিক যেভাবে আমরা ইংরেজি শিখেছি, বইটা সেভাবেই এগোবে: প্রথমে উচ্চারণ, তারপর শব্দ, তারপর বাক্য বানানোর সূত্র, শেষে রোজকার কথাবার্তা। সব ব্যাখ্যা <b>সহজ বাংলায়</b>।</p>
+    <p>সবুজ <b>♪ শুনুন</b> বোতাম চাপলে ফোন বা কম্পিউটার চায়নিজ উচ্চারণে পড়ে শোনাবে। ওপরের <b>ধীরে</b> বোতাম চালু রাখলে আস্তে আস্তে শোনাবে। বাংলায় লেখা উচ্চারণগুলো কাছাকাছি, আসল উচ্চারণ সবসময় শুনে নেবেন।</p>
+    <details>
+      <summary>শোনার বোতাম কাজ না করলে কী করবেন</summary>
+      <p>১. বইটা <b>Chrome</b> বা অন্য পুরো ব্রাউজারে খুলুন। Facebook বা Messenger-এর ভেতরের ব্রাউজারে অনেক সময় আওয়াজ আসে না। ওপরের ⋮ মেনু থেকে "Open in Chrome" চাপুন।</p>
+      <p>২. Android-এ: <b>Settings</b> খুলে সার্চে লিখুন <b>Text-to-speech</b>। Engine হিসেবে <b>Speech Services by Google</b> বেছে নিন। পাশের ⚙ থেকে <b>Install voice data</b> খুলে <b>Chinese (China)</b> ডাউনলোড করুন।</p>
+      <p>৩. iPhone-এ: Settings → Accessibility → Spoken Content → Voices → Chinese।</p>
+    </details>
+    <div id="voiceWarn" role="status"><b>আওয়াজ আসছে না?</b> যেখানে বইটা খুলেছেন, সেখানে শোনার সুবিধা নেই, অথবা ফোনে চায়নিজ কণ্ঠ নেই। ওপরের "শোনার বোতাম কাজ না করলে কী করবেন" অংশটা দেখুন।</div>
+  </div>
+
+  <h2 class="section-title" id="toc">সূচিপত্র</h2>
+  <ul class="toc">
+    <li><a href="#ch1"><span class="num">১</span><span class="t"><b>উচ্চারণ ও টোন: চায়নিজের ABC</b><small class="rt" data-for="ch1"></small></span><span class="arr">→</span></a></li>
+    <li class="soon"><span class="num">২</span><span class="t"><b>প্রথম শব্দগুলো: আমি, তুমি, সে, এটা, ওটা</b><small>আসছে</small></span></li>
+    <li class="soon"><span class="num">৩</span><span class="t"><b>"আমি হই" (是): পরিচয় দেওয়া</b><small>আসছে</small></span></li>
+    <li class="soon"><span class="num">৪</span><span class="t"><b>"আমার আছে" (有): কী আছে, কী নেই</b><small>আসছে</small></span></li>
+    <li class="soon"><span class="num">৫</span><span class="t"><b>না-বোধক বাক্য: 不 আর 没</b><small>আসছে</small></span></li>
+    <li class="soon"><span class="num">৬</span><span class="t"><b>প্রশ্ন বানানো: 吗 দিয়ে হ্যাঁ/না প্রশ্ন</b><small>আসছে</small></span></li>
+    <li class="soon"><span class="num">৭</span><span class="t"><b>কী, কে, কোথায়, কখন, কেন, কত</b><small>আসছে</small></span></li>
+    <li class="soon"><span class="num">৮</span><span class="t"><b>সংখ্যা, সময় ও তারিখ</b><small>আসছে</small></span></li>
+    <li class="soon"><span class="num">৯</span><span class="t"><b>ক্রিয়া: খাওয়া, যাওয়া, আসা, করা, চাওয়া</b><small>আসছে</small></span></li>
+    <li class="soon"><span class="num">১০</span><span class="t"><b>কাল: অতীত, ঘটমান, ভবিষ্যৎ</b><small>আসছে</small></span></li>
+    <li class="soon"><span class="num">১১</span><span class="t"><b>অনুরোধ ও আদেশ</b><small>আসছে</small></span></li>
+    <li class="soon"><span class="num">১২</span><span class="t"><b>রোজকার কথোপকথন</b><small>আসছে</small></span></li>
+  </ul>
+
+  <article class="chapter" id="ch1">
+    <div class="ch-head">
+      <div class="orn">✦</div>
+      <div class="label">অধ্যায় এক</div>
+      <h2>উচ্চারণ ও টোন: চায়নিজের ABC</h2>
+      <div class="ch-meta">
+        <span class="rt" data-for="ch1"></span>
+        <button class="copy-btn" data-copy="ch1">⧉ কপি করুন</button>
+      </div>
+    </div>
+    <div class="ch-body" id="ch1-body">
+<p>ইংরেজি শেখার শুরুতে আমরা ABC শিখেছিলাম। চায়নিজ শেখার শুরুও তেমন একটা ABC দিয়ে, যার নাম <b>Pinyin</b> (পিনইন)। এই অধ্যায় শেষ করলে আপনি যেকোনো Pinyin শব্দ দেখে মোটামুটি ঠিকভাবে পড়তে পারবে।</p>
+
+  <h3><small>১</small>চায়নিজ লেখা কেমন</h3>
+  <p>চায়নিজ ভাষায় বাংলা বা ইংরেজির মতো বর্ণমালা নেই। প্রতিটা শব্দ বা শব্দের অংশ একটা ছবির মতো চিহ্ন দিয়ে লেখা হয়। এই চিহ্নকে বলে <b>হানযি</b> (<span class="zh">汉字</span>)।</p>
+  <p>এসব চিহ্ন দেখে উচ্চারণ বোঝা যায় না। তাই চায়নিজরা নিজেরাই ইংরেজি অক্ষরে উচ্চারণ লেখার একটা নিয়ম বানিয়েছে। সেটাই Pinyin।</p>
+  <div class="box">
+    <p style="margin:0"><span class="zh" style="font-size:1.4em">好</span> → <b>hǎo</b> (হাও) → মানে "ভালো" <button class="s" data-z="好">শুনুন</button></p>
+  </div>
+  <p>একটা কথা মনে রাখুন: <b>প্রতিটা চায়নিজ অক্ষর মানে একটা মাত্র শব্দাংশ (syllable)।</b> যেমন <span class="zh">早上好</span> তিনটা অক্ষর, তাই তিনটা শব্দাংশ: zǎo · shang · hǎo।</p>
+
+  <h3><small>২</small>একটা শব্দাংশের তিন অংশ</h3>
+  <p>প্রতিটা চায়নিজ শব্দাংশ তিনটা জিনিস দিয়ে তৈরি:</p>
+  <div class="rule">
+    <p style="margin:0"><b>শুরুর ধ্বনি</b> + <b>শেষের ধ্বনি</b> + <b>সুর (টোন)</b></p>
+    <p style="margin:6px 0 0">যেমন <b>mā</b> = m (শুরু) + a (শেষ) + সমান উঁচু সুর।</p>
+  </div>
+  <p>বাংলায় সুর বদলালে শব্দের মানে বদলায় না। "মা" উঁচু গলায় বলুন বা নিচু গলায়, মানে একই। কিন্তু চায়নিজে সুর বদলালেই মানে বদলে যায়। তাই চায়নিজ শেখার সবচেয়ে গুরুত্বপূর্ণ বিষয় হলো টোন।</p>
+
+  <h3><small>৩</small>চারটা টোন (সুর)</h3>
+  <p>চায়নিজে চারটা প্রধান সুর আছে, আর একটা হালকা সুর। Pinyin-এ স্বরবর্ণের মাথায় চিহ্ন দিয়ে সুর বোঝানো হয়। নিচে একই "ma", কিন্তু পাঁচ রকম সুরে পাঁচটা আলাদা মানে:</p>
+  <div class="big">
+    <div class="tile"><span class="zh">妈</span><div class="p">mā</div><div class="m">১ম টোন · মা</div><button class="s" data-z="妈">শুনুন</button></div>
+    <div class="tile"><span class="zh">麻</span><div class="p">má</div><div class="m">২য় টোন · শণ গাছ</div><button class="s" data-z="麻">শুনুন</button></div>
+    <div class="tile"><span class="zh">马</span><div class="p">mǎ</div><div class="m">৩য় টোন · ঘোড়া</div><button class="s" data-z="马">শুনুন</button></div>
+    <div class="tile"><span class="zh">骂</span><div class="p">mà</div><div class="m">৪র্থ টোন · বকা দেওয়া</div><button class="s" data-z="骂">শুনুন</button></div>
+    <div class="tile"><span class="zh">吗</span><div class="p">ma</div><div class="m">হালকা টোন · প্রশ্ন</div><button class="s" data-z="吗">শুনুন</button></div>
+  </div>
+  <p>এখন প্রতিটা সুর কীভাবে বলবেন, বাংলার উদাহরণ দিয়ে দেখুন:</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>টোন</th><th>চিহ্ন</th><th>কীভাবে বলবেন</th><th>বাংলায় মিল</th></tr></thead>
+    <tbody>
+      <tr><td>১ম টোন</td><td class="py">ā</td><td>উঁচু আর সমান। গলা একটুও ওঠানামা করবে না।</td><td>গান ধরার আগে লম্বা করে "আ—"</td></tr>
+      <tr><td>২য় টোন</td><td class="py">á</td><td>মাঝখান থেকে ওপরে উঠবে।</td><td>অবাক হয়ে প্রশ্ন: "কী?"</td></tr>
+      <tr><td>৩য় টোন</td><td class="py">ǎ</td><td>প্রথমে নিচে নামবে, তারপর একটু উঠবে।</td><td>সন্দেহ নিয়ে বলা: "আ-চ্ছা?"</td></tr>
+      <tr><td>৪র্থ টোন</td><td class="py">à</td><td>ওপর থেকে জোরে, দ্রুত নিচে নামবে।</td><td>রেগে বলা: "যাও!"</td></tr>
+      <tr><td>হালকা টোন</td><td class="py">a</td><td>কোনো চিহ্ন নেই। ছোট আর হালকা করে বলবেন।</td><td>বাংলার "তো", "না" এর মতো আলতো</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="rule"><p style="margin:0">একটা মজার বাক্য দিয়ে চার টোন অনুশীলন করুন: <span class="zh" style="font-size:1.3em">妈妈骂马吗？</span> <b>Māma mà mǎ ma?</b> মানে "মা কি ঘোড়াকে বকছে?" <button class="s" data-z="妈妈骂马吗？">শুনুন</button></p></div>
+  <p>প্রথম প্রথম টোন ঠিকমতো না হলেও ভয়ের কিছু নেই। কথার প্রসঙ্গ থেকে চায়নিজরা অনেক সময় বুঝে নেয়। তবে প্রতিদিন শুনে শুনে নকল করলে ধীরে ধীরে কান তৈরি হয়ে যাবে।</p>
+
+  <h3><small>৪</small>শুরুর ধ্বনি (Initials)</h3>
+  <p>এগুলো দেখতে ইংরেজি অক্ষরের মতো, কিন্তু সবগুলো ইংরেজির মতো পড়া হয় না। ভালো খবর হলো, বাংলায় "প/ফ", "ত/থ", "ক/খ", "চ/ছ" আছে, তাই অনেক চায়নিজ ধ্বনি আমাদের জন্য সহজ।</p>
+  <p>নিচের টেবিলে প্রতিটা ধ্বনির কাছাকাছি বাংলা উচ্চারণ আর একটা কাজের শব্দ দেওয়া হলো। শব্দগুলো রোজকার কথায় বারবার আসে।</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Pinyin</th><th>কাছাকাছি বাংলা</th><th>উদাহরণ</th><th>মানে</th><th></th></tr></thead>
+    <tbody>
+      <tr><td class="py">b</td><td>প (নরম, বাতাস ছাড়া)</td><td><span class="zh">爸</span> bà (বা)</td><td>বাবা</td><td><button class="s" data-z="爸">শুনুন</button></td></tr>
+      <tr><td class="py">p</td><td>ফ (জোরে বাতাস দিয়ে প)</td><td><span class="zh">怕</span> pà (ফা)</td><td>ভয় পাওয়া</td><td><button class="s" data-z="怕">শুনুন</button></td></tr>
+      <tr><td class="py">m</td><td>ম</td><td><span class="zh">妈</span> mā (মা)</td><td>মা</td><td><button class="s" data-z="妈">শুনুন</button></td></tr>
+      <tr><td class="py">f</td><td>ফ (ইংরেজি f, দাঁতে ঠোঁট লাগিয়ে)</td><td><span class="zh">饭</span> fàn (ফান)</td><td>ভাত, খাবার</td><td><button class="s" data-z="饭">শুনুন</button></td></tr>
+      <tr><td class="py">d</td><td>দ/ত (নরম)</td><td><span class="zh">大</span> dà (দা)</td><td>বড়</td><td><button class="s" data-z="大">শুনুন</button></td></tr>
+      <tr><td class="py">t</td><td>থ</td><td><span class="zh">他</span> tā (থা)</td><td>সে (ছেলে)</td><td><button class="s" data-z="他">শুনুন</button></td></tr>
+      <tr><td class="py">n</td><td>ন</td><td><span class="zh">你</span> nǐ (নি)</td><td>তুমি</td><td><button class="s" data-z="你">শুনুন</button></td></tr>
+      <tr><td class="py">l</td><td>ল</td><td><span class="zh">来</span> lái (লাই)</td><td>আসা</td><td><button class="s" data-z="来">শুনুন</button></td></tr>
+      <tr><td class="py">g</td><td>গ/ক (নরম)</td><td><span class="zh">个</span> gè (গ্য)</td><td>টা, টি</td><td><button class="s" data-z="个">শুনুন</button></td></tr>
+      <tr><td class="py">k</td><td>খ</td><td><span class="zh">看</span> kàn (খান)</td><td>দেখা</td><td><button class="s" data-z="看">শুনুন</button></td></tr>
+      <tr><td class="py">h</td><td>হ (গলা থেকে একটু ঘষে)</td><td><span class="zh">好</span> hǎo (হাও)</td><td>ভালো</td><td><button class="s" data-z="好">শুনুন</button></td></tr>
+      <tr><td class="py">j</td><td>চ (মুখ হাসির মতো করে)</td><td><span class="zh">几</span> jǐ (চি)</td><td>কয়টা</td><td><button class="s" data-z="几">শুনুন</button></td></tr>
+      <tr><td class="py">q</td><td>ছ (মুখ হাসির মতো করে)</td><td><span class="zh">去</span> qù (ছু)</td><td>যাওয়া</td><td><button class="s" data-z="去">শুনুন</button></td></tr>
+      <tr><td class="py">x</td><td>শ (মুখ হাসির মতো করে)</td><td><span class="zh">谢</span> xiè (শিয়ে)</td><td>ধন্যবাদ</td><td><button class="s" data-z="谢">শুনুন</button></td></tr>
+      <tr><td class="py">zh</td><td>চ (জিভ একটু উল্টে)</td><td><span class="zh">这</span> zhè (চ্য)</td><td>এটা</td><td><button class="s" data-z="这">শুনুন</button></td></tr>
+      <tr><td class="py">ch</td><td>ছ (জিভ একটু উল্টে)</td><td><span class="zh">吃</span> chī (ছি)</td><td>খাওয়া</td><td><button class="s" data-z="吃">শুনুন</button></td></tr>
+      <tr><td class="py">sh</td><td>শ (জিভ একটু উল্টে)</td><td><span class="zh">是</span> shì (শি)</td><td>হওয়া, হ্যাঁ</td><td><button class="s" data-z="是">শুনুন</button></td></tr>
+      <tr><td class="py">r</td><td>র আর ঝ-এর মাঝামাঝি</td><td><span class="zh">人</span> rén (রেন)</td><td>মানুষ</td><td><button class="s" data-z="人">শুনুন</button></td></tr>
+      <tr><td class="py">z</td><td>দ্‌জ (pizza-র zz)</td><td><span class="zh">早</span> zǎo (দ্‌জাও)</td><td>সকাল</td><td><button class="s" data-z="早">শুনুন</button></td></tr>
+      <tr><td class="py">c</td><td>ৎস (cats-এর ts, বাতাস দিয়ে)</td><td><span class="zh">次</span> cì (ৎস্য)</td><td>বার</td><td><button class="s" data-z="次">শুনুন</button></td></tr>
+      <tr><td class="py">s</td><td>স (ইংরেজি s)</td><td><span class="zh">四</span> sì (স্য)</td><td>চার</td><td><button class="s" data-z="四">শুনুন</button></td></tr>
+      <tr><td class="py">y</td><td>ই / ইয়</td><td><span class="zh">要</span> yào (ইয়াও)</td><td>চাওয়া, লাগবে</td><td><button class="s" data-z="要">শুনুন</button></td></tr>
+      <tr><td class="py">w</td><td>উ / ওয়</td><td><span class="zh">我</span> wǒ (ওয়ো)</td><td>আমি</td><td><button class="s" data-z="我">শুনুন</button></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="rule">
+    <p style="margin:0 0 6px"><b>সাবধান! এই চারটা অক্ষর ইংরেজির মতো পড়বেন না:</b></p>
+    <p style="margin:0">• <b>x</b> মানে "ক্স" না, মানে <b>শ</b>। xiè = শিয়ে।<br>• <b>q</b> মানে "ক" না, মানে <b>ছ</b>। qù = ছু।<br>• <b>c</b> মানে "ক" না, মানে <b>ৎস</b>। cì = ৎস্য।<br>• <b>z</b> মানে "জ" না, মানে <b>দ্‌জ</b>। zǎo = দ্‌জাও।</p>
+  </div>
+  <p><b>j, q, x</b> আর <b>zh, ch, sh</b>-এর পার্থক্য: প্রথম তিনটা বলার সময় মুখ হাসির মতো চওড়া থাকে আর জিভ নিচের দাঁতের পেছনে থাকে। পরের তিনটা বলার সময় জিভের আগা একটু ওপরে উল্টে তালুর দিকে যায়। দুটো বোতাম পরপর চেপে শুনে দেখুন:</p>
+  <div class="line"><span class="zh">谢</span><span class="p">xiè</span><span class="b">শিয়ে</span><button class="s" data-z="谢">শুনুন</button><span class="b">এবং</span><span class="zh">是</span><span class="p">shì</span><span class="b">শি</span><button class="s" data-z="是">শুনুন</button></div>
+  <p><b>আরেকটা ছোট নিয়ম:</b> z, c, s, zh, ch, sh, r-এর পরে <b>i</b> থাকলে সেটা পরিষ্কার "ই" হয় না। ধ্বনিটা শুধু একটু টেনে রাখতে হয়। যেমন <span class="zh">是</span> shì শুনতে "শি" নয়, বরং "শ্‌র্‌" এর মতো। <span class="zh">四</span> sì শুনতে "সি" নয়, "স্‌স্য"। শুরুতে "শি" বা "স্য" বললেও লোকে বুঝবে।</p>
+
+  <h3><small>৫</small>শেষের ধ্বনি (Finals)</h3>
+  <p>এগুলো স্বরধ্বনির মতো, শব্দের শেষ অংশ। প্রথমে ছয়টা মূল স্বর:</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Pinyin</th><th>কাছাকাছি বাংলা</th><th>উদাহরণ</th><th>মানে</th><th></th></tr></thead>
+    <tbody>
+      <tr><td class="py">a</td><td>আ</td><td><span class="zh">八</span> bā (বা)</td><td>আট</td><td><button class="s" data-z="八">শুনুন</button></td></tr>
+      <tr><td class="py">o</td><td>ও (একটু "উও")</td><td><span class="zh">我</span> wǒ (ওয়ো)</td><td>আমি</td><td><button class="s" data-z="我">শুনুন</button></td></tr>
+      <tr><td class="py">e</td><td>অ্য (গলার পেছন থেকে)</td><td><span class="zh">喝</span> hē (হ্য)</td><td>পান করা</td><td><button class="s" data-z="喝">শুনুন</button></td></tr>
+      <tr><td class="py">i</td><td>ই</td><td><span class="zh">一</span> yī (ই)</td><td>এক</td><td><button class="s" data-z="一">শুনুন</button></td></tr>
+      <tr><td class="py">u</td><td>উ</td><td><span class="zh">五</span> wǔ (উ)</td><td>পাঁচ</td><td><button class="s" data-z="五">শুনুন</button></td></tr>
+      <tr><td class="py">ü</td><td>ঠোঁট গোল করে "ই"</td><td><span class="zh">鱼</span> yú (ইউ্য)</td><td>মাছ</td><td><button class="s" data-z="鱼">শুনুন</button></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p><b>ü</b> বাংলায় নেই। বলার কৌশল: মুখে "ই" বলুন, তারপর ঠোঁট দুটো বাঁশি বাজানোর মতো গোল করুন, কিন্তু জিভ নাড়াবেন না। j, q, x, y-এর পরে ü-কে শুধু <b>u</b> লেখা হয়, কিন্তু পড়তে হয় ü। তাই <span class="zh">去</span> qù আসলে "ছ্যু"-র মতো।</p>
+  <p>এবার যুক্ত ধ্বনিগুলো। এগুলো কয়েকটা স্বর মিলে তৈরি:</p>
+  <div class="scroll">
+  <table class="stack">
+    <thead><tr><th>Pinyin</th><th>কাছাকাছি বাংলা</th><th>উদাহরণ</th><th>মানে</th><th></th></tr></thead>
+    <tbody>
+      <tr><td class="py">ai</td><td>আই</td><td><span class="zh">白</span> bái (বাই)</td><td>সাদা</td><td><button class="s" data-z="白">শুনুন</button></td></tr>
+      <tr><td class="py">ei</td><td>এই</td><td><span class="zh">黑</span> hēi (হেই)</td><td>কালো</td><td><button class="s" data-z="黑">শুনুন</button></td></tr>
+      <tr><td class="py">ao</td><td>আও</td><td><span class="zh">好</span> hǎo (হাও)</td><td>ভালো</td><td><button class="s" data-z="好">শুনুন</button></td></tr>
+      <tr><td class="py">ou</td><td>ওউ</td><td><span class="zh">有</span> yǒu (ইয়ৌ)</td><td>আছে</td><td><button class="s" data-z="有">শুনুন</button></td></tr>
+      <tr><td class="py">an</td><td>আন</td><td><span class="zh">饭</span> fàn (ফান)</td><td>ভাত</td><td><button class="s" data-z="饭">শুনুন</button></td></tr>
+      <tr><td class="py">en</td><td>অন / এন</td><td><span class="zh">人</span> rén (রেন)</td><td>মানুষ</td><td><button class="s" data-z="人">শুনুন</button></td></tr>
+      <tr><td class="py">ang</td><td>আং</td><td><span class="zh">上</span> shàng (শাং)</td><td>ওপরে</td><td><button class="s" data-z="上">শুনুন</button></td></tr>
+      <tr><td class="py">eng</td><td>অং</td><td><span class="zh">冷</span> lěng (ল্যং)</td><td>ঠান্ডা</td><td><button class="s" data-z="冷">শুনুন</button></td></tr>
+      <tr><td class="py">ong</td><td>ওং</td><td><span class="zh">红</span> hóng (হোং)</td><td>লাল</td><td><button class="s" data-z="红">শুনুন</button></td></tr>
+      <tr><td class="py">er</td><td>আর (জিভ উল্টে)</td><td><span class="zh">二</span> èr (আর)</td><td>দুই</td><td><button class="s" data-z="二">শুনুন</button></td></tr>
+      <tr><td class="py">ia</td><td>ইয়া</td><td><span class="zh">家</span> jiā (চিয়া)</td><td>বাড়ি</td><td><button class="s" data-z="家">শুনুন</button></td></tr>
+      <tr><td class="py">ie</td><td>ইয়ে</td><td><span class="zh">谢</span> xiè (শিয়ে)</td><td>ধন্যবাদ</td><td><button class="s" data-z="谢">শুনুন</button></td></tr>
+      <tr><td class="py">iao</td><td>ইয়াও</td><td><span class="zh">要</span> yào (ইয়াও)</td><td>লাগবে</td><td><button class="s" data-z="要">শুনুন</button></td></tr>
+      <tr><td class="py">iu</td><td>ইউ</td><td><span class="zh">六</span> liù (লিউ)</td><td>ছয়</td><td><button class="s" data-z="六">শুনুন</button></td></tr>
+      <tr><td class="py">ian</td><td>ইয়েন (ইয়ান না!)</td><td><span class="zh">天</span> tiān (থিয়েন)</td><td>দিন</td><td><button class="s" data-z="天">শুনুন</button></td></tr>
+      <tr><td class="py">in</td><td>ইন</td><td><span class="zh">新</span> xīn (শিন)</td><td>নতুন</td><td><button class="s" data-z="新">শুনুন</button></td></tr>
+      <tr><td class="py">iang</td><td>ইয়াং</td><td><span class="zh">两</span> liǎng (লিয়াং)</td><td>দুই (টা)</td><td><button class="s" data-z="两">শুনুন</button></td></tr>
+      <tr><td class="py">ing</td><td>ইং</td><td><span class="zh">请</span> qǐng (ছিং)</td><td>দয়া করে</td><td><button class="s" data-z="请">শুনুন</button></td></tr>
+      <tr><td class="py">iong</td><td>ইয়োং</td><td><span class="zh">熊</span> xióng (শিয়োং)</td><td>ভালুক</td><td><button class="s" data-z="熊">শুনুন</button></td></tr>
+      <tr><td class="py">ua</td><td>উয়া</td><td><span class="zh">花</span> huā (হুয়া)</td><td>ফুল</td><td><button class="s" data-z="花">শুনুন</button></td></tr>
+      <tr><td class="py">uo</td><td>উও</td><td><span class="zh">做</span> zuò (দ্‌জুও)</td><td>করা</td><td><button class="s" data-z="做">শুনুন</button></td></tr>
+      <tr><td class="py">uai</td><td>উয়াই</td><td><span class="zh">快</span> kuài (খুয়াই)</td><td>তাড়াতাড়ি</td><td><button class="s" data-z="快">শুনুন</button></td></tr>
+      <tr><td class="py">ui</td><td>উয়েই (ছোট করে "উই")</td><td><span class="zh">水</span> shuǐ (শুই)</td><td>পানি</td><td><button class="s" data-z="水">শুনুন</button></td></tr>
+      <tr><td class="py">uan</td><td>উয়ান</td><td><span class="zh">晚</span> wǎn (ওয়ান)</td><td>রাত, দেরি</td><td><button class="s" data-z="晚">শুনুন</button></td></tr>
+      <tr><td class="py">un</td><td>উন (একটু "উয়েন")</td><td><span class="zh">春</span> chūn (ছুন)</td><td>বসন্ত</td><td><button class="s" data-z="春">শুনুন</button></td></tr>
+      <tr><td class="py">uang</td><td>উয়াং</td><td><span class="zh">黄</span> huáng (হুয়াং)</td><td>হলুদ</td><td><button class="s" data-z="黄">শুনুন</button></td></tr>
+      <tr><td class="py">üe</td><td>ইউয়ে (ঠোঁট গোল)</td><td><span class="zh">学</span> xué (শ্যুয়ে)</td><td>শেখা</td><td><button class="s" data-z="学">শুনুন</button></td></tr>
+      <tr><td class="py">ün</td><td>ইউন (ঠোঁট গোল)</td><td><span class="zh">云</span> yún (ইউন)</td><td>মেঘ</td><td><button class="s" data-z="云">শুনুন</button></td></tr>
+      <tr><td class="py">üan</td><td>ইউয়েন (ঠোঁট গোল)</td><td><span class="zh">远</span> yuǎn (ইউয়েন)</td><td>দূর</td><td><button class="s" data-z="远">শুনুন</button></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>সব একসাথে মুখস্থ করতে হবে না। এই টেবিলটা অভিধানের মতো ব্যবহার করুন। নতুন কোনো Pinyin পড়তে আটকালে এখানে এসে মিলিয়ে নেবেন।</p>
+
+  <h3><small>৬</small>টোন চিহ্ন কোথায় বসে</h3>
+  <p>পড়ার সময় এটা কাজে লাগবে। একটা শব্দাংশে একাধিক স্বর থাকলে চিহ্ন বসে এই নিয়মে:</p>
+  <div class="box">
+    <p style="margin:0">১. <b>a</b> থাকলে চিহ্ন সবসময় a-এর ওপর: hǎo, kuài।<br>২. a না থাকলে <b>o</b> বা <b>e</b>-এর ওপর: wǒ, xiè, yǒu।<br>৩. <b>iu</b> আর <b>ui</b>-তে শেষের অক্ষরে: liù, shuǐ।</p>
+  </div>
+
+  <h3><small>৭</small>টোন বদলের তিনটা নিয়ম</h3>
+  <p>কিছু শব্দ পাশাপাশি বসলে টোন নিজে থেকে বদলে যায়। এই তিনটা নিয়ম জানলে কথা অনেক স্বাভাবিক শোনাবে। চায়নিজদের মুখে এগুলো বারবার শুনবেন।</p>
+  <div class="rule">
+    <p style="margin:0 0 6px"><b>নিয়ম ১: দুটো ৩য় টোন পাশাপাশি বসলে প্রথমটা ২য় টোন হয়ে যায়।</b></p>
+    <p style="margin:0">লেখা হয় nǐ hǎo, কিন্তু বলা হয় <b>ní hǎo</b>।</p>
+  </div>
+  <div class="line"><span class="zh">你好</span><span class="p">nǐ hǎo → ní hǎo</span><span class="b">নি হাও · হ্যালো</span><button class="s" data-z="你好">শুনুন</button></div>
+  <div class="rule">
+    <p style="margin:0 0 6px"><b>নিয়ম ২: 不 (bù, মানে "না") এর পরে ৪র্থ টোন থাকলে 不 হয়ে যায় bú।</b></p>
+  </div>
+  <div class="line"><span class="zh">不是</span><span class="p">bú shì</span><span class="b">বু শি · না, তা নয়</span><button class="s" data-z="不是">শুনুন</button></div>
+  <div class="line"><span class="zh">不要</span><span class="p">bú yào</span><span class="b">বু ইয়াও · লাগবে না, কোরো না</span><button class="s" data-z="不要">শুনুন</button></div>
+  <div class="rule">
+    <p style="margin:0 0 6px"><b>নিয়ম ৩: 一 (yī, মানে "এক") এর পরে ৪র্থ টোন থাকলে হয় yí, অন্য টোন থাকলে হয় yì।</b></p>
+  </div>
+  <div class="line"><span class="zh">一个</span><span class="p">yí ge</span><span class="b">ই গ্য · একটা</span><button class="s" data-z="一个">শুনুন</button></div>
+  <div class="line"><span class="zh">一天</span><span class="p">yì tiān</span><span class="b">ই থিয়েন · একদিন</span><button class="s" data-z="一天">শুনুন</button></div>
+  <div class="line"><span class="zh">一点</span><span class="p">yìdiǎn</span><span class="b">ইদিয়েন · একটু</span><button class="s" data-z="一点">শুনুন</button></div>
+  <p>গুনতে গেলে বা একা বললে 一 সবসময় yī-ই থাকে।</p>
+
+  <h3><small>৮</small>বাংলাভাষীদের সাধারণ ভুল</h3>
+  <div class="box">
+    <p style="margin:0">• <b>四 sì (চার) আর 十 shí (দশ) গুলিয়ে ফেলা।</b> দাম, মাপ বা সময় বলতে গিয়ে এই ভুল হলে বড় সমস্যা হয়। স্‌ = চার, শি = দশ।<br>
+    • <b>ian-কে "ইয়ান" পড়া।</b> আসলে "ইয়েন": 天 thiyen, 点 diyen।<br>
+    • <b>x-কে "ক্স" বা q-কে "ক" পড়া।</b><br>
+    • <b>সব শব্দ এক সুরে বলা।</b> বাংলার মতো সমান গলায় বললে চায়নিজরা বুঝতে কষ্ট পায়।<br>
+    • <b>b-কে বাংলার "ব" এর মতো ভারী করা।</b> চায়নিজ b আসলে নরম "প"।</p>
+  </div>
+  <p>নিচে জোড়ায় জোড়ায় শব্দ আছে। দুটোই শুনে পার্থক্যটা কানে ধরার চেষ্টা করুন:</p>
+  <div class="line"><span class="zh">四</span><span class="p">sì</span><span class="b">চার</span><button class="s" data-z="四">শুনুন</button><span class="zh">十</span><span class="p">shí</span><span class="b">দশ</span><button class="s" data-z="十">শুনুন</button></div>
+  <div class="line"><span class="zh">买</span><span class="p">mǎi</span><span class="b">কেনা</span><button class="s" data-z="买">শুনুন</button><span class="zh">卖</span><span class="p">mài</span><span class="b">বেচা</span><button class="s" data-z="卖">শুনুন</button></div>
+  <div class="line"><span class="zh">汤</span><span class="p">tāng</span><span class="b">স্যুপ</span><button class="s" data-z="汤">শুনুন</button><span class="zh">糖</span><span class="p">táng</span><span class="b">চিনি</span><button class="s" data-z="糖">শুনুন</button></div>
+  <div class="line"><span class="zh">早</span><span class="p">zǎo</span><span class="b">সকাল</span><button class="s" data-z="早">শুনুন</button><span class="zh">找</span><span class="p">zhǎo</span><span class="b">খোঁজা</span><button class="s" data-z="找">শুনুন</button></div>
+  <p>শেষের জোড়াটা খেয়াল করুন। কেউ যখন বলে <span class="zh">来找我</span> (lái zhǎo wǒ, "আমার কাছে আসুন"), সেখানে zh আছে, z না।</p>
+
+  <h3><small>৯</small>অনুশীলন</h3>
+  <p><b>অনুশীলন ১: শুনে বলুন কোন টোন।</b> আগে উত্তর দেখবেন না। বোতাম চেপে শুনুন, তারপর খাতায় লিখুন ১, ২, ৩ নাকি ৪।</p>
+  <div class="line"><span>ক)</span><button class="s" data-z="八">শুনুন</button><span>খ)</span><button class="s" data-z="白">শুনুন</button><span>গ)</span><button class="s" data-z="五">শুনুন</button></div>
+  <div class="line"><span>ঘ)</span><button class="s" data-z="四">শুনুন</button><span>ঙ)</span><button class="s" data-z="十">শুনুন</button><span>চ)</span><button class="s" data-z="七">শুনুন</button></div>
+  <details class="ans"><summary>উত্তর দেখুন</summary>
+    <p>ক) <span class="zh">八</span> bā, ১ম টোন (আট)<br>খ) <span class="zh">白</span> bái, ২য় টোন (সাদা)<br>গ) <span class="zh">五</span> wǔ, ৩য় টোন (পাঁচ)<br>ঘ) <span class="zh">四</span> sì, ৪র্থ টোন (চার)<br>ঙ) <span class="zh">十</span> shí, ২য় টোন (দশ)<br>চ) <span class="zh">七</span> qī, ১ম টোন (সাত)</p>
+  </details>
+
+  <p><b>অনুশীলন ২: Pinyin দেখে টোন নম্বর বলুন।</b></p>
+  <ol class="ex">
+    <li>hǎo</li><li>lái</li><li>xiè</li><li>tiān</li><li>ma</li><li>zǎo</li>
+  </ol>
+  <details class="ans"><summary>উত্তর দেখুন</summary>
+    <p>১. ৩য় · ২. ২য় · ৩. ৪র্থ · ৪. ১ম · ৫. হালকা টোন · ৬. ৩য়</p>
+  </details>
+
+  <p><b>অনুশীলন ৩: Pinyin থেকে বাংলায় উচ্চারণ লিখুন।</b> এগুলো কাজের জায়গায় খুব শোনা যায়।</p>
+  <ol class="ex">
+    <li>xièxie</li><li>wǎngbǎn (স্ক্রিন)</li><li>bàoguāng (এক্সপোজার)</li><li>kuài diǎn (তাড়াতাড়ি)</li><li>qǐngwèn (একটা কথা জিজ্ঞেস করি)</li>
+  </ol>
+  <details class="ans"><summary>উত্তর দেখুন</summary>
+    <div class="line"><span class="zh">谢谢</span><span class="p">xièxie</span><span class="b">শিয়েশিয়ে</span><button class="s" data-z="谢谢">শুনুন</button></div>
+    <div class="line"><span class="zh">网版</span><span class="p">wǎngbǎn</span><span class="b">ওয়াংবান</span><button class="s" data-z="网版">শুনুন</button></div>
+    <div class="line"><span class="zh">曝光</span><span class="p">bàoguāng</span><span class="b">বাওগুয়াং</span><button class="s" data-z="曝光">শুনুন</button></div>
+    <div class="line"><span class="zh">快点</span><span class="p">kuài diǎn</span><span class="b">খুয়াই দিয়েন</span><button class="s" data-z="快点">শুনুন</button></div>
+    <div class="line"><span class="zh">请问</span><span class="p">qǐngwèn</span><span class="b">ছিংওয়েন</span><button class="s" data-z="请问">শুনুন</button></div>
+  </details>
+
+  <p><b>অনুশীলন ৪: জোরে জোরে পড়ুন।</b> প্রতিটা তিনবার করে বলুন, তারপর শুনে মিলিয়ে নিন।</p>
+  <div class="line"><span class="zh">妈妈骂马吗？</span><span class="p">Māma mà mǎ ma?</span><button class="s" data-z="妈妈骂马吗？">শুনুন</button></div>
+  <div class="line"><span class="zh">四是四，十是十。</span><span class="p">Sì shì sì, shí shì shí.</span><span class="b">চার মানে চার, দশ মানে দশ।</span><button class="s" data-z="四是四，十是十。">শুনুন</button></div>
+
+  <h3><small>১০</small>প্রথম তিনটা দরকারি শব্দ</h3>
+  <p>চায়নিজদের সাথে প্রথম দিন থেকেই এই তিনটা শব্দ কাজে লাগবে:</p>
+  <div class="big">
+    <div class="tile"><span class="zh">早上好</span><div class="p">zǎoshang hǎo</div><div class="m">দ্‌জাও-শাং হাও · শুভ সকাল</div><button class="s" data-z="早上好">শুনুন</button></div>
+    <div class="tile"><span class="zh">谢谢</span><div class="p">xièxie</div><div class="m">শিয়েশিয়ে · ধন্যবাদ</div><button class="s" data-z="谢谢">শুনুন</button></div>
+    <div class="tile"><span class="zh">好的</span><div class="p">hǎo de</div><div class="m">হাও দ্য · ঠিক আছে</div><button class="s" data-z="好的">শুনুন</button></div>
+  </div>
+
+  <h3><small>১১</small>এই অধ্যায়ে যা শিখলাম</h3>
+  <div class="box">
+    <p style="margin:0">• চায়নিজ লেখা চিহ্ন দিয়ে, আর Pinyin হলো সেই চিহ্ন পড়ার ABC।<br>
+    • প্রতিটা শব্দাংশ = শুরুর ধ্বনি + শেষের ধ্বনি + টোন।<br>
+    • চারটা টোন আর একটা হালকা টোন আছে। টোন বদলালে মানে বদলায়।<br>
+    • x = শ, q = ছ, c = ৎস, z = দ্‌জ।<br>
+    • 你好-তে ní hǎo, 不要-তে bú yào, 一个-তে yí ge।</p>
+  </div>
+  <p>পরের অধ্যায়ে আমরা প্রথম আসল শব্দগুলো শিখব: আমি, তুমি, সে, এটা, ওটা। সেখান থেকেই বাক্য বানানো শুরু।</p>
+    </div>
+    <div class="ch-end">— অধ্যায় এক শেষ —<br><a href="#toc">↑ সূচিপত্রে ফিরুন</a></div>
+  </article>
+  <p class="coming">পরের অধ্যায় আসছে…</p>
+
+  <h2 class="section-title">লেখক পরিচিতি</h2>
+  <div class="author-card">
+    <h3>নুরজাহান আঁখি</h3>
+    <p>চট্টগ্রামের মেয়ে। কবিতা, ছোটগল্প, উপন্যাস, ভূতের গল্প, রহস্য, ইতিহাস আর গান লেখেন। কাজের দরকারে চায়নিজ শেখা শুরু করেছেন একদম শূন্য থেকে, আর শিখতে শিখতেই লিখছেন এই বই।</p>
+    <p style="margin-top:.8rem;font-style:italic">আমার শব্দ, আমার গল্প, আমার পৃথিবী।</p>
+  </div>
+</main>
+
+<footer>
+  © নুরজাহান আঁখি · <a href="index.html">আঁখির লেখালয়</a> · <a href="onnyanno-lekha.html">অন্যান্য লেখা</a>
+</footer>
+
+<a href="#" class="to-top" id="toTop" aria-label="ওপরে যান">↑</a>
+<div class="toast" id="toast">কপি হয়েছে</div>
+
+<script>
+(function(){
+  var bnD=['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  function toBn(n){return String(n).replace(/\d/g,function(d){return bnD[d];});}
+  function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+  /* stacked-table labels */
+  document.querySelectorAll('table.stack').forEach(function(t){
+    if(t.querySelectorAll('thead th').length===5) t.classList.add('drill');
+    var hs=Array.prototype.map.call(t.querySelectorAll('thead th'),function(h){return h.textContent;});
+    t.querySelectorAll('tbody tr').forEach(function(r){Array.prototype.forEach.call(r.cells,function(c,i){c.setAttribute('data-l',hs[i]||'');});});
+  });
+  /* reading time (tables and drills read slower: ~110 words a minute) */
+  document.querySelectorAll('.chapter').forEach(function(ch){
+    var body=document.getElementById(ch.id+'-body'); if(!body) return;
+    var words=body.textContent.trim().split(/\s+/).length;
+    var mins=Math.max(1,Math.round(words/110));
+    document.querySelectorAll('.rt[data-for="'+ch.id+'"]').forEach(function(el){el.textContent='পড়তে সময় লাগবে প্রায় '+toBn(mins)+' মিনিট';});
+  });
+  /* text size */
+  var root=document.documentElement;
+  var base=parseFloat(getComputedStyle(root).getPropertyValue('--fs'))||19,size=base;
+  var sv=store('zhb-fs'); if(sv) size=parseFloat(sv);
+  function apply(){root.style.setProperty('--fs',size+'px');store('zhb-fs',String(size));}
+  apply();
+  document.getElementById('fsUp').onclick=function(){size=Math.min(28,size+1);apply();};
+  document.getElementById('fsDown').onclick=function(){size=Math.max(14,size-1);apply();};
+  document.getElementById('fsReset').onclick=function(){size=base;apply();};
+  /* theme */
+  var themeBtn=document.getElementById('theme');
+  if(store('zhb-theme')==='day') document.body.classList.add('day');
+  function syncTheme(){themeBtn.textContent=document.body.classList.contains('day')?'☾':'☀';}
+  syncTheme();
+  themeBtn.onclick=function(){document.body.classList.toggle('day');syncTheme();store('zhb-theme',document.body.classList.contains('day')?'day':'night');};
+  /* toast + copy */
+  var toast=document.getElementById('toast');
+  function showToast(t){toast.textContent=t;toast.classList.add('show');setTimeout(function(){toast.classList.remove('show');},1800);}
+  function fallbackCopy(text){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();try{document.execCommand('copy');showToast('কপি হয়েছে');}catch(e){showToast('কপি করা গেল না');}document.body.removeChild(ta);}
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.onclick=function(){
+      var id=btn.getAttribute('data-copy'),ch=document.getElementById(id),body=document.getElementById(id+'-body');
+      var ds=Array.prototype.map.call(body.querySelectorAll('details'),function(d){var o=d.open;d.open=true;return [d,o];});
+      var t=body.innerText;
+      ds.forEach(function(x){x[0].open=x[1];});
+      t=t.replace(/উত্তর দেখুন/g,'').replace(/[ \t]*♪?\s?শুনুন[ \t]*/g,' ').replace(/\n{3,}/g,'\n\n').trim();
+      var text=ch.querySelector('.label').innerText+': '+ch.querySelector('h2').innerText+'\n\n'+t+'\n\n— ধাপে ধাপে চায়নিজ · নুরজাহান আঁখি';
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(function(){showToast('কপি হয়েছে');},function(){fallbackCopy(text);});}
+      else fallbackCopy(text);
+    };
+  });
+  /* Chinese pronunciation */
+  var warn=document.getElementById('voiceWarn');
+  var synth=window.speechSynthesis,voice=null,current=null;
+  var slow=store('zhb-slow')==='1',slowBtn=document.getElementById('slow');
+  function syncSlow(){slowBtn.setAttribute('aria-pressed',slow?'true':'false');store('zhb-slow',slow?'1':'0');}
+  syncSlow();
+  slowBtn.onclick=function(){slow=!slow;syncSlow();showToast(slow?'ধীরে শোনাবে':'স্বাভাবিক গতিতে শোনাবে');};
+  function pick(){if(!synth)return;var vs=synth.getVoices()||[];
+    voice=vs.filter(function(v){return /^zh[-_]CN/i.test(v.lang)||/^cmn/i.test(v.lang);})[0]||vs.filter(function(v){return /^zh/i.test(v.lang);})[0]||null;}
+  if(synth){pick();if(synth.addEventListener)synth.addEventListener('voiceschanged',pick);else synth.onvoiceschanged=pick;}
+  function say(btn){
+    if(!synth||!window.SpeechSynthesisUtterance){warn.style.display='block';showToast('এখানে শোনা যাবে না, Chrome-এ খুলুন');return;}
+    pick();
+    if(!voice&&(synth.getVoices()||[]).length) warn.style.display='block';
+    synth.cancel();
+    if(current) current.classList.remove('on');
+    var u=new SpeechSynthesisUtterance(btn.getAttribute('data-z'));
+    u.lang='zh-CN'; if(voice) u.voice=voice; u.rate=slow?0.55:0.9;
+    current=btn; btn.classList.add('on');
+    u.onend=u.onerror=function(){btn.classList.remove('on');};
+    try{synth.speak(u);}catch(e){btn.classList.remove('on');warn.style.display='block';}
+  }
+  document.addEventListener('click',function(e){var b=e.target.closest('.s');if(b){e.preventDefault();say(b);}});
+  /* progress + to-top */
+  var bar=document.getElementById('progress'),top=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){var h=document.documentElement.scrollHeight-innerHeight;
+    bar.style.width=(h>0?(scrollY/h)*100:0)+'%';top.classList.toggle('on',scrollY>900);},{passive:true});
+})();
+</script>
+<script>
+(function(){
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root=document.documentElement;
+  window.addEventListener('load',function(){document.body.classList.add('loaded');});
+  setTimeout(function(){document.body.classList.add('loaded');},2500);
+  if(reduce||!('IntersectionObserver' in window)){root.classList.remove('js');return;}
+  document.querySelectorAll('.cover h1 .w').forEach(function(w,i){w.style.animationDelay=(1.2+i*0.6)+'s';});
+  document.querySelectorAll('.ch-head, .ch-end, .toc li, .rule').forEach(function(t){t.classList.add('reveal');});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(t){io.observe(t);});
+  /* background: tiny warm sparks drifting upward, like distant lanterns */
+  var cv=document.createElement('canvas');cv.id='motes';document.body.insertBefore(cv,document.body.firstChild);
+  var ctx=cv.getContext('2d'),W,H,dpr=Math.min(2,window.devicePixelRatio||1);
+  function size(){W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);}
+  size();addEventListener('resize',size);
+  var M=[],n=W<600?12:22;
+  function spawn(m,anywhere){m.x=Math.random()*W;m.y=anywhere?Math.random()*H:H+10;m.r=1+Math.random()*1.8;m.vy=.1+Math.random()*.2;m.sw=Math.random()*6.28;m.a=.1+Math.random()*.22;return m;}
+  for(var i=0;i<n;i++)M.push(spawn({},true));
+  function frame(){
+    ctx.clearRect(0,0,W,H);
+    var c=document.body.classList.contains('day')?'178,53,46':'232,133,122';
+    M.forEach(function(m){m.y-=m.vy;m.sw+=.01;m.x+=Math.sin(m.sw)*.25;if(m.y<-10)spawn(m,false);
+      var g=ctx.createRadialGradient(m.x,m.y,0,m.x,m.y,m.r*4);
+      g.addColorStop(0,'rgba('+c+','+m.a+')');g.addColorStop(1,'rgba('+c+',0)');
+      ctx.fillStyle=g;ctx.beginPath();ctx.arc(m.x,m.y,m.r*4,0,Math.PI*2);ctx.fill();});
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+<script src="assets/book-tools.js" defer></script>
+</body>
+</html>
