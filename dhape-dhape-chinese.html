@@ -149,6 +149,22 @@
   .cat summary{cursor:pointer;font-family:'Tiro Bangla',serif;font-size:1.15em;color:var(--gold);min-height:3rem;display:flex;align-items:center;gap:.5em}
   .cat summary small{font-family:'Hind Siliguri',sans-serif;font-size:.7em;color:var(--ink-soft)}
   .cat[open]{padding-bottom:.6em}
+  .q{margin:1.4em 0;padding:1em 1.1em;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--ink) 3%,transparent)}
+  .qt{margin:0 0 .7em!important}
+  .qopts{display:grid;gap:.5em}
+  .qo{display:flex;align-items:center;gap:.6em;text-align:left;width:100%;min-height:2.9rem;padding:.5em .9em;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:inherit;font-size:.95em;cursor:pointer;transition:.2s}
+  .qo:hover{border-color:var(--gold)}
+  .ql{flex:none;width:1.7em;height:1.7em;border-radius:50%;display:grid;place-items:center;font-family:'Hind Siliguri',sans-serif;font-size:.8em;background:var(--gold-soft);color:var(--gold)}
+  .qo.ok{border-color:var(--sage);background:color-mix(in srgb,var(--sage) 18%,var(--bg2))}
+  .qo.bad{border-color:var(--rose);background:color-mix(in srgb,var(--rose) 16%,var(--bg2))}
+  .qo[disabled]{cursor:default}
+  .qfb{margin:.7em 0 0!important;padding:.6em .9em;border-radius:10px;font-size:.9em;background:color-mix(in srgb,var(--sage) 9%,transparent)}
+  .qfb b{font-family:'Hind Siliguri',sans-serif}
+  .qscore{margin-top:1.5em;padding:.9em 1.1em;border-radius:16px;background:var(--bg2);border:1px solid var(--gold);display:flex;flex-wrap:wrap;align-items:center;gap:.4em 1em;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+  .qscore p{margin:0!important;font-family:'Hind Siliguri',sans-serif}
+  .qn{color:var(--gold);font-size:1.2em}
+  .qmsg{flex-basis:100%;font-size:.9em;color:var(--ink-soft)}
+  .qreset{margin-left:auto;font-family:'Hind Siliguri',sans-serif;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;min-height:2.4rem;padding:0 1em;cursor:pointer}
   .wm{flex-basis:100%;margin:.1em 0 .2em;font-size:.84em;line-height:1.9}
   .wm summary{cursor:pointer;color:var(--sage);font-family:'Hind Siliguri',sans-serif;font-weight:600;display:inline-flex;align-items:center;min-height:2rem;list-style:none}
   .wm summary::-webkit-details-marker{display:none}
@@ -290,14 +306,17 @@
     <li><a href="#ch2"><span class="num">২</span><span class="t"><b>প্রথম শব্দগুলো: আমি, তুমি, সে, এটা, ওটা</b><small class="rt" data-for="ch2"></small></span><span class="arr">→</span></a></li>
     <li><a href="#ch3"><span class="num">৩</span><span class="t"><b>"আমি হই" (是 · শি): পরিচয় দেওয়া</b><small class="rt" data-for="ch3"></small></span><span class="arr">→</span></a></li>
     <li><a href="#ch4"><span class="num">৪</span><span class="t"><b>"আমার আছে" (有 · ইয়ৌ): কী আছে, কী নেই</b><small class="rt" data-for="ch4"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#rt1"><span class="num">✎</span><span class="t"><b>রিভিউ টেস্ট ১</b><small>অধ্যায় ১ থেকে ৪ · ১৫টা প্রশ্ন</small></span><span class="arr">→</span></a></li>
     <li><a href="#ch5"><span class="num">৫</span><span class="t"><b>না-বোধক বাক্য: 不 (বু) আর 没 (মেই)</b><small class="rt" data-for="ch5"></small></span><span class="arr">→</span></a></li>
     <li><a href="#ch6"><span class="num">৬</span><span class="t"><b>প্রশ্ন বানানো: 吗 (মা) দিয়ে হ্যাঁ/না প্রশ্ন</b><small class="rt" data-for="ch6"></small></span><span class="arr">→</span></a></li>
     <li><a href="#ch7"><span class="num">৭</span><span class="t"><b>কী, কে, কোথায়, কখন, কেন, কত</b><small class="rt" data-for="ch7"></small></span><span class="arr">→</span></a></li>
     <li><a href="#ch8"><span class="num">৮</span><span class="t"><b>সংখ্যা, সময় ও তারিখ</b><small class="rt" data-for="ch8"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#rt2"><span class="num">✎</span><span class="t"><b>রিভিউ টেস্ট ২</b><small>অধ্যায় ৫ থেকে ৮ · ১৫টা প্রশ্ন</small></span><span class="arr">→</span></a></li>
     <li><a href="#ch9"><span class="num">৯</span><span class="t"><b>ক্রিয়া: খাওয়া, যাওয়া, আসা, করা, চাওয়া</b><small class="rt" data-for="ch9"></small></span><span class="arr">→</span></a></li>
     <li><a href="#ch10"><span class="num">১০</span><span class="t"><b>কাল: অতীত, ঘটমান, ভবিষ্যৎ</b><small class="rt" data-for="ch10"></small></span><span class="arr">→</span></a></li>
     <li><a href="#ch11"><span class="num">১১</span><span class="t"><b>অনুরোধ ও আদেশ</b><small class="rt" data-for="ch11"></small></span><span class="arr">→</span></a></li>
     <li><a href="#ch12"><span class="num">১২</span><span class="t"><b>রোজকার কথোপকথন</b><small class="rt" data-for="ch12"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#rt3"><span class="num">✎</span><span class="t"><b>রিভিউ টেস্ট ৩</b><small>অধ্যায় ৯ থেকে ১২ · ১৫টা প্রশ্ন</small></span><span class="arr">→</span></a></li>
     <li><a href="#shobdo"><span class="num">✦</span><span class="t"><b>নিত্যদিনের শব্দভাণ্ডার</b><small>বিষয় অনুযায়ী দরকারি শব্দ</small></span><span class="arr">→</span></a></li>
   <li><a href="#kosh"><span class="num">✦</span><span class="t"><b>শব্দকোষ</b><small>বইয়ের সব শব্দ, খোঁজার সুবিধা সহ</small></span><span class="arr">→</span></a></li>
   </ul>
@@ -1252,6 +1271,93 @@
 <p>পরের অধ্যায়ে শিখব "না" বলার দুটো শব্দ <span class="zh">不</span> <span class="bn bn-i">(বু)</span> আর <span class="zh">没</span> <span class="bn bn-i">(মেই)</span>-এর পুরো নিয়ম: কোনটা কখন বসে, আর কীভাবে ভদ্রভাবে "না" বলতে হয়।</p>
     </div>
     <div class="ch-end">— অধ্যায় চার শেষ —<br><a href="#toc">↑ সূচিপত্রে ফিরুন</a></div>
+  </article>
+  <article class="chapter rtest" id="rt1">
+    <div class="ch-head">
+      <div class="orn">✦</div>
+      <div class="label">অধ্যায় ১ থেকে ৪</div>
+      <h2>রিভিউ টেস্ট ১</h2>
+      <div class="ch-meta"><span>১৫টা প্রশ্ন · উত্তরে চাপলেই ফল</span></div>
+    </div>
+    <div class="ch-body quiz">
+      <p>প্রতিটা প্রশ্নের তিনটা উত্তর থেকে ঠিকটা বেছে নিন। চাপলেই জানা যাবে ঠিক হলো কিনা, আর কেন। শোনার প্রশ্নে আগে <b>শুনুন</b> চাপুন। ভুল হলে মন খারাপ করবেন না, সংশ্লিষ্ট অধ্যায়ে ফিরে গিয়ে আরেকবার পড়ে নিন।</p>
+      <div class="q" data-a="0">
+        <p class="qt"><b>১.</b> mā আর mà, দুটোর পার্থক্য কোথায়?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> শুধু টোনে, অর্থও আলাদা</button><button class="qo" data-i="1"><span class="ql">খ</span> বানানে, অর্থ একই</button><button class="qo" data-i="2"><span class="ql">গ</span> কোনো পার্থক্য নেই</button></div>
+        <p class="qfb" hidden>চায়নিজে টোন বদলালে মানে বদলে যায়। mā মানে মা, mà মানে বকা দেওয়া।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>২.</b> Pinyin-এ <b>x</b> অক্ষরটা কীভাবে পড়তে হয়?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> ক্স</button><button class="qo" data-i="1"><span class="ql">খ</span> শ</button><button class="qo" data-i="2"><span class="ql">গ</span> জ</button></div>
+        <p class="qfb" hidden>x মানে শ। যেমন <span class="zh">谢谢</span> <span class="bn bn-i">(শিয়ে শিয়ে)</span> xièxie।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>৩.</b> Pinyin-এ <b>q</b> অক্ষরটা কীভাবে পড়তে হয়?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> ক</button><button class="qo" data-i="1"><span class="ql">খ</span> ছ</button><button class="qo" data-i="2"><span class="ql">গ</span> গ</button></div>
+        <p class="qfb" hidden>q মানে ছ। যেমন <span class="zh">去</span> <span class="bn bn-i">(ছু)</span> qù।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>৪.</b> শুনে বলুন, এটা কী? <button class="s" data-z="四">শুনুন</button></p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> চার</button><button class="qo" data-i="1"><span class="ql">খ</span> দশ</button><button class="qo" data-i="2"><span class="ql">গ</span> সাত</button></div>
+        <p class="qfb" hidden><span class="zh">四</span> <span class="bn bn-i">(স্য)</span> sì মানে চার। দশ হলো <span class="zh">十</span> <span class="bn bn-i">(শি)</span> shí।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>৫.</b> বসকে সম্মান দিয়ে "আপনি" বলতে কোনটা বলবেন?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">你</span> <span class="bn bn-i">(নি)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">您</span> <span class="bn bn-i">(নিন)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">他</span> <span class="bn bn-i">(থা)</span></button></div>
+        <p class="qfb" hidden><span class="zh">您</span> <span class="bn bn-i">(নিন)</span> সম্মানসূচক "আপনি"।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>৬.</b> "আমরা" চায়নিজে কী?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">我的</span> <span class="bn bn-i">(ওয়ো দ্য)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">我们</span> <span class="bn bn-i">(ওয়ো মেন)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">你们</span> <span class="bn bn-i">(নি মেন)</span></button></div>
+        <p class="qfb" hidden><span class="zh">我</span> <span class="bn bn-i">(ওয়ো)</span> + <span class="zh">们</span> <span class="bn bn-i">(মেন)</span> = <span class="zh">我们</span> <span class="bn bn-i">(ওয়ো মেন)</span>।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>৭.</b> "আমার বই" কোনটা ঠিক?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">书我的</span> <span class="bn bn-i">(শু ওয়ো দ্য)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">我的书</span> <span class="bn bn-i">(ওয়ো দ্য শু)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">我书的</span> <span class="bn bn-i">(ওয়ো শু দ্য)</span></button></div>
+        <p class="qfb" hidden>কার + <span class="zh">的</span> <span class="bn bn-i">(দ্য)</span> + কী: <span class="zh">我的书</span> <span class="bn bn-i">(ওয়ো দ্য শু)</span>।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>৮.</b> "আমি ভালো আছি" কোনটা ঠিক?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">我是好。</span> <span class="bn bn-i">(ওয়ো শি হাও।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">我很好。</span> <span class="bn bn-i">(ওয়ো হেন হাও।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">我好是。</span> <span class="bn bn-i">(ওয়ো হাও শি।)</span></button></div>
+        <p class="qfb" hidden>বিশেষণের আগে <span class="zh">是</span> <span class="bn bn-i">(শি)</span> বসে না, বসে <span class="zh">很</span> <span class="bn bn-i">(হেন)</span>।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>৯.</b> "আমি বাংলাদেশি" কোনটা ঠিক?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">我是孟加拉。</span> <span class="bn bn-i">(ওয়ো শি ম্যং চিয়া লা।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">我是孟加拉人。</span> <span class="bn bn-i">(ওয়ো শি ম্যং চিয়া লা রেন।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">我很孟加拉人。</span> <span class="bn bn-i">(ওয়ো হেন ম্যং চিয়া লা রেন।)</span></button></div>
+        <p class="qfb" hidden>দেশ + <span class="zh">人</span> <span class="bn bn-i">(রেন)</span> = সেই দেশের মানুষ।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>১০.</b> "আমার গাড়ি নেই" কোনটা ঠিক?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">我不有车。</span> <span class="bn bn-i">(ওয়ো বু ইয়ৌ ছ্য।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">我没有车。</span> <span class="bn bn-i">(ওয়ো মেই ইয়ৌ ছ্য।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">我没是车。</span> <span class="bn bn-i">(ওয়ো মেই শি ছ্য।)</span></button></div>
+        <p class="qfb" hidden><span class="zh">有</span> <span class="bn bn-i">(ইয়ৌ)</span>-এর "না" সবসময় <span class="zh">没有</span> <span class="bn bn-i">(মেই ইয়ৌ)</span>, কখনো 不有 না।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>১১.</b> "দুজন লোক" কোনটা ঠিক?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">二个人</span> <span class="bn bn-i">(আর গ্য রেন)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">两个人</span> <span class="bn bn-i">(লিয়াং গ্য রেন)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">两人个</span> <span class="bn bn-i">(লিয়াং রেন গ্য)</span></button></div>
+        <p class="qfb" hidden>জিনিস বা মানুষ গুনতে "দুই" মানে <span class="zh">两</span> <span class="bn bn-i">(লিয়াং)</span>।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>১২.</b> "তিনটা কাগজ" বলতে কোন গোনার শব্দ বসবে? <span class="zh">三___纸</span> <span class="bn bn-i">(সান ___ চ্য)</span></p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">本</span> <span class="bn bn-i">(বেন)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">张</span> <span class="bn bn-i">(চাং)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">件</span> <span class="bn bn-i">(চিয়েন)</span></button></div>
+        <p class="qfb" hidden>চ্যাপ্টা জিনিসের গোনার শব্দ <span class="zh">张</span> <span class="bn bn-i">(চাং)</span>।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>১৩.</b> চায়নিজ <span class="zh">弟弟</span> <span class="bn bn-i">(দি দি)</span> মানে কী?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> বড় বোন</button><button class="qo" data-i="1"><span class="ql">খ</span> ছোট ভাই</button><button class="qo" data-i="2"><span class="ql">গ</span> দিদি</button></div>
+        <p class="qfb" hidden><span class="zh">弟弟</span> <span class="bn bn-i">(দি দি)</span> dìdi শুনতে "দিদি" হলেও মানে ছোট ভাই!</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>১৪.</b> শুনে বলুন, মানে কী? <button class="s" data-z="没问题！">শুনুন</button></p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> কোনো সমস্যা নেই!</button><button class="qo" data-i="1"><span class="ql">খ</span> আমার প্রশ্ন আছে</button><button class="qo" data-i="2"><span class="ql">গ</span> কী হয়েছে?</button></div>
+        <p class="qfb" hidden><span class="zh">没问题</span> <span class="bn bn-i">(মেই ওয়েন থি)</span> মানে কোনো সমস্যা নেই, ঠিক আছে।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>১৫.</b> কেউ বললো <span class="zh">很高兴认识你</span> <span class="bn bn-i">(হেন গাও শিং রেন শি নি)</span>। আপনি কী বলবেন?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">我也是。</span> <span class="bn bn-i">(ওয়ো ইয়ে শি।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">没有。</span> <span class="bn bn-i">(মেই ইয়ৌ।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">不是。</span> <span class="bn bn-i">(বু শি।)</span></button></div>
+        <p class="qfb" hidden><span class="zh">我也是</span> <span class="bn bn-i">(ওয়ো ইয়ে শি)</span> মানে "আমিও"।</p>
+      </div>
+      <div class="qscore"><p class="qres">নম্বর: <b class="qn">০</b> / ১৫</p><p class="qmsg"></p><button class="qreset">আবার দিন</button></div>
+    </div>
   </article>
   <article class="chapter" id="ch5">
     <div class="ch-head">
@@ -2210,6 +2316,93 @@
     </div>
     <div class="ch-end">— অধ্যায় আট শেষ —<br><a href="#toc">↑ সূচিপত্রে ফিরুন</a></div>
   </article>
+  <article class="chapter rtest" id="rt2">
+    <div class="ch-head">
+      <div class="orn">✦</div>
+      <div class="label">অধ্যায় ৫ থেকে ৮</div>
+      <h2>রিভিউ টেস্ট ২</h2>
+      <div class="ch-meta"><span>১৫টা প্রশ্ন · উত্তরে চাপলেই ফল</span></div>
+    </div>
+    <div class="ch-body quiz">
+      <p>প্রতিটা প্রশ্নের তিনটা উত্তর থেকে ঠিকটা বেছে নিন। চাপলেই জানা যাবে ঠিক হলো কিনা, আর কেন। শোনার প্রশ্নে আগে <b>শুনুন</b> চাপুন। ভুল হলে মন খারাপ করবেন না, সংশ্লিষ্ট অধ্যায়ে ফিরে গিয়ে আরেকবার পড়ে নিন।</p>
+      <div class="q" data-a="1">
+        <p class="qt"><b>১.</b> "আমি গতকাল যাইনি" কোনটা ঠিক?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">我昨天不去。</span> <span class="bn bn-i">(ওয়ো দ্‌জুও থিয়েন বু ছু।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">我昨天没去。</span> <span class="bn bn-i">(ওয়ো দ্‌জুও থিয়েন মেই ছু।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">我昨天没去了。</span> <span class="bn bn-i">(ওয়ো দ্‌জুও থিয়েন মেই ছু লা।)</span></button></div>
+        <p class="qfb" hidden>ঘটে যাওয়া কাজে "না" মানে <span class="zh">没</span> <span class="bn bn-i">(মেই)</span>, আর <span class="zh">没</span> <span class="bn bn-i">(মেই)</span>-এর সাথে <span class="zh">了</span> <span class="bn bn-i">(লা)</span> বসে না।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>২.</b> "আমি কফি খাই না" (অভ্যাস) কোনটা ঠিক?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">我不喝咖啡。</span> <span class="bn bn-i">(ওয়ো বু হ্য খা ফেই।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">我没喝咖啡。</span> <span class="bn bn-i">(ওয়ো মেই হ্য খা ফেই।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">我没有喝咖啡。</span> <span class="bn bn-i">(ওয়ো মেই ইয়ৌ হ্য খা ফেই।)</span></button></div>
+        <p class="qfb" hidden>অভ্যাসে "না" মানে <span class="zh">不</span> <span class="bn bn-i">(বু)</span>।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>৩.</b> কাজ শেষ হয়েছে কিনা জিজ্ঞেস করলো, কিন্তু এখনো হয়নি। কী বলবেন?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">不要。</span> <span class="bn bn-i">(বু ইয়াও।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">还没。</span> <span class="bn bn-i">(হাই মেই।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">不对。</span> <span class="bn bn-i">(বু দুই।)</span></button></div>
+        <p class="qfb" hidden><span class="zh">还没</span> <span class="bn bn-i">(হাই মেই)</span> মানে এখনো হয়নি।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>৪.</b> কেউ বললো <span class="zh">谢谢</span> <span class="bn bn-i">(শিয়ে শিয়ে)</span>। উত্তরে কী বলবেন?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">不客气。</span> <span class="bn bn-i">(বু খ্য ছি।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">没关系。</span> <span class="bn bn-i">(মেই গুয়ান শি।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">对不起。</span> <span class="bn bn-i">(দুই বু ছি।)</span></button></div>
+        <p class="qfb" hidden>ধন্যবাদের উত্তর <span class="zh">不客气</span> <span class="bn bn-i">(বু খ্য ছি)</span>। "দুঃখিত"-এর উত্তর <span class="zh">没关系</span> <span class="bn bn-i">(মেই গুয়ান শি)</span>।</p>
+      </div>
+      <div class="q" data-a="2">
+        <p class="qt"><b>৫.</b> কোন প্রশ্নটা ভুল?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">你去吗？</span> <span class="bn bn-i">(নি ছু মা?)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">你去不去？</span> <span class="bn bn-i">(নি ছু বু ছু?)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">你去不去吗？</span> <span class="bn bn-i">(নি ছু বু ছু মা?)</span></button></div>
+        <p class="qfb" hidden>"যাবে যাবে না" ধাঁচের প্রশ্নে <span class="zh">吗</span> <span class="bn bn-i">(মা)</span> বসে না।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>৬.</b> "তুমি কোথায় যাও?" কোনটা ঠিক?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">哪里你去？</span> <span class="bn bn-i">(না লি নি ছু?)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">你去哪里？</span> <span class="bn bn-i">(নি ছু না লি?)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">你去哪里吗？</span> <span class="bn bn-i">(নি ছু না লি মা?)</span></button></div>
+        <p class="qfb" hidden>প্রশ্নের শব্দ বসে উত্তরের জায়গায়, আর <span class="zh">吗</span> <span class="bn bn-i">(মা)</span> লাগে না।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>৭.</b> না বুঝলে কী বলবেন?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">请说慢一点。</span> <span class="bn bn-i">(ছিং শুও মান ই দিয়েন।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">请坐。</span> <span class="bn bn-i">(ছিং দ্‌জুও।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">请进。</span> <span class="bn bn-i">(ছিং চিন।)</span></button></div>
+        <p class="qfb" hidden><span class="zh">请说慢一点</span> <span class="bn bn-i">(ছিং শুও মান ই দিয়েন)</span> মানে একটু আস্তে বলুন।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>৮.</b> শুনে বলুন, মানে কী? <button class="s" data-z="明白吗？">শুনুন</button></p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> বুঝেছেন?</button><button class="qo" data-i="1"><span class="ql">খ</span> কাল আসবেন?</button><button class="qo" data-i="2"><span class="ql">গ</span> কী হয়েছে?</button></div>
+        <p class="qfb" hidden><span class="zh">明白吗</span> <span class="bn bn-i">(মিং বাই মা)</span> মানে বুঝেছেন?</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>৯.</b> "আপনার কয়টা বাচ্চা?" ফাঁকা জায়গায় কী বসবে? <span class="zh">你有___个孩子？</span> <span class="bn bn-i">(নি ইয়ৌ ___ গ্য হাই দ্‌জ?)</span></p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">几</span> <span class="bn bn-i">(চি)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">多少</span> <span class="bn bn-i">(দুও শাও)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">什么</span> <span class="bn bn-i">(শেন মা)</span></button></div>
+        <p class="qfb" hidden>ছোট সংখ্যা আর গোনার শব্দ থাকলে <span class="zh">几</span> <span class="bn bn-i">(চি)</span>।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>১০.</b> <span class="zh">十万</span> <span class="bn bn-i">(শি ওয়ান)</span> মানে কত?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> দশ হাজার</button><button class="qo" data-i="1"><span class="ql">খ</span> এক লাখ</button><button class="qo" data-i="2"><span class="ql">গ</span> দশ লাখ</button></div>
+        <p class="qfb" hidden><span class="zh">万</span> <span class="bn bn-i">(ওয়ান)</span> = ১০,০০০। তাই <span class="zh">十万</span> <span class="bn bn-i">(শি ওয়ান)</span> = ১,০০,০০০, মানে এক লাখ।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>১১.</b> "দুটো বাজে" কোনটা ঠিক?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">二点</span> <span class="bn bn-i">(আর দিয়েন)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">两点</span> <span class="bn bn-i">(লিয়াং দিয়েন)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">二时</span> <span class="bn bn-i">(আর শি)</span></button></div>
+        <p class="qfb" hidden>সময়েও "দুই" মানে <span class="zh">两</span> <span class="bn bn-i">(লিয়াং)</span>: <span class="zh">两点</span> <span class="bn bn-i">(লিয়াং দিয়েন)</span>।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>১২.</b> ফোন নম্বর পড়ার সময় ১-কে কী বলা হয়?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">一</span> <span class="bn bn-i">(ই)</span> yī</button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">幺</span> <span class="bn bn-i">(ইয়াও)</span> yāo</button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">十</span> <span class="bn bn-i">(শি)</span> shí</button></div>
+        <p class="qfb" hidden>নম্বর পড়ায় ১ হয়ে যায় <span class="zh">幺</span> <span class="bn bn-i">(ইয়াও)</span>, যাতে ৭ (<span class="zh">七</span> <span class="bn bn-i">(ছি)</span>)-এর সাথে না গুলায়।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>১৩.</b> "৬ ডিসেম্বর" চায়নিজে কোনটা?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">六号十二月</span> <span class="bn bn-i">(লিউ হাও শি আর ইউয়ে)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">十二月六号</span> <span class="bn bn-i">(শি আর ইউয়ে লিউ হাও)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">六月十二号</span> <span class="bn bn-i">(লিউ ইউয়ে শি আর হাও)</span></button></div>
+        <p class="qfb" hidden>বড় থেকে ছোট: মাস আগে, তারিখ পরে।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>১৪.</b> শুনে বলুন, কী বার? <button class="s" data-z="星期五">শুনুন</button></p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> বৃহস্পতিবার</button><button class="qo" data-i="1"><span class="ql">খ</span> শুক্রবার</button><button class="qo" data-i="2"><span class="ql">গ</span> শনিবার</button></div>
+        <p class="qfb" hidden><span class="zh">星期五</span> <span class="bn bn-i">(শিং ছি উ)</span> মানে শুক্রবার (সোমবার = ১ ধরে ৫)।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>১৫.</b> "আমি কাল বিকেল ৩টায় যাব" কোনটা ঠিক?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">我去明天下午三点。</span> <span class="bn bn-i">(ওয়ো ছু মিং থিয়েন শিয়া উ সান দিয়েন।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">我明天下午三点去。</span> <span class="bn bn-i">(ওয়ো মিং থিয়েন শিয়া উ সান দিয়েন ছু।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">明天我去三点下午。</span> <span class="bn bn-i">(মিং থিয়েন ওয়ো ছু সান দিয়েন শিয়া উ।)</span></button></div>
+        <p class="qfb" hidden>সময় বসে ক্রিয়ার আগে, বড় থেকে ছোট।</p>
+      </div>
+      <div class="qscore"><p class="qres">নম্বর: <b class="qn">০</b> / ১৫</p><p class="qmsg"></p><button class="qreset">আবার দিন</button></div>
+    </div>
+  </article>
   <article class="chapter" id="ch9">
     <div class="ch-head">
       <div class="orn">✦</div>
@@ -3107,6 +3300,93 @@
 </div>
     </div>
     <div class="ch-end">— অধ্যায় বারো শেষ —<br><a href="#toc">↑ সূচিপত্রে ফিরুন</a></div>
+  </article>
+  <article class="chapter rtest" id="rt3">
+    <div class="ch-head">
+      <div class="orn">✦</div>
+      <div class="label">অধ্যায় ৯ থেকে ১২</div>
+      <h2>রিভিউ টেস্ট ৩</h2>
+      <div class="ch-meta"><span>১৫টা প্রশ্ন · উত্তরে চাপলেই ফল</span></div>
+    </div>
+    <div class="ch-body quiz">
+      <p>প্রতিটা প্রশ্নের তিনটা উত্তর থেকে ঠিকটা বেছে নিন। চাপলেই জানা যাবে ঠিক হলো কিনা, আর কেন। শোনার প্রশ্নে আগে <b>শুনুন</b> চাপুন। ভুল হলে মন খারাপ করবেন না, সংশ্লিষ্ট অধ্যায়ে ফিরে গিয়ে আরেকবার পড়ে নিন।</p>
+      <div class="q" data-a="1">
+        <p class="qt"><b>১.</b> "আমি বাড়ি ফিরছি" কোনটা ঠিক?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">我回在家。</span> <span class="bn bn-i">(ওয়ো হুই দ্‌জাই চিয়া।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">我回家。</span> <span class="bn bn-i">(ওয়ো হুই চিয়া।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">我家回。</span> <span class="bn bn-i">(ওয়ো চিয়া হুই।)</span></button></div>
+        <p class="qfb" hidden><span class="zh">回</span> <span class="bn bn-i">(হুই)</span>-এর পরে সরাসরি জায়গা বসে।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>২.</b> "আমার যেতে ইচ্ছা নেই" কোনটা ঠিক?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">我不要去。</span> <span class="bn bn-i">(ওয়ো বু ইয়াও ছু।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">我不想去。</span> <span class="bn bn-i">(ওয়ো বু শিয়াং ছু।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">我没想去。</span> <span class="bn bn-i">(ওয়ো মেই শিয়াং ছু।)</span></button></div>
+        <p class="qfb" hidden>"ইচ্ছা নেই" মানে <span class="zh">不想</span> <span class="bn bn-i">(বু শিয়াং)</span>। <span class="zh">不要</span> <span class="bn bn-i">(বু ইয়াও)</span> মানে "কোরো না" বা কড়া "চাই না"।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>৩.</b> "ফেরত নিয়ে এসো" কোনটা?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">拿去</span> <span class="bn bn-i">(না ছু)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">拿回来</span> <span class="bn bn-i">(না হুই লাই)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">放这里</span> <span class="bn bn-i">(ফাং চ্য লি)</span></button></div>
+        <p class="qfb" hidden><span class="zh">拿回来</span> <span class="bn bn-i">(না হুই লাই)</span> মানে ফেরত নিয়ে আসা।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>৪.</b> "মেশিন চালু করো" কোনটা?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">关机</span> <span class="bn bn-i">(গুয়ান চি)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">开机</span> <span class="bn bn-i">(খাই চি)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">开门</span> <span class="bn bn-i">(খাই মেন)</span></button></div>
+        <p class="qfb" hidden><span class="zh">开</span> <span class="bn bn-i">(খাই)</span> চালু করা, <span class="zh">关</span> <span class="bn bn-i">(গুয়ান)</span> বন্ধ করা। <span class="zh">机</span> <span class="bn bn-i">(চি)</span> মেশিন।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>৫.</b> "একটু দেখুন" কোনটা নরম আর ভদ্র?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">看！</span> <span class="bn bn-i">(খান!)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">看一下。</span> <span class="bn bn-i">(খান ই শিয়া।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">不要看。</span> <span class="bn bn-i">(বু ইয়াও খান।)</span></button></div>
+        <p class="qfb" hidden>ক্রিয়ার পরে <span class="zh">一下</span> <span class="bn bn-i">(ই শিয়া)</span> বসালে কথা নরম হয়।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>৬.</b> "সে চীনে গিয়েছিল (অভিজ্ঞতা)" কোনটা?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">他去过中国。</span> <span class="bn bn-i">(থা ছু গুও চোং গুও।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">他在去中国。</span> <span class="bn bn-i">(থা দ্‌জাই ছু চোং গুও।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">他要去中国。</span> <span class="bn bn-i">(থা ইয়াও ছু চোং গুও।)</span></button></div>
+        <p class="qfb" hidden>কখনো করেছে বোঝাতে ক্রিয়ার পরে <span class="zh">过</span> <span class="bn bn-i">(গুও)</span>।</p>
+      </div>
+      <div class="q" data-a="1">
+        <p class="qt"><b>৭.</b> "আমি খাচ্ছি" কোনটা?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">我吃了。</span> <span class="bn bn-i">(ওয়ো ছি লা।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">我在吃饭。</span> <span class="bn bn-i">(ওয়ো দ্‌জাই ছি ফান।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">我吃过。</span> <span class="bn bn-i">(ওয়ো ছি গুও।)</span></button></div>
+        <p class="qfb" hidden>এখন চলছে বোঝাতে <span class="zh">在</span> <span class="bn bn-i">(দ্‌জাই)</span> + ক্রিয়া।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>৮.</b> শুনে বলুন, মানে কী? <button class="s" data-z="快到了。">শুনুন</button></p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> প্রায় পৌঁছে গেছি</button><button class="qo" data-i="1"><span class="ql">খ</span> খুব দ্রুত</button><button class="qo" data-i="2"><span class="ql">গ</span> এখনো আসিনি</button></div>
+        <p class="qfb" hidden><span class="zh">快…了</span> <span class="bn bn-i">(খুয়াই… লা)</span> মানে প্রায় হয়ে এলো।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>৯.</b> "নড়বেন না!" কোনটা?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">别动！</span> <span class="bn bn-i">(বিয়ে দোং!)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">别担心。</span> <span class="bn bn-i">(বিয়ে দান শিন।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">慢点！</span> <span class="bn bn-i">(মান দিয়েন!)</span></button></div>
+        <p class="qfb" hidden><span class="zh">别</span> <span class="bn bn-i">(বিয়ে)</span> + ক্রিয়া = কোরো না। <span class="zh">动</span> <span class="bn bn-i">(দোং)</span> মানে নড়া।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>১০.</b> "স্ক্রিনে অবশ্যই দ্বিতীয়বার এক্সপোজার দিতে হবে" বাক্যে "অবশ্যই করতে হবে" কোন শব্দ?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">一定要</span> <span class="bn bn-i">(ই দিং ইয়াও)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">不用</span> <span class="bn bn-i">(বু ইয়োং)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">可以</span> <span class="bn bn-i">(খ্য ই)</span></button></div>
+        <p class="qfb" hidden><span class="zh">一定要</span> <span class="bn bn-i">(ই দিং ইয়াও)</span> মানে অবশ্যই করতে হবে। <span class="zh">不用</span> <span class="bn bn-i">(বু ইয়োং)</span> মানে করতে হবে না।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>১১.</b> বস WeChat-এ নির্দেশ পাঠালেন। চায়নিজ অফিসের নিয়মে কী লিখবেন?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">收到。</span> <span class="bn bn-i">(শৌ দাও।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">再见。</span> <span class="bn bn-i">(দ্‌জাই চিয়েন।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">没关系。</span> <span class="bn bn-i">(মেই গুয়ান শি।)</span></button></div>
+        <p class="qfb" hidden><span class="zh">收到</span> <span class="bn bn-i">(শৌ দাও)</span> মানে পেয়েছি, করব।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>১২.</b> কেউ বললেন <span class="zh">辛苦了</span> <span class="bn bn-i">(শিন খু লা)</span>। উত্তরে কী বলবেন?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">不辛苦。</span> <span class="bn bn-i">(বু শিন খু।)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">不客气。</span> <span class="bn bn-i">(বু খ্য ছি।)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">没问题。</span> <span class="bn bn-i">(মেই ওয়েন থি।)</span></button></div>
+        <p class="qfb" hidden><span class="zh">辛苦了</span> <span class="bn bn-i">(শিন খু লা)</span>-এর উত্তর <span class="zh">不辛苦</span> <span class="bn bn-i">(বু শিন খু)</span>।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>১৩.</b> রেস্টুরেন্টে হালাল খাবার খুঁজতে কোন লেখাটা দেখবেন?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">清真</span> <span class="bn bn-i">(ছিং চেন)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">出口</span> <span class="bn bn-i">(ছু খৌ)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">禁止</span> <span class="bn bn-i">(চিন চ্য)</span></button></div>
+        <p class="qfb" hidden><span class="zh">清真</span> <span class="bn bn-i">(ছিং চেন)</span> মানে হালাল।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>১৪.</b> ফোন ধরেই চায়নিজরা কী বলে?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">喂</span> <span class="bn bn-i">(ওয়েই)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">好</span> <span class="bn bn-i">(হাও)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">请</span> <span class="bn bn-i">(ছিং)</span></button></div>
+        <p class="qfb" hidden>ফোনের "হ্যালো" হলো <span class="zh">喂</span> <span class="bn bn-i">(ওয়েই)</span>।</p>
+      </div>
+      <div class="q" data-a="0">
+        <p class="qt"><b>১৫.</b> কেউ আপনার চায়নিজের প্রশংসা করলো। চায়নিজ বিনয়ে কী বলবেন?</p>
+        <div class="qopts"><button class="qo" data-i="0"><span class="ql">ক</span> <span class="zh">哪里哪里</span> <span class="bn bn-i">(না লি না লি)</span></button><button class="qo" data-i="1"><span class="ql">খ</span> <span class="zh">为什么</span> <span class="bn bn-i">(ওয়েই শেন মা)</span></button><button class="qo" data-i="2"><span class="ql">গ</span> <span class="zh">怎么了</span> <span class="bn bn-i">(দ্‌জেন মা লা)</span></button></div>
+        <p class="qfb" hidden><span class="zh">哪里哪里</span> <span class="bn bn-i">(না লি না লি)</span> মানে "আরে না না"।</p>
+      </div>
+      <div class="qscore"><p class="qres">নম্বর: <b class="qn">০</b> / ১৫</p><p class="qmsg"></p><button class="qreset">আবার দিন</button></div>
+    </div>
   </article>
   <article class="chapter" id="shobdo">
     <div class="ch-head">
@@ -4983,6 +5263,38 @@
 <script>
 (function(){function op(){var h=location.hash;if(h.indexOf('#sb-')===0){var d=document.querySelector(h);if(d){d.open=true;d.scrollIntoView();}}}
 window.addEventListener('hashchange',op);document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#sb-"]');if(a){var d=document.querySelector(a.getAttribute('href'));if(d)d.open=true;}});op();})();
+</script>
+<script>
+(function(){
+  var bn=['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  function B(n){return String(n).replace(/\d/g,function(d){return bn[d];});}
+  document.querySelectorAll('.quiz').forEach(function(qz){
+    var qs=[].slice.call(qz.querySelectorAll('.q')), out=qz.querySelector('.qn'), msg=qz.querySelector('.qmsg');
+    function upd(){var done=0,ok=0;qs.forEach(function(q){if(q.dataset.done){done++;if(q.dataset.done==='1')ok++;}});
+      out.textContent=B(ok);
+      if(done===qs.length){var r=ok/qs.length;msg.textContent=r===1?'অসাধারণ! সব ঠিক। 太棒了！ (থাই বাং লা!)':r>=.8?'খুব ভালো! আর একটু ঝালিয়ে নিলেই পুরো নম্বর।':r>=.5?'ভালো চেষ্টা। ভুলগুলোর অধ্যায় আরেকবার পড়ে নিন।':'চিন্তা নেই, অধ্যায়গুলো আরেকবার পড়ে আবার দিন। 加油！ (চিয়া ইয়ৌ!)';}
+      else msg.textContent=B(done)+'টা হয়েছে, '+B(qs.length-done)+'টা বাকি';}
+    qs.forEach(function(q){
+      q.querySelectorAll('.qo').forEach(function(b){
+        b.addEventListener('click',function(e){
+          if(e.target.closest('.s'))return;
+          if(q.dataset.done)return;
+          var a=q.dataset.a, right=b.dataset.i===a;
+          q.dataset.done=right?'1':'0';
+          q.querySelectorAll('.qo').forEach(function(x){x.disabled=true;if(x.dataset.i===a)x.classList.add('ok');});
+          if(!right)b.classList.add('bad');
+          var fb=q.querySelector('.qfb'); if(!fb.dataset.base)fb.dataset.base=fb.innerHTML;
+          fb.innerHTML='<b>'+(right?'ঠিক! ':'ভুল হয়েছে। ')+'</b>'+fb.dataset.base; fb.hidden=false; upd();
+        });
+      });
+    });
+    qz.querySelector('.qreset').addEventListener('click',function(){
+      qs.forEach(function(q){delete q.dataset.done;q.querySelectorAll('.qo').forEach(function(x){x.disabled=false;x.classList.remove('ok','bad');});q.querySelector('.qfb').hidden=true;});
+      upd(); qz.scrollIntoView({behavior:'smooth'});
+    });
+    upd();
+  });
+})();
 </script>
 <script src="assets/book-tools.js" defer></script>
 </body>
