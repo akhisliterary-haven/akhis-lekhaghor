@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="bn" class="js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>সাওয়াদি থেকে শুরু — নুরজাহান আঁখি | আঁখির লেখালয়</title>
+<meta name="description" content="বাংলা থেকে থাই ভাষা শেখার সহজ বই। সুর, উচ্চারণ, শব্দ আর রোজকার কথা, একদম শুরু থেকে। প্রতিটা শব্দ শুনে শেখার সুবিধা সহ।">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="আঁখির লেখালয়">
+<meta property="og:title" content="সাওয়াদি থেকে শুরু — নুরজাহান আঁখি | আঁখির লেখালয়">
+<meta property="og:description" content="বাংলা থেকে থাই ভাষা শেখার সহজ বই। সুর, উচ্চারণ, শব্দ আর রোজকার কথা, একদম শুরু থেকে। প্রতিটা শব্দ শুনে শেখার সুবিধা সহ।">
+<meta property="og:url" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/sawasdee-theke-shuru.html">
+<meta property="og:image" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/assets/share/sawasdee-theke-shuru.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="bn_BD">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="সাওয়াদি থেকে শুরু — নুরজাহান আঁখি | আঁখির লেখালয়">
+<meta name="twitter:description" content="বাংলা থেকে থাই ভাষা শেখার সহজ বই। সুর, উচ্চারণ, শব্দ আর রোজকার কথা, একদম শুরু থেকে। প্রতিটা শব্দ শুনে শেখার সুবিধা সহ।">
+<meta name="twitter:image" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/assets/share/sawasdee-theke-shuru.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Noto+Serif+Bengali:wght@400;600;700&family=Hind+Siliguri:wght@400;500;600&family=Noto+Sans+Thai+Looped:wght@400;600&family=Noto+Serif+Thai:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#13122a;--bg2:#1b1a36;--ink:#efe9de;--ink-soft:#a3a1b8;
+    --gold:#f0b54e;--gold-soft:rgba(240,181,78,.14);--sage:#6cc4b4;--rose:#f08fb1;
+    --line:rgba(239,233,222,.1);--card:rgba(27,26,54,.86);--fs:19px;
+  }
+  body.day{
+    --bg:#f8f3ea;--bg2:#efe7d9;--ink:#24223a;--ink-soft:#66647a;
+    --gold:#a0620f;--gold-soft:rgba(160,98,15,.1);--sage:#1f7a6b;--rose:#b23a68;
+    --line:rgba(36,34,58,.12);--card:rgba(255,252,247,.92);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{background:var(--bg);color:var(--ink);font-family:'Noto Serif Bengali','Tiro Bangla',serif;line-height:1.95;transition:background .5s,color .5s;overflow-x:hidden}
+  .th{font-family:'Noto Sans Thai Looped','Noto Sans Thai',sans-serif}
+
+  .topbar{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem 1rem;
+    background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);font-family:'Hind Siliguri',sans-serif}
+  .topbar a.home{color:var(--ink-soft);text-decoration:none;font-size:.92rem;white-space:nowrap}
+  .topbar a.home:hover{color:var(--gold)}
+  .controls{display:flex;align-items:center;gap:.35rem;flex-shrink:0}
+  .controls button{font-family:'Hind Siliguri',sans-serif;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;
+    min-width:2.4rem;height:2.3rem;padding:0 .7rem;cursor:pointer;font-size:.95rem;transition:.25s}
+  .controls button:hover{border-color:var(--gold);color:var(--gold)}
+  .controls button[aria-pressed=true]{background:var(--sage);border-color:var(--sage);color:var(--bg)}
+  .controls .lbl{font-size:.82rem;color:var(--ink-soft);margin-right:.15rem}
+  @media (max-width:520px){ .controls .lbl,.topbar a.home span{display:none} }
+  .progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--sage),var(--gold),var(--rose))}
+
+  /* ---------- cover: temple roofs at dusk, a river of floating krathongs, sky lanterns rising ---------- */
+  .cover{position:relative;min-height:94vh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
+    text-align:center;padding:13vh 1.5rem 5.5rem;background:#13122a}
+  .scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .lan{transform-box:fill-box;transform-origin:center}
+  .loaded .lan{animation:float 14s linear infinite}
+  .lan.l2{animation-delay:-4s!important;animation-duration:17s!important}
+  .lan.l3{animation-delay:-9s!important;animation-duration:20s!important}
+  .lan.l4{animation-delay:-2s!important;animation-duration:22s!important}
+  @keyframes float{0%{transform:translate(0,140px);opacity:0}10%{opacity:1}50%{transform:translate(14px,-160px)}90%{opacity:.9}100%{transform:translate(-6px,-460px);opacity:0}}
+  .seal{width:5.2rem;height:5.2rem;margin:0 auto 1.4rem;display:grid;place-items:center;background:linear-gradient(145deg,#f6c560,#d9921f);color:#1d1a3d;border-radius:50% 50% 50% 50%/56% 56% 44% 44%;font:700 3.3rem/1 'Noto Serif Thai',serif;box-shadow:0 8px 34px rgba(240,181,78,.45);opacity:0;transform:scale(.6) rotate(-6deg)}
+  .loaded .seal{animation:stamp .9s 1.2s cubic-bezier(.3,1.6,.5,1) forwards}
+  @keyframes stamp{to{opacity:1;transform:scale(1) rotate(-6deg)}}
+  .cover-content{position:relative;z-index:2}
+  .cover .genre{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;letter-spacing:.3em;color:#f3c9a6}
+  .cover h1{font-family:'Tiro Bangla',serif;font-weight:400;font-size:clamp(2.6rem,11vw,5rem);line-height:1.2;margin:.9rem 0 .8rem;color:#fbf3e6;text-shadow:0 2px 28px rgba(20,10,30,.55)}
+  .cover h1 .w{display:inline-block}
+  .cover .whisper{font-size:1.1rem;color:#f0dfcf;font-style:italic}
+  .cover .whisper .th{font-style:normal}
+  .cover .author{margin-top:1.6rem;font-family:'Hind Siliguri',sans-serif;color:#f3c9a6;font-size:1.05rem;letter-spacing:.08em}
+  .cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:30%;background:linear-gradient(transparent,rgba(19,18,42,.9) 60%,#13122a);pointer-events:none}
+  body.day .cover::after{background:linear-gradient(transparent,rgba(247,242,234,.85) 60%,#f7f2ea)}
+  .scroll-hint{position:absolute;bottom:1.4rem;left:50%;transform:translateX(-50%);z-index:3;font-family:'Hind Siliguri',sans-serif;font-size:.85rem;color:#f0dfcf;text-decoration:none;animation:hint 2.4s ease-in-out infinite}
+  body.day .scroll-hint{color:#4a4a50}
+  @keyframes hint{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+  .js .cover .genre,.js .cover h1 .w,.js .cover .whisper,.js .cover .author{opacity:0}
+  .loaded .cover .genre{animation:fadeUp 1.2s .3s forwards}
+  .loaded .cover h1 .w{animation:focusIn 1.8s ease forwards}
+  .loaded .cover .whisper{animation:fadeUp 1.4s 3.2s forwards}
+  .loaded .cover .author{animation:fadeUp 1.4s 3.8s forwards}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  @keyframes focusIn{0%{opacity:0;filter:blur(14px);letter-spacing:.25em}100%{opacity:1;filter:blur(0);letter-spacing:0}}
+
+  .wrap{max-width:740px;margin:0 auto;padding:0 1.25rem;position:relative;z-index:1}
+  .intro{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:16px;padding:1.5rem;margin-top:3.5rem;
+    font-size:calc(var(--fs) * .92);color:var(--ink-soft)}
+  .intro p+p{margin-top:.8em}
+  .intro b{color:var(--ink);font-weight:600}
+  .intro details{margin-top:1em;border-top:1px dashed var(--line);padding-top:.8em}
+  .intro summary{cursor:pointer;color:var(--sage);font-family:'Hind Siliguri',sans-serif;font-weight:600;min-height:2.4rem;display:flex;align-items:center}
+  .intro details p{margin-top:.6em}
+  #voiceWarn{display:none;margin-top:1.2rem;padding:1rem 1.2rem;border-radius:14px;background:color-mix(in srgb,var(--rose) 14%,transparent);border-left:3px solid var(--rose);font-size:calc(var(--fs) * .9)}
+  .section-title{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.7rem;text-align:center;margin:4rem 0 1.5rem;color:var(--gold)}
+  .toc{list-style:none;display:grid;gap:.55rem}
+  .toc li a,.toc li.soon{display:flex;align-items:center;gap:1rem;padding:.85rem 1.1rem;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:.3s}
+  .toc li a:hover{border-color:var(--gold);transform:translateX(4px);box-shadow:0 0 22px var(--gold-soft)}
+  .toc .num{font-family:'Tiro Bangla',serif;font-size:1.35rem;color:var(--gold);width:2rem;text-align:center;flex-shrink:0}
+  .toc .t{flex:1}.toc .t b{display:block;font-weight:600;font-size:1.04rem}
+  .toc .t small{font-family:'Hind Siliguri',sans-serif;color:var(--ink-soft);font-size:.82rem}
+  .toc .arr{color:var(--gold)}
+  .toc li.soon{opacity:.45}
+
+  .chapter{margin-top:2.5rem;padding:2.4rem clamp(1.1rem,5vw,2.6rem) 2rem;background:var(--card);border:1px solid var(--line);border-radius:20px;position:relative}
+  .chapter::before{content:"";position:absolute;inset:0 0 auto 0;height:5px;border-radius:20px 20px 0 0;background:linear-gradient(90deg,var(--sage),var(--gold),var(--rose));opacity:.55}
+  .ch-head{text-align:center;margin-bottom:2rem}
+  .ch-head .orn{font-size:1.5rem;color:var(--gold);line-height:1}
+  .ch-head .label{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;color:var(--ink-soft);margin-top:.5rem;letter-spacing:.06em}
+  .ch-head h2{font-family:'Tiro Bangla',serif;font-weight:400;font-size:clamp(1.9rem,7vw,2.6rem);margin:.3rem 0 .6rem;line-height:1.35}
+  .ch-meta{display:flex;justify-content:center;align-items:center;gap:.8rem;flex-wrap:wrap;font-family:'Hind Siliguri',sans-serif;font-size:.86rem;color:var(--sage)}
+  .copy-btn{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 40%,transparent);
+    border-radius:999px;padding:.3rem 1rem;cursor:pointer;transition:.25s;min-height:2.3rem}
+  .copy-btn:hover{background:var(--gold);color:var(--bg)}
+  .ch-body{font-size:var(--fs);line-height:2}
+  .ch-body p{margin:0 0 1.05em}
+  .ch-body h3{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.35em;color:var(--gold);margin:2em 0 .7em;line-height:1.4}
+  .ch-body h3 small{font-size:.8em;color:var(--sage);margin-right:.4em}
+  .ch-body ol{margin:0 0 1.05em 1.4em}
+  .ch-body li{margin-bottom:.45em}
+  .ch-body b{font-weight:600}
+  .box{margin:1.4em 0;padding:1.1em 1.3em;border-radius:16px;background:color-mix(in srgb,var(--ink) 4%,transparent);border:1px solid var(--line)}
+  .rule{margin:1.4em 0;padding:1.1em 1.3em;border-radius:0 16px 16px 0;background:var(--gold-soft);border-left:3px solid var(--gold)}
+  .rule b{color:var(--gold)}
+  .s{display:inline-flex;align-items:center;gap:.35em;font-family:'Hind Siliguri',sans-serif;font-size:.78em;font-weight:600;background:color-mix(in srgb,var(--sage) 14%,transparent);color:var(--sage);
+    border:1px solid color-mix(in srgb,var(--sage) 45%,transparent);border-radius:999px;padding:0 .9em;min-height:2.3rem;cursor:pointer;transition:.25s;vertical-align:middle;white-space:nowrap}
+  .s::before{content:"♪"}
+  .s:hover,.s.on{background:var(--sage);color:var(--bg)}
+  .scroll{overflow-x:auto;margin:1.2em 0}
+  table{width:100%;border-collapse:collapse;font-size:.86em;line-height:1.6}
+  th,td{text-align:left;padding:.6em .55em;border-bottom:1px solid var(--line);vertical-align:middle}
+  th{font-family:'Hind Siliguri',sans-serif;font-size:.85em;color:var(--ink-soft);font-weight:600}
+  td.py{font-family:'Hind Siliguri',sans-serif;font-weight:600;font-size:1.15em;color:var(--rose);white-space:nowrap}
+  td .th{font-size:1.2em}
+  .big{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:.7rem;margin:1.2em 0}
+  .tile{background:color-mix(in srgb,var(--ink) 4%,transparent);border:1px solid var(--line);border-radius:14px;padding:.9em .6em;text-align:center;line-height:1.5}
+  .tile .th{display:block;font-size:2.1em;line-height:1.25}
+  .tile .p{font-family:'Hind Siliguri',sans-serif;font-weight:600;color:var(--rose);font-size:1.05em}
+  .tile .m{font-size:.75em;color:var(--ink-soft);margin:.2em 0 .6em}
+  .line{display:flex;flex-wrap:wrap;align-items:center;gap:.4em .8em;padding:.6em 0;border-bottom:1px dashed var(--line)}
+  .line .th{font-size:1.3em}
+  .line .p{font-family:'Hind Siliguri',sans-serif;color:var(--rose);font-weight:600}
+  .bn{font-family:'Hind Siliguri',sans-serif;color:var(--gold);font-weight:600}
+  .bn-i{font-weight:500;font-size:.9em}
+  .line .bn{font-size:.98em}
+  .line .b{color:var(--ink-soft);font-size:.92em}
+  .cat{margin:.6em 0;border:1px solid var(--line);border-radius:14px;padding:0 1em;background:color-mix(in srgb,var(--ink) 3%,transparent)}
+  .cat summary{cursor:pointer;font-family:'Tiro Bangla',serif;font-size:1.15em;color:var(--gold);min-height:3rem;display:flex;align-items:center;gap:.5em}
+  .cat summary small{font-family:'Hind Siliguri',sans-serif;font-size:.7em;color:var(--ink-soft)}
+  .cat[open]{padding-bottom:.6em}
+  .q{margin:1.4em 0;padding:1em 1.1em;border:1px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--ink) 3%,transparent)}
+  .qt{margin:0 0 .7em!important}
+  .qopts{display:grid;gap:.5em}
+  .qo{display:flex;align-items:center;gap:.6em;text-align:left;width:100%;min-height:2.9rem;padding:.5em .9em;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);font:inherit;font-size:.95em;cursor:pointer;transition:.2s}
+  .qo:hover{border-color:var(--gold)}
+  .ql{flex:none;width:1.7em;height:1.7em;border-radius:50%;display:grid;place-items:center;font-family:'Hind Siliguri',sans-serif;font-size:.8em;background:var(--gold-soft);color:var(--gold)}
+  .qo.ok{border-color:var(--sage);background:color-mix(in srgb,var(--sage) 18%,var(--bg2))}
+  .qo.bad{border-color:var(--rose);background:color-mix(in srgb,var(--rose) 16%,var(--bg2))}
+  .qo[disabled]{cursor:default}
+  .qfb{margin:.7em 0 0!important;padding:.6em .9em;border-radius:10px;font-size:.9em;background:color-mix(in srgb,var(--sage) 9%,transparent)}
+  .qfb b{font-family:'Hind Siliguri',sans-serif}
+  .qscore{margin-top:1.5em;padding:.9em 1.1em;border-radius:16px;background:var(--bg2);border:1px solid var(--gold);display:flex;flex-wrap:wrap;align-items:center;gap:.4em 1em;box-shadow:0 6px 24px rgba(0,0,0,.25)}
+  .qscore p{margin:0!important;font-family:'Hind Siliguri',sans-serif}
+  .qn{color:var(--gold);font-size:1.2em}
+  .qmsg{flex-basis:100%;font-size:.9em;color:var(--ink-soft)}
+  .qreset{margin-left:auto;font-family:'Hind Siliguri',sans-serif;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;min-height:2.4rem;padding:0 1em;cursor:pointer}
+  .wm{flex-basis:100%;margin:.1em 0 .2em;font-size:.84em;line-height:1.9}
+  .wm summary{cursor:pointer;color:var(--sage);font-family:'Hind Siliguri',sans-serif;font-weight:600;display:inline-flex;align-items:center;min-height:2rem;list-style:none}
+  .wm summary::-webkit-details-marker{display:none}
+  .wm summary::before{content:"▸ ";white-space:pre}
+  .wm[open] summary::before{content:"▾ "}
+  .wm>div{padding:.5em .8em;border-radius:10px;background:color-mix(in srgb,var(--sage) 8%,transparent);color:var(--ink)}
+  .wl{padding:.1em 0}
+  .we{font-family:'Hind Siliguri',sans-serif;font-weight:600}
+  .ke{font-weight:600}
+  .wt{font-family:'Noto Sans Thai Looped','Noto Sans Thai',sans-serif;font-size:1.12em}
+  .wp{font-family:'Hind Siliguri',sans-serif;color:var(--gold)}
+  #koshQ{width:100%;font:inherit;font-size:16px;padding:.7em 1em;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);margin:.4em 0}
+  .kn{font-family:'Hind Siliguri',sans-serif;font-size:.85em;color:var(--ink-soft)}
+  .kr{display:grid;grid-template-columns:minmax(3.5em,max-content) minmax(0,1fr) auto;column-gap:.8em;align-items:center;padding:.6em 0;border-bottom:1px solid var(--line);line-height:1.5}
+  .kz{grid-row:1/span 3;font-family:'Noto Sans Thai Looped','Noto Sans Thai',sans-serif;font-size:1.5em}
+  .kp{font-family:'Hind Siliguri',sans-serif;color:var(--rose);font-weight:600;font-size:.92em}
+  .kb{font-family:'Hind Siliguri',sans-serif;color:var(--gold);font-weight:600;font-size:.92em}
+  .km{font-size:.92em}
+  .kc{grid-column:3;grid-row:1;font-family:'Hind Siliguri',sans-serif;font-size:.75em;color:var(--ink-soft);text-decoration:none;text-align:right}
+  .kr .s{grid-column:3;grid-row:2/span 2}
+  .kr[hidden]{display:none}
+  .ans{margin:.6em 0 1.6em;padding:.2em 1.1em;border:1px dashed color-mix(in srgb,var(--sage) 60%,transparent);border-radius:14px;background:color-mix(in srgb,var(--sage) 7%,transparent)}
+  .ans summary{font-family:'Hind Siliguri',sans-serif;font-weight:600;color:var(--sage);cursor:pointer;min-height:2.6rem;display:flex;align-items:center}
+  .ans[open]{padding-bottom:.8em}
+  .ch-end{text-align:center;margin-top:2.2rem;padding-top:1.4rem;border-top:1px dashed var(--line);font-family:'Hind Siliguri',sans-serif;font-size:.9rem;color:var(--ink-soft)}
+  .ch-end a{color:var(--gold);text-decoration:none}
+  .coming{text-align:center;margin:3rem 0 0;font-family:'Hind Siliguri',sans-serif;color:var(--ink-soft);font-style:italic}
+  @media (max-width:600px){
+    .stack thead{display:none}
+    .stack tr{display:grid;padding:.7em 0;border-bottom:1px solid var(--line)}
+    .stack td{display:flow-root;border:0;padding:.15em 0;padding-inline-start:7.2em}
+    .stack td::before{content:attr(data-l);float:inline-start;width:6.8em;margin-inline-start:-7.2em;color:var(--ink-soft);font-family:'Hind Siliguri',sans-serif;font-size:.8em;font-weight:600}
+    .stack td:empty{display:none}
+    .drill tr{grid-template-columns:minmax(3.2em,max-content) minmax(0,1fr) auto;column-gap:.7em;align-items:center}
+    .drill td{padding:.05em 0!important}
+    .drill td::before{display:none}
+    .drill td.py{grid-row:1/span 3;grid-column:1;font-size:1.3em;text-align:center;white-space:normal;max-width:6.5em;line-height:1.25}
+    .drill td:nth-child(2){grid-column:2;grid-row:1;font-size:.92em;color:var(--ink-soft)}
+    .drill td:nth-child(3){grid-column:2;grid-row:2}
+    .drill td:nth-child(4){grid-column:2;grid-row:3;font-size:.92em}
+    .drill td:nth-child(4)::before{display:inline!important;content:"মানে: ";float:none;width:auto;margin:0;font-size:1em;font-weight:400}
+    .drill td:nth-child(5){grid-column:3;grid-row:1/span 3}
+  }
+
+  .author-card{margin-top:2rem;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.6rem;text-align:center;font-size:calc(var(--fs) * .9)}
+  .author-card h3{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.5rem;color:var(--gold);margin-bottom:.5rem}
+  footer a{color:var(--gold);text-decoration:none}
+  footer{text-align:center;padding:4rem 1rem 3rem;font-family:'Hind Siliguri',sans-serif;font-size:.88rem;color:var(--ink-soft);position:relative;z-index:1}
+  .toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,30px);opacity:0;background:var(--gold);color:#13122a;font-family:'Hind Siliguri',sans-serif;
+    padding:.6rem 1.3rem;border-radius:999px;transition:.35s;z-index:99;pointer-events:none}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{position:fixed;right:1rem;bottom:1rem;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--card);border:1px solid var(--line);color:var(--gold);
+    display:flex;align-items:center;justify-content:center;text-decoration:none;opacity:0;pointer-events:none;transition:.3s;z-index:40}
+  .to-top.on{opacity:1;pointer-events:auto}
+  #motes{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+  .js .reveal{opacity:0;transform:translateY(14px);transition:opacity 1s ease,transform 1s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .js .reveal,.js .cover .genre,.js .cover h1 .w,.js .cover .whisper,.js .cover .author{opacity:1;transform:none;filter:none}
+    .seal{opacity:1;transform:rotate(-6deg)}.lan{opacity:.9}.kr8{opacity:1}
+  }
+
+  .krt{transform-box:fill-box;transform-origin:center}
+  .loaded .krt{animation:bob 6s ease-in-out infinite}
+  .krt.k2{animation-delay:-2s!important}.krt.k3{animation-delay:-4s!important}
+  @keyframes bob{0%,100%{transform:translate(0,0)}50%{transform:translate(10px,-4px)}}
+  .flame{animation:flick 1.6s ease-in-out infinite;transform-box:fill-box;transform-origin:bottom}
+  @keyframes flick{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.25) scaleX(.85)}}
+  .line .who{font-family:'Hind Siliguri',sans-serif;font-size:.78em;font-weight:600;color:var(--bg);background:var(--rose);border-radius:999px;padding:.05em .75em}
+  .line .th{font-size:1.3em}
+  .wt{font-family:'Noto Sans Thai Looped','Noto Sans Thai',sans-serif;font-size:1.05em}
+  .kz{font-size:1.35em}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="home" href="onnyanno-lekha.html">← <span>অন্যান্য লেখা</span></a>
+  <div class="controls">
+    <span class="lbl">লেখার আকার</span>
+    <button id="fsDown" aria-label="লেখা ছোট করুন">অ−</button>
+    <button id="fsReset" aria-label="লেখা আগের মাপে">অ</button>
+    <button id="fsUp" aria-label="লেখা বড় করুন">অ+</button>
+    <button id="slow" aria-pressed="false" aria-label="ধীরে উচ্চারণ">ধীরে</button>
+    <button id="theme" aria-label="রং বদলান">☀</button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<section class="cover">
+  <svg class="scene" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#13122a"/><stop offset=".42" stop-color="#34265a"/><stop offset=".66" stop-color="#8a3f62"/><stop offset=".8" stop-color="#e07a4f"/><stop offset=".84" stop-color="#f2a54a"/>
+      </linearGradient>
+      <linearGradient id="riverG" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#5a2f52"/><stop offset=".35" stop-color="#241d42"/><stop offset="1" stop-color="#13122a"/>
+      </linearGradient>
+      <radialGradient id="moonG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe7b0" stop-opacity=".55"/><stop offset="1" stop-color="#ffe7b0" stop-opacity="0"/></radialGradient>
+      <radialGradient id="lanG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffc06b" stop-opacity=".6"/><stop offset="1" stop-color="#ffc06b" stop-opacity="0"/></radialGradient>
+      <radialGradient id="candleG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+      <g id="lantern">
+        <circle r="44" fill="url(#lanG)"/>
+        <path d="M-15 -22 Q0 -30 15 -22 L12 20 Q0 24 -12 20 Z" fill="#f6a347"/>
+        <path d="M-6 -24 Q0 -27 6 -24 L5 20 Q0 22 -5 20 Z" fill="#ffd08a" opacity=".7"/>
+        <ellipse cx="0" cy="17" rx="4" ry="5" fill="#fff2c4"/>
+      </g>
+      <g id="krathong">
+        <ellipse cx="0" cy="10" rx="64" ry="14" fill="url(#candleG)" opacity=".7"/>
+        <path d="M-34 6 Q-30 -10 -18 -14 Q-12 0 -6 4 Z M34 6 Q30 -10 18 -14 Q12 0 6 4 Z" fill="#3f8a5a"/>
+        <path d="M-20 6 Q-16 -18 -6 -24 Q-2 -6 0 4 Z M20 6 Q16 -18 6 -24 Q2 -6 0 4 Z" fill="#f08fb1"/>
+        <path d="M-8 6 Q-4 -22 0 -28 Q4 -22 8 6 Z" fill="#ffc2d6"/>
+        <rect x="-36" y="4" width="72" height="8" rx="4" fill="#2e6b46"/>
+        <rect x="-1.5" y="-40" width="3" height="14" fill="#fff4d8"/>
+        <circle cx="0" cy="-44" r="16" fill="url(#candleG)"/>
+        <path class="flame" d="M0 -52 Q4 -45 0 -40 Q-4 -45 0 -52 Z" fill="#ffd86b"/>
+      </g>
+    </defs>
+    <rect width="1200" height="900" fill="url(#skyG)"/>
+    <g fill="#fff" opacity=".6">
+      <circle cx="120" cy="110" r="1.4"/><circle cx="330" cy="60" r="1"/><circle cx="520" cy="140" r="1.2"/><circle cx="700" cy="70" r="1"/><circle cx="1080" cy="120" r="1.5"/><circle cx="1150" cy="40" r="1"/><circle cx="620" cy="30" r="1.3"/><circle cx="240" cy="200" r="1"/>
+    </g>
+    <circle cx="800" cy="190" r="150" fill="url(#moonG)"/>
+    <circle cx="800" cy="190" r="56" fill="#fde9bd" opacity=".9"/>
+    <!-- temple silhouettes -->
+    <g fill="#1e1838">
+      <!-- left chedi -->
+      <path d="M210 760 V700 H330 V760 Z M222 700 V676 H318 V700 Z M234 676 Q234 600 270 586 Q306 600 306 676 Z M262 590 L270 470 L278 590 Z"/>
+      <circle cx="270" cy="470" r="3.5"/>
+      <!-- small chedi -->
+      <path d="M90 760 V722 H160 V760 Z M100 722 Q100 680 125 672 Q150 680 150 722 Z M121 676 L125 610 L129 676 Z"/>
+      <!-- temple hall with layered roofs -->
+      <path d="M560 760 V672 H1010 V760 Z"/>
+      <path d="M540 680 L660 600 L890 600 L1030 680 Z"/>
+      <path d="M590 612 L690 548 L860 548 L960 612 Z"/>
+      <path d="M650 556 L730 500 L820 500 L900 556 Z"/>
+      <!-- chofa horns on gable ends -->
+      <path d="M540 680 Q520 672 524 652 Q534 668 548 672 Z M1030 680 Q1050 672 1046 652 Q1036 668 1022 672 Z"/>
+      <path d="M590 612 Q572 604 576 586 Q584 600 598 604 Z M960 612 Q978 604 974 586 Q966 600 952 604 Z"/>
+      <path d="M650 556 Q634 548 638 532 Q646 546 658 548 Z M900 556 Q916 548 912 532 Q904 546 892 548 Z"/>
+      <path d="M770 500 L775 440 L780 500 Z"/>
+      <!-- palms -->
+      <path d="M1110 760 Q1104 680 1116 600 L1121 600 Q1112 680 1118 760 Z"/>
+      <path d="M1118 602 Q1080 584 1052 600 Q1084 590 1116 606 Z M1118 602 Q1150 580 1180 596 Q1150 590 1120 606 Z M1118 600 Q1100 566 1074 560 Q1104 574 1116 604 Z M1118 600 Q1134 566 1162 560 Q1134 576 1120 604 Z"/>
+      <path d="M440 760 Q436 700 446 650 L450 650 Q442 700 446 760 Z"/>
+      <path d="M447 652 Q418 640 398 652 Q422 645 446 656 Z M447 652 Q472 636 494 648 Q470 644 448 656 Z M447 650 Q436 624 416 620 Q438 630 446 654 Z"/>
+      <rect x="0" y="752" width="1200" height="14"/>
+    </g>
+    <!-- river -->
+    <rect y="764" width="1200" height="136" fill="url(#riverG)"/>
+    <g stroke="#f2a54a" stroke-linecap="round" opacity=".35">
+      <path d="M880 790 H980" stroke-width="3"/><path d="M900 812 H960" stroke-width="2"/><path d="M915 832 H945" stroke-width="2"/>
+      <path d="M180 800 H260" stroke-width="2" opacity=".6"/><path d="M560 816 H640" stroke-width="2" opacity=".6"/>
+    </g>
+    <use href="#krathong" class="krt" x="300" y="824"/>
+    <use href="#krathong" class="krt k2" x="640" y="852"/>
+    <use href="#krathong" class="krt k3" x="1010" y="836"/>
+    <!-- sky lanterns rising -->
+    <g opacity=".95">
+      <use href="#lantern" class="lan" x="180" y="620"/>
+      <use href="#lantern" class="lan l2" x="480" y="660"/>
+      <use href="#lantern" class="lan l3" x="760" y="640"/>
+      <use href="#lantern" class="lan l4" x="1060" y="680"/>
+    </g>
+  </svg>
+
+  <div class="cover-content">
+    <div class="seal" aria-hidden="true">ก</div>
+    <div class="genre">ভাষা শিক্ষা</div>
+    <h1><span class="w">সাওয়াদি</span> <span class="w">থেকে</span> <span class="w">শুরু</span></h1>
+    <div class="whisper"><span class="th">สวัสดีค่ะ!</span> সাওয়াৎদি খা! বাংলা থেকে থাই, একদম সহজ করে।</div>
+    <div class="author">নুরজাহান আঁখি</div>
+  </div>
+  <a href="#toc" class="scroll-hint">↓ পড়া শুরু করুন</a>
+</section>
+
+<main class="wrap">
+  <div class="intro">
+    <p>থাই ভাষা শেখার জন্য এই বই, একদম শূন্য থেকে। কোনো কঠিন ব্যাকরণ নেই, মুখস্থের চাপ নেই। রোজকার কাজে যে কথাগুলো লাগে, সেগুলো দিয়েই শুরু।</p>
+    <p>বইটা এগোবে ধাপে ধাপে: প্রথমে সুর আর উচ্চারণ, তারপর দরকারি শব্দ, তারপর ছোট ছোট বাক্য, শেষে রোজকার কথাবার্তা। সব ব্যাখ্যা <b>সহজ বাংলায়</b>। প্রতিটা থাই শব্দের পাশে বাংলা উচ্চারণ থাকবে, তাই থাই অক্ষর না জানলেও পড়তে পারবেন।</p>
+    <p>সবুজ <b>♪ শুনুন</b> বোতাম চাপলে ফোন বা কম্পিউটার থাই উচ্চারণে পড়ে শোনাবে। ওপরের <b>ধীরে</b> বোতাম চালু রাখলে আস্তে আস্তে শোনাবে। বাংলায় লেখা উচ্চারণগুলো কাছাকাছি, আসল উচ্চারণ সবসময় শুনে নেবেন।</p>
+    <details>
+      <summary>শোনার বোতাম কাজ না করলে কী করবেন</summary>
+      <p>১. বইটা <b>Chrome</b> বা অন্য পুরো ব্রাউজারে খুলুন। Facebook বা Messenger-এর ভেতরের ব্রাউজারে অনেক সময় আওয়াজ আসে না। ওপরের ⋮ মেনু থেকে "Open in Chrome" চাপুন।</p>
+      <p>২. Android-এ: <b>Settings</b> খুলে সার্চে লিখুন <b>Text-to-speech</b>। Engine হিসেবে <b>Speech Services by Google</b> বেছে নিন। পাশের ⚙ থেকে <b>Install voice data</b> খুলে <b>Thai (Thailand)</b> ডাউনলোড করুন।</p>
+      <p>৩. iPhone-এ: Settings → Accessibility → Spoken Content → Voices → Thai।</p>
+    </details>
+    <div id="voiceWarn" role="status"><b>আওয়াজ আসছে না?</b> যেখানে বইটা খুলেছেন, সেখানে শোনার সুবিধা নেই, অথবা ফোনে থাই কণ্ঠ নেই। ওপরের "শোনার বোতাম কাজ না করলে কী করবেন" অংশটা দেখুন।</div>
+  </div>
+
+  <h2 class="section-title" id="toc">সূচিপত্র</h2>
+  <ul class="toc">
+    <li><a href="#ch1"><span class="num">১</span><span class="t"><b>প্রথম পাঠ: সুর, উচ্চারণ আর প্রথম কথা</b><small class="rt" data-for="ch1"></small></span><span class="arr">→</span></a></li>
+    <li><a href="#kosh"><span class="num">✦</span><span class="t"><b>শব্দকোষ</b><small>বইয়ের সব শব্দ, খোঁজার সুবিধা সহ</small></span><span class="arr">→</span></a></li>
+  </ul>
+
+  <article class="chapter" id="ch1">
+    <div class="ch-head">
+      <div class="orn">✦</div>
+      <div class="label">অধ্যায় এক</div>
+      <h2>প্রথম পাঠ: সুর, উচ্চারণ আর প্রথম কথা</h2>
+      <div class="ch-meta">
+        <span class="rt" data-for="ch1"></span>
+        <button class="copy-btn" data-copy="ch1">⧉ কপি করুন</button>
+      </div>
+    </div>
+    <div class="ch-body" id="ch1-body">
+<p>থাই শুনতে গানের মতো। কেউ কথা বললে মনে হয় সুর করে কিছু বলছে। ভয় পাওয়ার কিছু নেই, এই সুরটাই আমরা সবচেয়ে সহজভাবে শিখব। এই অধ্যায় শেষে আপনি থাই উচ্চারণের মূল ব্যাপারগুলো জানবেন, আর কাউকে সালাম দিয়ে নিজের পরিচয় দিতে পারবেন।</p>
+<h3><small>১</small>থাই ভাষা কেমন</h3>
+<p>থাই ভাষার নিজের বর্ণমালা আছে। দেখতে সুন্দর গোল গোল অক্ষর। তবে <b>শুরুতে অক্ষর শেখার কোনো চাপ নেই।</b> আগে আমরা বলতে আর বুঝতে শিখব। থাই লেখা পাশে থাকবে, চোখে সয়ে যাবে।</p>
+<p>এখন তিনটা সুখবর:</p>
+<div class="box"><p style="margin:0">• <b>ক্রিয়া বদলায় না।</b> "আমি খাই", "সে খায়", "তারা খেয়েছে", সবখানে খাওয়ার শব্দ একটাই।<br/>• <b>ছেলে-মেয়ে, এক-বহু, কোনো ঝামেলা নেই।</b> শব্দের রূপ একই থাকে।<br/>• <b>অনেক শব্দ বাংলার আত্মীয়।</b> থাই ভাষা সংস্কৃত আর পালি থেকে বহু শব্দ নিয়েছে। তাই কিছু শব্দ শুনলেই চেনা লাগবে।</p></div>
+<p>শেষের কথাটার কয়েকটা মজার উদাহরণ দেখুন:</p>
+<div class="line"><span class="th">ภาษา</span><span class="p">phaa-sǎa</span><span class="bn">ফাসা</span><span class="b">ভাষা</span><button class="s" data-t="ภาษา">শুনুন</button></div>
+<div class="line"><span class="th">ราตรี</span><span class="p">raa-trii</span><span class="bn">রাত্রি</span><span class="b">রাত্রি</span><button class="s" data-t="ราตรี">শুনুন</button></div>
+<div class="line"><span class="th">เวลา</span><span class="p">wee-laa</span><span class="bn">ওয়েলা</span><span class="b">সময় (বাংলার "বেলা")</span><button class="s" data-t="เวลา">শুনুন</button></div>
+<div class="line"><span class="th">สุข</span><span class="p">sùk</span><span class="bn">সুক</span><span class="b">সুখ</span><button class="s" data-t="สุข">শুনুন</button></div>
+<div class="line"><span class="th">ชีวิต</span><span class="p">chii-wít</span><span class="bn">ছিউইৎ</span><span class="b">জীবন</span><button class="s" data-t="ชีวิต">শুনুন</button></div>
+<div class="line"><span class="th">ประเทศ</span><span class="p">prà-thêet</span><span class="bn">প্রাথেৎ</span><span class="b">দেশ (বাংলার "প্রদেশ")</span><button class="s" data-t="ประเทศ">শুনুন</button></div>
+<div class="line"><span class="th">กรุณา</span><span class="p">kà-rú-naa</span><span class="bn">কারুনা</span><span class="b">দয়া করে (বাংলার "করুণা")</span><button class="s" data-t="กรุณา">শুনুন</button></div>
+<p>"থাই ভাষা"কে থাইরা বলে <span class="th">ภาษาไทย</span> <span class="bn bn-i">(ফাসা থাই)</span>। একদম আমাদের "ভাষা"!</p>
+<h3><small>২</small>এই বইয়ে উচ্চারণ কীভাবে লেখা</h3>
+<p>প্রতিটা থাই শব্দের সাথে চারটা জিনিস থাকবে:</p>
+<div class="box"><p style="margin:0"><span class="th" style="font-size:1.5em">ขอบคุณ</span> → <b>khàwp-khun</b> → <span class="bn">খোপ খুন</span> → মানে "ধন্যবাদ" <button class="s" data-t="ขอบคุณ">শুনুন</button></p></div>
+<p>১. <b>থাই লেখা</b>। ২. <b>ইংরেজি অক্ষরে উচ্চারণ</b>, মাথায় সুরের চিহ্ন সহ। ৩. <b>বাংলায় উচ্চারণ</b>, কমলা রঙে। ৪. <b>মানে</b>। আর পাশে সবুজ <b>♪ শুনুন</b> বোতাম।</p>
+<p>বাংলা উচ্চারণ কাছাকাছি, একদম হুবহু নয়। আসল উচ্চারণ সবসময় শুনে নেবেন। ওপরের <b>ধীরে</b> বোতাম চালু রাখলে আস্তে আস্তে শোনাবে।</p>
+<h3><small>৩</small>পাঁচটা সুর (টোন)</h3>
+<p>বাংলায় "মা" উঁচু গলায় বলুন বা নিচু গলায়, মানে একই থাকে। থাইতে তা না। <b>সুর বদলালে শব্দের মানে বদলে যায়।</b> থাইতে পাঁচটা সুর আছে।</p>
+<p>নিচে প্রায় একই "মাই", কিন্তু পাঁচ সুরে পাঁচটা আলাদা মানে। একটা একটা করে শুনুন:</p>
+<div class="big"><div class="tile"><span class="th">ไมล์</span><div class="p">mai</div><div class="m">সমান সুর · মাইল</div><button class="s" data-t="ไมล์">শুনুন</button></div><div class="tile"><span class="th">ใหม่</span><div class="p">mài</div><div class="m">নিচু সুর · নতুন</div><button class="s" data-t="ใหม่">শুনুন</button></div><div class="tile"><span class="th">ไม่</span><div class="p">mâi</div><div class="m">নামা সুর · না</div><button class="s" data-t="ไม่">শুনুন</button></div><div class="tile"><span class="th">ไม้</span><div class="p">máai</div><div class="m">উঁচু সুর · কাঠ</div><button class="s" data-t="ไม้">শুনুন</button></div><div class="tile"><span class="th">ไหม</span><div class="p">mǎi</div><div class="m">ওঠা সুর · প্রশ্ন (কি?)</div><button class="s" data-t="ไหม">শুনুন</button></div></div>
+<p>এখন প্রতিটা সুর কীভাবে বলবেন, বাংলার উদাহরণ দিয়ে দেখুন:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>সুর</th><th>চিহ্ন</th><th>কীভাবে বলবেন</th><th>বাংলায় মিল</th></tr></thead><tbody><tr><td>সমান সুর</td><td class="py">a (চিহ্ন নেই)</td><td>স্বাভাবিক গলায়, সমান। ওঠানামা নেই।</td><td>সাধারণভাবে "আ" বলা</td></tr><tr><td>নিচু সুর</td><td class="py">à</td><td>স্বাভাবিকের চেয়ে একটু নিচে, সমান।</td><td>শান্ত, ভারী গলায় "হুম"</td></tr><tr><td>নামা সুর</td><td class="py">â</td><td>একটু ওপরে উঠে তারপর জোরে নামে।</td><td>হঠাৎ বুঝে ফেলে "ও-ও!"</td></tr><tr><td>উঁচু সুর</td><td class="py">á</td><td>উঁচু থেকে শুরু, আরও একটু ওপরে ওঠে।</td><td>অবাক হয়ে "হ্যাঁ?"</td></tr><tr><td>ওঠা সুর</td><td class="py">ǎ</td><td>আগে একটু নামে, তারপর ওপরে ওঠে।</td><td>সন্দেহ নিয়ে "তাই?"</td></tr></tbody></table></div>
+<div class="rule"><p style="margin:0">একটা মজার বাক্য দিয়ে সুর অনুশীলন করুন: <span class="th" style="font-size:1.3em">ไม้ใหม่ไม่ไหม้ไหม</span> <span class="bn bn-i">(মাই মাই মাই মাই মাই?)</span> <b>máai mài mâi mâi mǎi?</b> মানে "নতুন কাঠ পোড়ে না, তাই না?" <button class="s" data-t="ไม้ใหม่ไม่ไหม้ไหม">শুনুন</button></p></div>
+<p>আরও একটা সহজ জোড়া। তিনটাই "মা", কিন্তু সুর আলাদা:</p>
+<div class="line"><span class="th">มา</span><span class="p">maa</span><span class="bn">মা</span><span class="b">আসা (সমান সুর)</span><button class="s" data-t="มา">শুনুন</button></div>
+<div class="line"><span class="th">ม้า</span><span class="p">máa</span><span class="bn">মা</span><span class="b">ঘোড়া (উঁচু সুর)</span><button class="s" data-t="ม้า">শুনুন</button></div>
+<div class="line"><span class="th">หมา</span><span class="p">mǎa</span><span class="bn">মা</span><span class="b">কুকুর (ওঠা সুর)</span><button class="s" data-t="หมา">শুনুন</button></div>
+<p>প্রথম প্রথম সুর ভুল হলে ঘাবড়াবেন না। কথার প্রসঙ্গ থেকে থাইরা অনেক সময় বুঝে নেয়। প্রতিদিন শুনে শুনে নকল করলেই ধীরে ধীরে কান তৈরি হয়ে যাবে।</p>
+<h3><small>৪</small>বাংলাভাষীদের বড় সুবিধা</h3>
+<p>ইংরেজিভাষীরা থাই শিখতে গিয়ে একটা জায়গায় খুব আটকায়: <b>ক আর খ, ত আর থ, প আর ফ, চ আর ছ</b>। ইংরেজিতে এই পার্থক্য নেই। কিন্তু বাংলায় আছে! থাইতেও এই পার্থক্যে মানে বদলে যায়। তাই আমাদের জন্য কাজটা অনেক সহজ।</p>
+<p>একটা জোড়া শুনে দেখুন:</p>
+<div class="line"><span class="th">ไก่</span><span class="p">kài</span><span class="bn">কাই</span><span class="b">মুরগি</span><button class="s" data-t="ไก่">শুনুন</button><span class="b">আর</span><span class="th">ไข่</span><span class="p">khài</span><span class="bn">খাই</span><span class="b">ডিম</span><button class="s" data-t="ไข่">শুনুন</button></div>
+<p>"কাই" মানে মুরগি, "খাই" মানে ডিম। বাংলার ক আর খ-এর মতোই। নিচের টেবিলে থাইয়ের শুরুর ধ্বনিগুলো, কাছাকাছি বাংলা আর একটা করে দরকারি শব্দ:</p>
+<div class="scroll"><table class="stack"><thead><tr><th>ধ্বনি</th><th>কাছাকাছি বাংলা</th><th>উদাহরণ</th><th>মানে</th><th></th></tr></thead><tbody>
+<tr><td class="py">k</td><td>ক (বাতাস ছাড়া)</td><td><span class="th">ไก่</span> <span class="bn bn-i">(কাই)</span> kài</td><td>মুরগি</td><td><button class="s" data-t="ไก่">শুনুন</button></td></tr>
+<tr><td class="py">kh</td><td>খ</td><td><span class="th">ไข่</span> <span class="bn bn-i">(খাই)</span> khài</td><td>ডিম</td><td><button class="s" data-t="ไข่">শুনুন</button></td></tr>
+<tr><td class="py">ng</td><td>ঙ (শব্দের শুরুতেও)</td><td><span class="th">งาน</span> <span class="bn bn-i">(ঙান)</span> ngaan</td><td>কাজ</td><td><button class="s" data-t="งาน">শুনুন</button></td></tr>
+<tr><td class="py">j</td><td>চ</td><td><span class="th">ใจ</span> <span class="bn bn-i">(চাই)</span> jai</td><td>মন</td><td><button class="s" data-t="ใจ">শুনুন</button></td></tr>
+<tr><td class="py">ch</td><td>ছ</td><td><span class="th">ใช่</span> <span class="bn bn-i">(ছাই)</span> châi</td><td>হ্যাঁ, ঠিক</td><td><button class="s" data-t="ใช่">শুনুন</button></td></tr>
+<tr><td class="py">d</td><td>দ</td><td><span class="th">ดี</span> <span class="bn bn-i">(দি)</span> dii</td><td>ভালো</td><td><button class="s" data-t="ดี">শুনুন</button></td></tr>
+<tr><td class="py">t</td><td>ত (বাতাস ছাড়া)</td><td><span class="th">ตา</span> <span class="bn bn-i">(তা)</span> taa</td><td>চোখ</td><td><button class="s" data-t="ตา">শুনুন</button></td></tr>
+<tr><td class="py">th</td><td>থ</td><td><span class="th">ทะเล</span> <span class="bn bn-i">(থালে)</span> thá-lee</td><td>সমুদ্র</td><td><button class="s" data-t="ทะเล">শুনুন</button></td></tr>
+<tr><td class="py">n</td><td>ন</td><td><span class="th">น้ำ</span> <span class="bn bn-i">(নাম)</span> náam</td><td>পানি</td><td><button class="s" data-t="น้ำ">শুনুন</button></td></tr>
+<tr><td class="py">b</td><td>ব</td><td><span class="th">บ้าน</span> <span class="bn bn-i">(বান)</span> bâan</td><td>বাড়ি</td><td><button class="s" data-t="บ้าน">শুনুন</button></td></tr>
+<tr><td class="py">p</td><td>প (বাতাস ছাড়া)</td><td><span class="th">ปลา</span> <span class="bn bn-i">(প্লা)</span> plaa</td><td>মাছ</td><td><button class="s" data-t="ปลา">শুনুন</button></td></tr>
+<tr><td class="py">ph</td><td>ফ (জোরে বাতাস দিয়ে প)</td><td><span class="th">พ่อ</span> <span class="bn bn-i">(ফো)</span> phâw</td><td>বাবা</td><td><button class="s" data-t="พ่อ">শুনুন</button></td></tr>
+<tr><td class="py">f</td><td>ফ (ইংরেজি f, দাঁতে ঠোঁট লাগিয়ে)</td><td><span class="th">ไฟ</span> <span class="bn bn-i">(ফাই)</span> fai</td><td>আগুন, বাতি</td><td><button class="s" data-t="ไฟ">শুনুন</button></td></tr>
+<tr><td class="py">m</td><td>ম</td><td><span class="th">แม่</span> <span class="bn bn-i">(মে)</span> mâe</td><td>মা</td><td><button class="s" data-t="แม่">শুনুন</button></td></tr>
+<tr><td class="py">y</td><td>ইয়</td><td><span class="th">ยา</span> <span class="bn bn-i">(ইয়া)</span> yaa</td><td>ওষুধ</td><td><button class="s" data-t="ยา">শুনুন</button></td></tr>
+<tr><td class="py">r</td><td>র (অনেকে বলে ল)</td><td><span class="th">รัก</span> <span class="bn bn-i">(রাক)</span> rák</td><td>ভালোবাসা</td><td><button class="s" data-t="รัก">শুনুন</button></td></tr>
+<tr><td class="py">l</td><td>ল</td><td><span class="th">ลา</span> <span class="bn bn-i">(লা)</span> laa</td><td>বিদায় নেওয়া</td><td><button class="s" data-t="ลา">শুনুন</button></td></tr>
+<tr><td class="py">w</td><td>ওয়</td><td><span class="th">วัน</span> <span class="bn bn-i">(ওয়ান)</span> wan</td><td>দিন</td><td><button class="s" data-t="วัน">শুনুন</button></td></tr>
+<tr><td class="py">s</td><td>স</td><td><span class="th">สวย</span> <span class="bn bn-i">(সুয়াই)</span> sǔai</td><td>সুন্দর</td><td><button class="s" data-t="สวย">শুনুন</button></td></tr>
+<tr><td class="py">h</td><td>হ</td><td><span class="th">หิว</span> <span class="bn bn-i">(হিউ)</span> hǐw</td><td>ক্ষুধা লাগা</td><td><button class="s" data-t="หิว">শুনুন</button></td></tr>
+<tr><td class="py">(নীরব)</td><td>স্বর দিয়ে শুরু</td><td><span class="th">อร่อย</span> <span class="bn bn-i">(আরয়)</span> à-ròi</td><td>মজা (খাবার)</td><td><button class="s" data-t="อร่อย">শুনুন</button></td></tr>
+</tbody></table></div>
+<div class="rule"><p style="margin:0 0 6px"><b>সাবধান! তিনটা জিনিস খেয়াল রাখুন:</b></p><p style="margin:0">• <b>ph মানে ইংরেজি f নয়।</b> এটা জোরে বাতাস দিয়ে "প", ঠিক বাংলার "ফ" এর মতো। তাই Phuket আসলে "ফুকেৎ", "ফুকেট" না।<br/>• <b>th মানে ইংরেজির think-এর th নয়।</b> এটা বাংলার "থ"। Thailand = "থাইল্যান্ড"।<br/>• <b>ng শব্দের শুরুতেও বসে।</b> বাংলায় "ঙ" শুধু মাঝে বা শেষে আসে, থাইতে শুরুতেও। "অঙ্ক" বলতে গিয়ে ঙ-টা যেভাবে বলেন, সেভাবে শুরু করুন: <span class="th">งาน</span> <span class="bn bn-i">(ঙান)</span>।</p></div>
+<h3><small>৫</small>শব্দের শেষে আধখানা ধ্বনি</h3>
+<p>থাই শব্দের শেষে <b>ক, ত, প</b> এলে পুরোটা উচ্চারণ হয় না। মুখ ঠিক জায়গায় যায়, কিন্তু বাতাস ছাড়ে না। বাংলার "ৎ" যেমন আধখানা "ত", ব্যাপারটা ঠিক তেমন। তাই এই বইয়ে শেষের t লিখব "ৎ" দিয়ে।</p>
+<div class="line"><span class="th">บาท</span><span class="p">bàat</span><span class="bn">বাৎ</span><span class="b">বাত (থাই টাকা)</span><button class="s" data-t="บาท">শুনুন</button></div>
+<div class="line"><span class="th">รถ</span><span class="p">rót</span><span class="bn">রোৎ</span><span class="b">গাড়ি</span><button class="s" data-t="รถ">শুনুন</button></div>
+<div class="line"><span class="th">สวัสดี</span><span class="p">sà-wàt-dii</span><span class="bn">সাওয়াৎদি</span><span class="b">নমস্কার, শুভেচ্ছা</span><button class="s" data-t="สวัสดี">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Hello / Goodbye</span> – নমস্কার, শুভেচ্ছা <span class="wt">(สวัสดี</span> <span class="wp">সাওয়াৎদি)</span></div></div></details></div>
+<p>শেষেরটা খেয়াল করুন। মাঝের "ৎ" এত আলতো যে দ্রুত বললে প্রায় শোনাই যায় না। তাই অনেকের কানে "সাওয়াদি" লাগে।</p>
+<h3><small>৬</small>দুটো বিশেষ স্বর</h3>
+<p><b>ছোট আর লম্বা স্বর।</b> থাইতে একই স্বর ছোট করে বললে এক মানে, টেনে বললে আরেক মানে। ইংরেজি উচ্চারণে লম্বা স্বর বোঝাতে আমরা অক্ষর দুবার লিখেছি: <b>aa, ii, uu</b>।</p>
+<div class="line"><span class="th">เข้า</span><span class="p">khâo</span><span class="bn">খাও</span><span class="b">ঢোকা (ছোট)</span><button class="s" data-t="เข้า">শুনুন</button><span class="th">ข้าว</span><span class="p">khâao</span><span class="bn">খা-আও</span><span class="b">ভাত (লম্বা)</span><button class="s" data-t="ข้าว">শুনুন</button></div>
+<p><b>বাংলায় নেই এমন একটা "উ"।</b> ঠোঁট গোল না করে, হাসির মতো চওড়া রেখে "উ" বলুন। ইংরেজিতে এটা লেখা হয় <b>ue</b>। এই বইয়ে বাংলায় লিখব "উ" দিয়ে, কিন্তু শুনে আসল ধ্বনিটা ধরবেন।</p>
+<div class="line"><span class="th">มือ</span><span class="p">muue</span><span class="bn">মু</span><span class="b">হাত</span><button class="s" data-t="มือ">শুনুন</button></div>
+<div class="line"><span class="th">ชื่อ</span><span class="p">chûue</span><span class="bn">ছু</span><span class="b">নাম</span><button class="s" data-t="ชื่อ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Name, to be named</span> – নাম, নাম হওয়া <span class="wt">(ชื่อ</span> <span class="wp">ছু)</span></div></div></details></div>
+<h3><small>৭</small>খা আর খ্রাপ: থাই ভদ্রতার চাবি</h3>
+<p>থাই ভাষার সবচেয়ে দরকারি দুটো ছোট্ট শব্দ। ভদ্রভাবে কথা বলতে চাইলে বাক্যের শেষে এগুলো জুড়ে দেন। এর নিজের কোনো মানে নেই, শুধু কথাটাকে নরম আর ভদ্র করে। অনেকটা আমাদের "জি" এর মতো।</p>
+<div class="scroll"><table class="stack"><thead><tr><th>কে বলবে</th><th>থাই</th><th>উচ্চারণ</th><th>কখন</th><th></th></tr></thead><tbody><tr><td>মেয়েরা</td><td><span class="th">ค่ะ</span></td><td>khâ · <span class="bn">খা</span> (নামা সুর)</td><td>সাধারণ বাক্যের শেষে</td><td><button class="s" data-t="ค่ะ">শুনুন</button></td></tr><tr><td>মেয়েরা</td><td><span class="th">คะ</span></td><td>khá · <span class="bn">খা</span> (উঁচু সুর)</td><td>প্রশ্নের শেষে, আর কাউকে ডাকতে</td><td><button class="s" data-t="คะ">শুনুন</button></td></tr><tr><td>ছেলেরা</td><td><span class="th">ครับ</span></td><td>khráp · <span class="bn">খ্রাপ</span></td><td>সব বাক্যের শেষে, প্রশ্নেও</td><td><button class="s" data-t="ครับ">শুনুন</button></td></tr></tbody></table></div>
+<div class="rule"><p style="margin:0"><b>নিয়ম:</b> যে কথা বলছে, তার ওপর নির্ভর করে কোনটা বলবেন। যার সাথে বলছেন, তার ওপর নয়। মেয়ে হলে সবসময় <b>খা</b>, ছেলে হলে সবসময় <b>খ্রাপ</b>।</p></div>
+<p>আরও দুটো কাজের কথা:</p>
+<div class="box"><p style="margin:0">• শুধু <span class="th">ค่ะ</span> <span class="bn bn-i">(খা)</span> বা <span class="th">ครับ</span> <span class="bn bn-i">(খ্রাপ)</span> বললে মানে হয় "জি, হ্যাঁ"।<br/>• মুখের কথায় অনেক ছেলে "খ্রাপ" না বলে বলে "খাপ"। র-টা হারিয়ে যায়। শুনলে অবাক হবেন না।</p></div>
+<p>এই বইয়ে উদাহরণগুলো মেয়েদের ভাষায় (<b>খা</b> দিয়ে) লেখা। আপনি ছেলে হলে শুধু <b>খা</b>-এর জায়গায় <b>খ্রাপ</b> বসিয়ে নেবেন।</p>
+<h3><small>৮</small>প্রথম কথাগুলো</h3>
+<p>এই কয়েকটা কথা দিয়েই থাইল্যান্ডে অনেক কাজ চলে যায়। প্রতিটার নিচে <b>শব্দার্থ</b> চাপলে প্রতিটা শব্দের মানে দেখবেন।</p>
+<p><b>সালাম ও বিদায়</b></p>
+<div class="line"><span class="th">สวัสดีค่ะ</span><span class="p">sà-wàt-dii khâ</span><span class="bn">সাওয়াৎদি খা</span><span class="b">নমস্কার / হ্যালো</span><button class="s" data-t="สวัสดีค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Hello / Goodbye</span> – নমস্কার, শুভেচ্ছা <span class="wt">(สวัสดี</span> <span class="wp">সাওয়াৎদি)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">สวัสดีครับ</span><span class="p">sà-wàt-dii khráp</span><span class="bn">সাওয়াৎদি খ্রাপ</span><span class="b">নমস্কার (ছেলেরা বলে)</span><button class="s" data-t="สวัสดีครับ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Hello / Goodbye</span> – নমস্কার, শুভেচ্ছা <span class="wt">(สวัสดี</span> <span class="wp">সাওয়াৎদি)</span></div><div class="wl"><span class="we">(Polite word, men)</span> – ভদ্রতার শব্দ, ছেলেরা বলে <span class="wt">(ครับ</span> <span class="wp">খ্রাপ)</span></div></div></details></div>
+<p>থাইরা সকাল, দুপুর, রাত, সবসময় এই একটা কথাই বলে। আলাদা করে "শুভ সকাল" বলতে হয় না। দেখা হলে যেমন বলে, বিদায় নেওয়ার সময়ও তেমনি বলা যায়।</p>
+<div class="line"><span class="th">ลาก่อนค่ะ</span><span class="p">laa-kàwn khâ</span><span class="bn">লা কোন খা</span><span class="b">বিদায়</span><button class="s" data-t="ลาก่อนค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Goodbye</span> – বিদায় <span class="wt">(ลาก่อน</span> <span class="wp">লা কোন)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">แล้วพบกันใหม่ค่ะ</span><span class="p">láew phóp kan mài khâ</span><span class="bn">লেও ফোপ কান মাই খা</span><span class="b">আবার দেখা হবে</span><button class="s" data-t="แล้วพบกันใหม่ค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">And, then</span> – আর, তারপর <span class="wt">(แล้ว</span> <span class="wp">লেও)</span></div><div class="wl"><span class="we">Meet</span> – দেখা হওয়া <span class="wt">(พบ</span> <span class="wp">ফোপ)</span></div><div class="wl"><span class="we">Each other</span> – একে অপরকে <span class="wt">(กัน</span> <span class="wp">কান)</span></div><div class="wl"><span class="we">New, again</span> – নতুন, আবার <span class="wt">(ใหม่</span> <span class="wp">মাই)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">ราตรีสวัสดิ์ค่ะ</span><span class="p">raa-trii sà-wàt khâ</span><span class="bn">রাত্রি সাওয়াৎ খা</span><span class="b">শুভ রাত্রি</span><button class="s" data-t="ราตรีสวัสดิ์ค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Night</span> – রাত্রি <span class="wt">(ราตรี</span> <span class="wp">রাত্রি)</span></div><div class="wl"><span class="we">Well-being</span> – মঙ্গল <span class="wt">(สวัสดิ์</span> <span class="wp">সাওয়াৎ)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">โชคดีค่ะ</span><span class="p">chôok dii khâ</span><span class="bn">ছোক দি খা</span><span class="b">শুভকামনা রইল</span><button class="s" data-t="โชคดีค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Good luck</span> – শুভকামনা <span class="wt">(โชคดี</span> <span class="wp">ছোক দি)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<p><b>ধন্যবাদ ও দুঃখিত</b></p>
+<div class="line"><span class="th">ขอบคุณค่ะ</span><span class="p">khàwp-khun khâ</span><span class="bn">খোপ খুন খা</span><span class="b">ধন্যবাদ</span><button class="s" data-t="ขอบคุณค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Thank you</span> – ধন্যবাদ <span class="wt">(ขอบคุณ</span> <span class="wp">খোপ খুন)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">ขอบคุณมากค่ะ</span><span class="p">khàwp-khun mâak khâ</span><span class="bn">খোপ খুন মাক খা</span><span class="b">অনেক ধন্যবাদ</span><button class="s" data-t="ขอบคุณมากค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Thank you</span> – ধন্যবাদ <span class="wt">(ขอบคุณ</span> <span class="wp">খোপ খুন)</span></div><div class="wl"><span class="we">Very, a lot</span> – খুব, অনেক <span class="wt">(มาก</span> <span class="wp">মাক)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">ขอโทษค่ะ</span><span class="p">khǎw-thôot khâ</span><span class="bn">খো থোৎ খা</span><span class="b">দুঃখিত / মাফ করবেন</span><button class="s" data-t="ขอโทษค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Sorry, excuse me</span> – দুঃখিত, মাফ করবেন <span class="wt">(ขอโทษ</span> <span class="wp">খো থোৎ)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">ไม่เป็นไรค่ะ</span><span class="p">mâi pen rai khâ</span><span class="bn">মাই পেন রাই খা</span><span class="b">কোনো সমস্যা নেই / ঠিক আছে</span><button class="s" data-t="ไม่เป็นไรค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Not, no</span> – না <span class="wt">(ไม่</span> <span class="wp">মাই)</span></div><div class="wl"><span class="we">Is, be</span> – হওয়া <span class="wt">(เป็น</span> <span class="wp">পেন)</span></div><div class="wl"><span class="we">What, anything</span> – কিছু <span class="wt">(ไร</span> <span class="wp">রাই)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<p><span class="th">ไม่เป็นไร</span> <span class="bn bn-i">(মাই পেন রাই)</span> থাইদের সবচেয়ে প্রিয় কথা। কেউ ধন্যবাদ দিলে, কেউ দুঃখিত বললে, ছোটখাটো ঝামেলা হলে, সবখানে এটা চলে। থাইদের শান্ত, হাসিখুশি মেজাজটা এই এক কথায় ধরা আছে।</p>
+<p><b>কেমন আছেন</b></p>
+<div class="line"><span class="th">สบายดีไหมคะ</span><span class="p">sà-baai dii mǎi khá</span><span class="bn">সাবাই দি মাই খা?</span><span class="b">কেমন আছেন?</span><button class="s" data-t="สบายดีไหมคะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Comfortable, well</span> – আরামে, ভালো <span class="wt">(สบาย</span> <span class="wp">সাবাই)</span></div><div class="wl"><span class="we">Good</span> – ভালো <span class="wt">(ดี</span> <span class="wp">দি)</span></div><div class="wl"><span class="we">(Question word)</span> – প্রশ্নের শব্দ: কি? <span class="wt">(ไหม</span> <span class="wp">মাই)</span></div><div class="wl"><span class="we">(Polite word in questions, women)</span> – প্রশ্নে মেয়েদের ভদ্রতার শব্দ <span class="wt">(คะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">สบายดีค่ะ</span><span class="p">sà-baai dii khâ</span><span class="bn">সাবাই দি খা</span><span class="b">ভালো আছি</span><button class="s" data-t="สบายดีค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Comfortable, well</span> – আরামে, ভালো <span class="wt">(สบาย</span> <span class="wp">সাবাই)</span></div><div class="wl"><span class="we">Good</span> – ভালো <span class="wt">(ดี</span> <span class="wp">দি)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">แล้วคุณล่ะคะ</span><span class="p">láew khun lâ khá</span><span class="bn">লেও খুন লা খা?</span><span class="b">আর আপনি?</span><button class="s" data-t="แล้วคุณล่ะคะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">And, then</span> – আর, তারপর <span class="wt">(แล้ว</span> <span class="wp">লেও)</span></div><div class="wl"><span class="we">You</span> – তুমি, আপনি <span class="wt">(คุณ</span> <span class="wp">খুন)</span></div><div class="wl"><span class="we">(And…? word)</span> – তাহলে…? (প্রশ্ন ফিরিয়ে দেওয়া) <span class="wt">(ล่ะ</span> <span class="wp">লা)</span></div><div class="wl"><span class="we">(Polite word in questions, women)</span> – প্রশ্নে মেয়েদের ভদ্রতার শব্দ <span class="wt">(คะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="rule"><p style="margin:0"><b>প্রশ্ন বানানোর সহজ নিয়ম:</b> সাধারণ বাক্যের শেষে <span class="th">ไหม</span> <span class="bn bn-i">(মাই, ওঠা সুর)</span> বসালেই হ্যাঁ/না প্রশ্ন হয়ে যায়। "সাবাই দি" মানে "ভালো আছি", "সাবাই দি মাই?" মানে "ভালো আছেন?"</p></div>
+<p><b>হ্যাঁ, না আর বোঝা</b></p>
+<div class="line"><span class="th">ใช่ค่ะ</span><span class="p">châi khâ</span><span class="bn">ছাই খা</span><span class="b">হ্যাঁ, ঠিক</span><button class="s" data-t="ใช่ค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Yes, right</span> – হ্যাঁ, ঠিক <span class="wt">(ใช่</span> <span class="wp">ছাই)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">ไม่ใช่ค่ะ</span><span class="p">mâi châi khâ</span><span class="bn">মাই ছাই খা</span><span class="b">না, তা নয়</span><button class="s" data-t="ไม่ใช่ค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Not, no</span> – না <span class="wt">(ไม่</span> <span class="wp">মাই)</span></div><div class="wl"><span class="we">Yes, right</span> – হ্যাঁ, ঠিক <span class="wt">(ใช่</span> <span class="wp">ছাই)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">เข้าใจค่ะ</span><span class="p">khâo-jai khâ</span><span class="bn">খাও চাই খা</span><span class="b">বুঝেছি</span><button class="s" data-t="เข้าใจค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Understand</span> – বোঝা <span class="wt">(เข้าใจ</span> <span class="wp">খাও চাই)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">ไม่เข้าใจค่ะ</span><span class="p">mâi khâo-jai khâ</span><span class="bn">মাই খাও চাই খা</span><span class="b">বুঝিনি</span><button class="s" data-t="ไม่เข้าใจค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Not, no</span> – না <span class="wt">(ไม่</span> <span class="wp">মাই)</span></div><div class="wl"><span class="we">Understand</span> – বোঝা <span class="wt">(เข้าใจ</span> <span class="wp">খাও চাই)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">พูดช้าๆ หน่อยค่ะ</span><span class="p">phûut cháa-cháa nàwy khâ</span><span class="bn">ফুৎ ছা ছা নয় খা</span><span class="b">একটু আস্তে বলুন</span><button class="s" data-t="พูดช้าๆ หน่อยค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Speak</span> – কথা বলা <span class="wt">(พูด</span> <span class="wp">ফুৎ)</span></div><div class="wl"><span class="we">Slow</span> – আস্তে, ধীরে <span class="wt">(ช้า</span> <span class="wp">ছা)</span></div><div class="wl"><span class="we">A little (please)</span> – একটু (অনুরোধে) <span class="wt">(หน่อย</span> <span class="wp">নয়)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">พูดอีกครั้งได้ไหมคะ</span><span class="p">phûut ìik khráng dâai mǎi khá</span><span class="bn">ফুৎ ইক খ্রাং দাই মাই খা?</span><span class="b">আরেকবার বলবেন?</span><button class="s" data-t="พูดอีกครั้งได้ไหมคะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Speak</span> – কথা বলা <span class="wt">(พูด</span> <span class="wp">ফুৎ)</span></div><div class="wl"><span class="we">Again, more</span> – আবার, আরও <span class="wt">(อีก</span> <span class="wp">ইক)</span></div><div class="wl"><span class="we">Time (once, twice)</span> – বার <span class="wt">(ครั้ง</span> <span class="wp">খ্রাং)</span></div><div class="wl"><span class="we">Get to, can</span> – পাওয়া, পারা <span class="wt">(ได้</span> <span class="wp">দাই)</span></div><div class="wl"><span class="we">(Question word)</span> – প্রশ্নের শব্দ: কি? <span class="wt">(ไหม</span> <span class="wp">মাই)</span></div><div class="wl"><span class="we">(Polite word in questions, women)</span> – প্রশ্নে মেয়েদের ভদ্রতার শব্দ <span class="wt">(คะ</span> <span class="wp">খা)</span></div></div></details></div>
+<p>শেষের দুটো কথা শেখার সময় সবচেয়ে কাজে লাগবে। থাইরা খুব দ্রুত বলে। আস্তে বলতে বললে খুশি মনেই বলে দেয়।</p>
+<h3><small>৯</small>"আমি", "আপনি" আর নিজের পরিচয়</h3>
+<p>থাইতে "আমি" দুই রকম। মেয়েরা এক শব্দ বলে, ছেলেরা আরেক। "আপনি" অবশ্য সবার জন্য একটাই।</p>
+<div class="big"><div class="tile"><span class="th">ฉัน</span><div class="p">chǎn</div><div class="m">ছান · আমি (মেয়েরা)</div><button class="s" data-t="ฉัน">শুনুন</button></div><div class="tile"><span class="th">ผม</span><div class="p">phǒm</div><div class="m">ফোম · আমি (ছেলেরা)</div><button class="s" data-t="ผม">শুনুন</button></div><div class="tile"><span class="th">คุณ</span><div class="p">khun</div><div class="m">খুন · আপনি, তুমি</div><button class="s" data-t="คุณ">শুনুন</button></div></div>
+<p>অফিসের মতো খুব ভদ্র জায়গায় মেয়েরা "ছান"-এর বদলে বলে <span class="th">ดิฉัน</span> <span class="bn bn-i">(দিছান)</span>। শুরুতে "ছান" দিয়েই চলবে।</p>
+<p><span class="th">คุณ</span> <span class="bn bn-i">(খুন)</span> নামের আগে বসালে হয় "জনাব/বেগম" এর মতো সম্মানের ডাক। যেমন খুন মিতা।</p>
+<div class="rule"><p style="margin:0 0 6px"><b>নাম বলার সূত্র:</b></p><p style="margin:0">আমি + <span class="th">ชื่อ</span> <span class="bn bn-i">(ছু, নাম)</span> + আপনার নাম + খা/খ্রাপ<br/>বাংলার মতো "আমার নাম মিতা" না বলে থাইরা বলে "আমি নাম মিতা"।</p></div>
+<div class="line"><span class="th">ฉันชื่อมิตาค่ะ</span><span class="p">chǎn chûue mí-taa khâ</span><span class="bn">ছান ছু মিতা খা</span><span class="b">আমার নাম মিতা</span><button class="s" data-t="ฉันชื่อมิตาค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">I (women)</span> – আমি (মেয়েরা) <span class="wt">(ฉัน</span> <span class="wp">ছান)</span></div><div class="wl"><span class="we">Name, to be named</span> – নাম, নাম হওয়া <span class="wt">(ชื่อ</span> <span class="wp">ছু)</span></div><div class="wl"><span class="we">Mita</span> – মিতা (নাম) <span class="wt">(มิตา</span> <span class="wp">মিতা)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">ผมชื่อราฮิมครับ</span><span class="p">phǒm chûue raa-him khráp</span><span class="bn">ফোম ছু রাহিম খ্রাপ</span><span class="b">আমার নাম রাহিম (ছেলে)</span><button class="s" data-t="ผมชื่อราฮิมครับ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">I (men)</span> – আমি (ছেলেরা) <span class="wt">(ผม</span> <span class="wp">ফোম)</span></div><div class="wl"><span class="we">Name, to be named</span> – নাম, নাম হওয়া <span class="wt">(ชื่อ</span> <span class="wp">ছু)</span></div><div class="wl"><span class="we">Rahim</span> – রাহিম (নাম) <span class="wt">(ราฮิม</span> <span class="wp">রাহিম)</span></div><div class="wl"><span class="we">(Polite word, men)</span> – ভদ্রতার শব্দ, ছেলেরা বলে <span class="wt">(ครับ</span> <span class="wp">খ্রাপ)</span></div></div></details></div>
+<div class="line"><span class="th">คุณชื่ออะไรคะ</span><span class="p">khun chûue à-rai khá</span><span class="bn">খুন ছু আরাই খা?</span><span class="b">আপনার নাম কী?</span><button class="s" data-t="คุณชื่ออะไรคะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">You</span> – তুমি, আপনি <span class="wt">(คุณ</span> <span class="wp">খুন)</span></div><div class="wl"><span class="we">Name, to be named</span> – নাম, নাম হওয়া <span class="wt">(ชื่อ</span> <span class="wp">ছু)</span></div><div class="wl"><span class="we">What</span> – কী <span class="wt">(อะไร</span> <span class="wp">আরাই)</span></div><div class="wl"><span class="we">(Polite word in questions, women)</span> – প্রশ্নে মেয়েদের ভদ্রতার শব্দ <span class="wt">(คะ</span> <span class="wp">খা)</span></div></div></details></div>
+<p>খেয়াল করুন, "কী" (<span class="th">อะไร</span> <span class="bn bn-i">আরাই</span>) বাক্যের শেষে বসেছে। বাংলাতেও আমরা বলি "আপনার নাম কী?" একই ক্রম!</p>
+<p><b>কোথা থেকে এসেছেন</b></p>
+<div class="line"><span class="th">ฉันมาจากบังกลาเทศค่ะ</span><span class="p">chǎn maa jàak bang-klaa-thêet khâ</span><span class="bn">ছান মা চাক বাংলাথেৎ খা</span><span class="b">আমি বাংলাদেশ থেকে এসেছি</span><button class="s" data-t="ฉันมาจากบังกลาเทศค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">I (women)</span> – আমি (মেয়েরা) <span class="wt">(ฉัน</span> <span class="wp">ছান)</span></div><div class="wl"><span class="we">Come</span> – আসা <span class="wt">(มา</span> <span class="wp">মা)</span></div><div class="wl"><span class="we">From</span> – থেকে <span class="wt">(จาก</span> <span class="wp">চাক)</span></div><div class="wl"><span class="we">Bangladesh</span> – বাংলাদেশ <span class="wt">(บังกลาเทศ</span> <span class="wp">বাংলাথেৎ)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">ฉันเป็นคนบังกลาเทศค่ะ</span><span class="p">chǎn pen khon bang-klaa-thêet khâ</span><span class="bn">ছান পেন খোন বাংলাথেৎ খা</span><span class="b">আমি বাংলাদেশি</span><button class="s" data-t="ฉันเป็นคนบังกลาเทศค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">I (women)</span> – আমি (মেয়েরা) <span class="wt">(ฉัน</span> <span class="wp">ছান)</span></div><div class="wl"><span class="we">Is, be</span> – হওয়া <span class="wt">(เป็น</span> <span class="wp">পেন)</span></div><div class="wl"><span class="we">Person</span> – মানুষ, লোক <span class="wt">(คน</span> <span class="wp">খোন)</span></div><div class="wl"><span class="we">Bangladesh</span> – বাংলাদেশ <span class="wt">(บังกลาเทศ</span> <span class="wp">বাংলাথেৎ)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<p>দ্বিতীয় বাক্যের গঠনটা মজার: "আমি হই মানুষ বাংলাদেশ"। থাইতে বিশেষণ পরে বসে। এ নিয়ে পরে আরও শিখব।</p>
+<p><b>পরিচয় শেষে</b></p>
+<div class="line"><span class="th">ยินดีที่ได้รู้จักค่ะ</span><span class="p">yin-dii thîi dâai rúu-jàk khâ</span><span class="bn">ইনদি থি দাই রু চাক খা</span><span class="b">আপনার সাথে পরিচিত হয়ে খুশি হলাম</span><button class="s" data-t="ยินดีที่ได้รู้จักค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Glad</span> – খুশি <span class="wt">(ยินดี</span> <span class="wp">ইনদি)</span></div><div class="wl"><span class="we">That (which)</span> – যে <span class="wt">(ที่</span> <span class="wp">থি)</span></div><div class="wl"><span class="we">Get to, can</span> – পাওয়া, পারা <span class="wt">(ได้</span> <span class="wp">দাই)</span></div><div class="wl"><span class="we">Know (someone)</span> – চেনা <span class="wt">(รู้จัก</span> <span class="wp">রু চাক)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="th">ยินดีที่ได้รู้จักเช่นกันค่ะ</span><span class="p">yin-dii thîi dâai rúu-jàk chên-kan khâ</span><span class="bn">ইনদি থি দাই রু চাক ছেন কান খা</span><span class="b">আমিও খুশি হলাম</span><button class="s" data-t="ยินดีที่ได้รู้จักเช่นกันค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Glad</span> – খুশি <span class="wt">(ยินดี</span> <span class="wp">ইনদি)</span></div><div class="wl"><span class="we">That (which)</span> – যে <span class="wt">(ที่</span> <span class="wp">থি)</span></div><div class="wl"><span class="we">Get to, can</span> – পাওয়া, পারা <span class="wt">(ได้</span> <span class="wp">দাই)</span></div><div class="wl"><span class="we">Know (someone)</span> – চেনা <span class="wt">(รู้จัก</span> <span class="wp">রু চাক)</span></div><div class="wl"><span class="we">Likewise, too</span> – আপনাকেও, একইভাবে <span class="wt">(เช่นกัน</span> <span class="wp">ছেন কান)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<h3><small>১০</small>একটা ছোট কথোপকথন</h3>
+<p>মিতা বাংলাদেশ থেকে ব্যাংকক বেড়াতে গেছে। হোটেলের পাশের দোকানে পরিচয় হলো থাই মেয়ে প্লয়ের সাথে। পুরো কথাটা লাইন ধরে শুনুন, তারপর নিজে জোরে জোরে বলুন।</p>
+<div class="line"><span class="who">প্লয়</span><span class="th">สวัสดีค่ะ</span><span class="p">sà-wàt-dii khâ</span><span class="bn">সাওয়াৎদি খা</span><span class="b">নমস্কার।</span><button class="s" data-t="สวัสดีค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Hello / Goodbye</span> – নমস্কার, শুভেচ্ছা <span class="wt">(สวัสดี</span> <span class="wp">সাওয়াৎদি)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="who">মিতা</span><span class="th">สวัสดีค่ะ คุณชื่ออะไรคะ</span><span class="p">sà-wàt-dii khâ. khun chûue à-rai khá?</span><span class="bn">সাওয়াৎদি খা। খুন ছু আরাই খা?</span><span class="b">নমস্কার। আপনার নাম কী?</span><button class="s" data-t="สวัสดีค่ะ คุณชื่ออะไรคะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Hello / Goodbye</span> – নমস্কার, শুভেচ্ছা <span class="wt">(สวัสดี</span> <span class="wp">সাওয়াৎদি)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div><div class="wl"><span class="we">You</span> – তুমি, আপনি <span class="wt">(คุณ</span> <span class="wp">খুন)</span></div><div class="wl"><span class="we">Name, to be named</span> – নাম, নাম হওয়া <span class="wt">(ชื่อ</span> <span class="wp">ছু)</span></div><div class="wl"><span class="we">What</span> – কী <span class="wt">(อะไร</span> <span class="wp">আরাই)</span></div><div class="wl"><span class="we">(Polite word in questions, women)</span> – প্রশ্নে মেয়েদের ভদ্রতার শব্দ <span class="wt">(คะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="who">প্লয়</span><span class="th">ฉันชื่อพลอยค่ะ แล้วคุณล่ะคะ</span><span class="p">chǎn chûue phlawy khâ. láew khun lâ khá?</span><span class="bn">ছান ছু ফ্লয় খা। লেও খুন লা খা?</span><span class="b">আমার নাম প্লয়। আর আপনার?</span><button class="s" data-t="ฉันชื่อพลอยค่ะ แล้วคุณล่ะคะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">I (women)</span> – আমি (মেয়েরা) <span class="wt">(ฉัน</span> <span class="wp">ছান)</span></div><div class="wl"><span class="we">Name, to be named</span> – নাম, নাম হওয়া <span class="wt">(ชื่อ</span> <span class="wp">ছু)</span></div><div class="wl"><span class="we">Ploy</span> – প্লয় (নাম, মানে "রত্ন") <span class="wt">(พลอย</span> <span class="wp">ফ্লয়)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div><div class="wl"><span class="we">And, then</span> – আর, তারপর <span class="wt">(แล้ว</span> <span class="wp">লেও)</span></div><div class="wl"><span class="we">You</span> – তুমি, আপনি <span class="wt">(คุณ</span> <span class="wp">খুন)</span></div><div class="wl"><span class="we">(And…? word)</span> – তাহলে…? (প্রশ্ন ফিরিয়ে দেওয়া) <span class="wt">(ล่ะ</span> <span class="wp">লা)</span></div><div class="wl"><span class="we">(Polite word in questions, women)</span> – প্রশ্নে মেয়েদের ভদ্রতার শব্দ <span class="wt">(คะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="who">মিতা</span><span class="th">ฉันชื่อมิตาค่ะ ฉันมาจากบังกลาเทศค่ะ</span><span class="p">chǎn chûue mí-taa khâ. chǎn maa jàak bang-klaa-thêet khâ</span><span class="bn">ছান ছু মিতা খা। ছান মা চাক বাংলাথেৎ খা।</span><span class="b">আমার নাম মিতা। আমি বাংলাদেশ থেকে এসেছি।</span><button class="s" data-t="ฉันชื่อมิตาค่ะ ฉันมาจากบังกลาเทศค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">I (women)</span> – আমি (মেয়েরা) <span class="wt">(ฉัน</span> <span class="wp">ছান)</span></div><div class="wl"><span class="we">Name, to be named</span> – নাম, নাম হওয়া <span class="wt">(ชื่อ</span> <span class="wp">ছু)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div><div class="wl"><span class="we">Come</span> – আসা <span class="wt">(มา</span> <span class="wp">মা)</span></div><div class="wl"><span class="we">From</span> – থেকে <span class="wt">(จาก</span> <span class="wp">চাক)</span></div><div class="wl"><span class="we">Bangladesh</span> – বাংলাদেশ <span class="wt">(บังกลาเทศ</span> <span class="wp">বাংলাথেৎ)</span></div></div></details></div>
+<div class="line"><span class="who">প্লয়</span><span class="th">ยินดีที่ได้รู้จักค่ะ สบายดีไหมคะ</span><span class="p">yin-dii thîi dâai rúu-jàk khâ. sà-baai dii mǎi khá?</span><span class="bn">ইনদি থি দাই রু চাক খা। সাবাই দি মাই খা?</span><span class="b">পরিচিত হয়ে খুশি হলাম। কেমন আছেন?</span><button class="s" data-t="ยินดีที่ได้รู้จักค่ะ สบายดีไหมคะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Glad</span> – খুশি <span class="wt">(ยินดี</span> <span class="wp">ইনদি)</span></div><div class="wl"><span class="we">That (which)</span> – যে <span class="wt">(ที่</span> <span class="wp">থি)</span></div><div class="wl"><span class="we">Get to, can</span> – পাওয়া, পারা <span class="wt">(ได้</span> <span class="wp">দাই)</span></div><div class="wl"><span class="we">Know (someone)</span> – চেনা <span class="wt">(รู้จัก</span> <span class="wp">রু চাক)</span></div><div class="wl"><span class="we">Comfortable, well</span> – আরামে, ভালো <span class="wt">(สบาย</span> <span class="wp">সাবাই)</span></div><div class="wl"><span class="we">Good</span> – ভালো <span class="wt">(ดี</span> <span class="wp">দি)</span></div><div class="wl"><span class="we">(Question word)</span> – প্রশ্নের শব্দ: কি? <span class="wt">(ไหม</span> <span class="wp">মাই)</span></div></div></details></div>
+<div class="line"><span class="who">মিতা</span><span class="th">สบายดีค่ะ ขอบคุณค่ะ</span><span class="p">sà-baai dii khâ. khàwp-khun khâ</span><span class="bn">সাবাই দি খা। খোপ খুন খা।</span><span class="b">ভালো আছি। ধন্যবাদ।</span><button class="s" data-t="สบายดีค่ะ ขอบคุณค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Comfortable, well</span> – আরামে, ভালো <span class="wt">(สบาย</span> <span class="wp">সাবাই)</span></div><div class="wl"><span class="we">Good</span> – ভালো <span class="wt">(ดี</span> <span class="wp">দি)</span></div><div class="wl"><span class="we">Thank you</span> – ধন্যবাদ <span class="wt">(ขอบคุณ</span> <span class="wp">খোপ খুন)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<div class="line"><span class="who">প্লয়</span><span class="th">ไม่เป็นไรค่ะ โชคดีนะคะ</span><span class="p">mâi pen rai khâ. chôok dii ná khá</span><span class="bn">মাই পেন রাই খা। ছোক দি না খা।</span><span class="b">ঠিক আছে। ভালো থাকবেন।</span><button class="s" data-t="ไม่เป็นไรค่ะ โชคดีนะคะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Not, no</span> – না <span class="wt">(ไม่</span> <span class="wp">মাই)</span></div><div class="wl"><span class="we">Is, be</span> – হওয়া <span class="wt">(เป็น</span> <span class="wp">পেন)</span></div><div class="wl"><span class="we">What, anything</span> – কিছু <span class="wt">(ไร</span> <span class="wp">রাই)</span></div><div class="wl"><span class="we">Good luck</span> – শুভকামনা <span class="wt">(โชคดี</span> <span class="wp">ছোক দি)</span></div><div class="wl"><span class="we">(Soft word)</span> – কথা নরম করার শব্দ: "কেমন" <span class="wt">(นะ</span> <span class="wp">না)</span></div></div></details></div>
+<div class="line"><span class="who">মিতা</span><span class="th">ลาก่อนค่ะ</span><span class="p">laa-kàwn khâ</span><span class="bn">লা কোন খা</span><span class="b">বিদায়।</span><button class="s" data-t="ลาก่อนค่ะ">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Goodbye</span> – বিদায় <span class="wt">(ลาก่อน</span> <span class="wp">লা কোন)</span></div><div class="wl"><span class="we">(Polite word, women)</span> – ভদ্রতার শব্দ, মেয়েরা বলে <span class="wt">(ค่ะ</span> <span class="wp">খা)</span></div></div></details></div>
+<p>শেষের দিকে প্লয় বলল <span class="th">นะ</span> <span class="bn bn-i">(না)</span>। এটা বাংলার "না" নয়! কথাকে মিষ্টি আর আন্তরিক করতে থাইরা এটা জোড়ে। অনেকটা আমাদের "কেমন" এর মতো: "ভালো থাকবেন, কেমন?"</p>
+<h3><small>১১</small>ওয়াই: হাত জোড় করে সালাম</h3>
+<p>থাইরা দেখা হলে হাত মেলায় না। বুকের সামনে দুই হাতের তালু জোড় করে মাথা একটু নোয়ায়। একে বলে <span class="th">ไหว้</span> <span class="bn bn-i">(ওয়াই)</span>। সাথে বলে "সাওয়াৎদি খা/খ্রাপ"।</p>
+<div class="box"><p style="margin:0">• <b>বড়দের বা সম্মানিত কাউকে:</b> হাত একটু ওপরে, আঙুলের আগা নাকের কাছে, মাথা একটু বেশি নোয়ানো।<br/>• <b>সমবয়সী কাউকে:</b> হাত বুকের কাছে, মাথা হালকা নোয়ানো।<br/>• <b>কেউ ওয়াই দিলে:</b> ফিরিয়ে দেওয়াই ভদ্রতা। তবে দোকানের কর্মী বা ছোটরা ওয়াই দিলে শুধু হাসিমুখে মাথা নাড়লেও চলে।<br/>• <b>ধন্যবাদ বা দুঃখিত বলার সময়ও</b> ওয়াই দেওয়া যায়।</p></div>
+<p>থাইল্যান্ডকে বলা হয় "হাসির দেশ"। কথা বলার সময় একটা হাসি রাখুন। ভুল উচ্চারণও হাসিমুখে বললে থাইরা খুশি হয়েই সাহায্য করে।</p>
+<h3><small>১২</small>বাংলাভাষীদের সাধারণ ভুল</h3>
+<div class="box"><p style="margin:0">• <b>খা/খ্রাপ ভুলে যাওয়া।</b> এগুলো ছাড়া কথা একটু রুক্ষ শোনায়। অভ্যাস করুন, প্রায় প্রতিটা বাক্যের শেষে।<br/>• <b>মেয়ে হয়ে "খ্রাপ" বলা, বা ছেলে হয়ে "খা"।</b> নিজের অনুযায়ী বলবেন, শ্রোতা অনুযায়ী নয়।<br/>• <b>ph-কে ইংরেজি f পড়া।</b> Phuket = ফুকেৎ, Phi Phi = ফি ফি। জোরে বাতাসের "প"।<br/>• <b>শেষের ক/ৎ/প জোরে বলা।</b> "সাওয়াটদি" না, আলতো "সাওয়াৎদি"।<br/>• <b>সব শব্দ এক সুরে বলা।</b> বাংলার মতো সমান গলায় বললে "মাই" (না) আর "মাই" (নতুন) গুলিয়ে যায়।</p></div>
+<h3><small>১৩</small>অনুশীলন</h3>
+<p><b>অনুশীলন ১: শুনে বলুন কোন সুর।</b> আগে উত্তর দেখবেন না। বোতাম চেপে শুনুন, তারপর খাতায় লিখুন: সমান, নিচু, নামা, উঁচু না ওঠা।</p>
+<div class="line"><span>ক)</span><button class="s" data-t="ไม่">শুনুন</button><span>খ)</span><button class="s" data-t="ใหม่">শুনুন</button><span>গ)</span><button class="s" data-t="ม้า">শুনুন</button></div>
+<div class="line"><span>ঘ)</span><button class="s" data-t="หมา">শুনুন</button><span>ঙ)</span><button class="s" data-t="มา">শুনুন</button><span>চ)</span><button class="s" data-t="ไม้">শুনুন</button></div>
+<details class="ans"><summary>উত্তর দেখুন</summary><p>ক) <span class="th">ไม่</span> <span class="bn bn-i">(মাই)</span> mâi, নামা সুর (না)<br/>খ) <span class="th">ใหม่</span> <span class="bn bn-i">(মাই)</span> mài, নিচু সুর (নতুন)<br/>গ) <span class="th">ม้า</span> <span class="bn bn-i">(মা)</span> máa, উঁচু সুর (ঘোড়া)<br/>ঘ) <span class="th">หมา</span> <span class="bn bn-i">(মা)</span> mǎa, ওঠা সুর (কুকুর)<br/>ঙ) <span class="th">มา</span> <span class="bn bn-i">(মা)</span> maa, সমান সুর (আসা)<br/>চ) <span class="th">ไม้</span> <span class="bn bn-i">(মাই)</span> máai, উঁচু সুর (কাঠ)</p></details>
+<p><b>অনুশীলন ২: কোন কথাটা বলবেন?</b> একজন মেয়ে হিসেবে প্রতিটা অবস্থায় থাইতে কী বলবেন, খাতায় লিখুন।</p>
+<ol class="ex"><li>দোকানে ঢুকে দোকানিকে সালাম দেবেন।</li><li>কেউ আপনাকে ধন্যবাদ দিল।</li><li>ভিড়ে ভুল করে কারো গায়ে ধাক্কা লাগল।</li><li>কেউ খুব দ্রুত কিছু বলল, আপনি বোঝেননি।</li><li>কেউ জানতে চাইল আপনি কেমন আছেন।</li><li>বিদায় নেবেন।</li></ol>
+<details class="ans"><summary>উত্তর দেখুন</summary><div class="line"><span class="th">สวัสดีค่ะ</span><span class="p">sà-wàt-dii khâ</span><span class="bn">সাওয়াৎদি খা</span><span class="b">১. নমস্কার</span><button class="s" data-t="สวัสดีค่ะ">শুনুন</button></div><div class="line"><span class="th">ไม่เป็นไรค่ะ</span><span class="p">mâi pen rai khâ</span><span class="bn">মাই পেন রাই খা</span><span class="b">২. কোনো সমস্যা নেই</span><button class="s" data-t="ไม่เป็นไรค่ะ">শুনুন</button></div><div class="line"><span class="th">ขอโทษค่ะ</span><span class="p">khǎw-thôot khâ</span><span class="bn">খো থোৎ খা</span><span class="b">৩. দুঃখিত</span><button class="s" data-t="ขอโทษค่ะ">শুনুন</button></div><div class="line"><span class="th">ไม่เข้าใจค่ะ พูดช้าๆ หน่อยค่ะ</span><span class="p">mâi khâo-jai khâ. phûut cháa-cháa nàwy khâ</span><span class="bn">মাই খাও চাই খা। ফুৎ ছা ছা নয় খা।</span><span class="b">৪. বুঝিনি, একটু আস্তে বলুন</span><button class="s" data-t="ไม่เข้าใจค่ะ พูดช้าๆ หน่อยค่ะ">শুনুন</button></div><div class="line"><span class="th">สบายดีค่ะ ขอบคุณค่ะ</span><span class="p">sà-baai dii khâ. khàwp-khun khâ</span><span class="bn">সাবাই দি খা। খোপ খুন খা।</span><span class="b">৫. ভালো আছি, ধন্যবাদ</span><button class="s" data-t="สบายดีค่ะ ขอบคุณค่ะ">শুনুন</button></div><div class="line"><span class="th">ลาก่อนค่ะ</span><span class="p">laa-kàwn khâ</span><span class="bn">লা কোন খা</span><span class="b">৬. বিদায় (বা সাওয়াৎদি খা)</span><button class="s" data-t="ลาก่อนค่ะ">শুনুন</button></div></details>
+<p><b>অনুশীলন ৩: ছেলেদের ভাষায় বদলান।</b> রাহিম এই কথাগুলো কীভাবে বলবে?</p>
+<ol class="ex"><li>ฉันชื่อ... ค่ะ (আমার নাম…)</li><li>ขอบคุณค่ะ (ধন্যবাদ)</li><li>สบายดีไหมคะ (কেমন আছেন?)</li></ol>
+<details class="ans"><summary>উত্তর দেখুন</summary><div class="line"><span class="th">ผมชื่อราฮิมครับ</span><span class="p">phǒm chûue raa-him khráp</span><span class="bn">ফোম ছু রাহিম খ্রাপ</span><span class="b">১. "ছান" হলো "ফোম", "খা" হলো "খ্রাপ"</span><button class="s" data-t="ผมชื่อราฮิมครับ">শুনুন</button></div><div class="line"><span class="th">ขอบคุณครับ</span><span class="p">khàwp-khun khráp</span><span class="bn">খোপ খুন খ্রাপ</span><span class="b">২. ধন্যবাদ</span><button class="s" data-t="ขอบคุณครับ">শুনুন</button></div><div class="line"><span class="th">สบายดีไหมครับ</span><span class="p">sà-baai dii mǎi khráp</span><span class="bn">সাবাই দি মাই খ্রাপ?</span><span class="b">৩. প্রশ্নেও ছেলেরা "খ্রাপ"ই বলে</span><button class="s" data-t="สบายดีไหมครับ">শুনুন</button></div></details>
+<p><b>অনুশীলন ৪: নিজের পরিচয় দিন।</b> নিচের তিন লাইনে নিজের নাম বসিয়ে জোরে জোরে তিনবার বলুন:</p>
+<div class="box"><p style="margin:0"><span class="th">สวัสดีค่ะ</span> <span class="bn bn-i">(সাওয়াৎদি খা)</span><br/><span class="th">ฉันชื่อ ... ค่ะ</span> <span class="bn bn-i">(ছান ছু (আপনার নাম) খা)</span><br/><span class="th">ฉันมาจากบังกลาเทศค่ะ</span> <span class="bn bn-i">(ছান মা চাক বাংলাথেৎ খা)</span></p></div>
+<p><b>অনুশীলন ৫: জোরে জোরে পড়ুন।</b> প্রতিটা তিনবার বলুন, তারপর শুনে মিলিয়ে নিন।</p>
+<div class="line"><span class="th">ไม้ใหม่ไม่ไหม้ไหม</span><span class="p">máai mài mâi mâi mǎi</span><span class="bn">মাই মাই মাই মাই মাই?</span><span class="b">নতুন কাঠ পোড়ে না, তাই না?</span><button class="s" data-t="ไม้ใหม่ไม่ไหม้ไหม">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Wood</span> – কাঠ <span class="wt">(ไม้</span> <span class="wp">মাই)</span></div><div class="wl"><span class="we">New, again</span> – নতুন, আবার <span class="wt">(ใหม่</span> <span class="wp">মাই)</span></div><div class="wl"><span class="we">Not, no</span> – না <span class="wt">(ไม่</span> <span class="wp">মাই)</span></div><div class="wl"><span class="we">Burn</span> – পোড়া <span class="wt">(ไหม้</span> <span class="wp">মাই)</span></div><div class="wl"><span class="we">(Question word)</span> – প্রশ্নের শব্দ: কি? <span class="wt">(ไหม</span> <span class="wp">মাই)</span></div></div></details></div>
+<div class="line"><span class="th">ไก่ไข่</span><span class="p">kài khài</span><span class="bn">কাই খাই</span><span class="b">ডিম পাড়া মুরগি</span><button class="s" data-t="ไก่ไข่">শুনুন</button><details class="wm"><summary>শব্দার্থ</summary><div><div class="wl"><span class="we">Chicken</span> – মুরগি <span class="wt">(ไก่</span> <span class="wp">কাই)</span></div><div class="wl"><span class="we">Egg</span> – ডিম <span class="wt">(ไข่</span> <span class="wp">খাই)</span></div></div></details></div>
+<h3><small>১৪</small>এই অধ্যায়ে যা শিখলাম</h3>
+<div class="box"><p style="margin:0">• থাইতে ক্রিয়া বদলায় না, আর অনেক শব্দ বাংলার আত্মীয় (ভাষা = ফাসা)।<br/>• পাঁচটা সুর: সমান, নিচু, নামা, উঁচু, ওঠা। সুর বদলালে মানে বদলায়।<br/>• ক/খ, ত/থ, প/ফ, চ/ছ আলাদা ধ্বনি, ঠিক বাংলার মতো। ph = জোরে "প", ইংরেজি f নয়।<br/>• শব্দের শেষে ক/ৎ/প আধখানা উচ্চারণ হয়।<br/>• মেয়েরা বলে খা, ছেলেরা বলে খ্রাপ। প্রশ্ন বানাতে শেষে "মাই" (ไหม)।<br/>• সাওয়াৎদি, খোপ খুন, খো থোৎ, মাই পেন রাই: চারটা জাদুর কথা।<br/>• নাম বলা: ছান ছু … খা (মেয়ে) / ফোম ছু … খ্রাপ (ছেলে)।</p></div>
+<p>পরের অধ্যায়ে আমরা থাই সংখ্যা শিখব: এক থেকে লাখ পর্যন্ত। বাজারে দাম জিজ্ঞেস করা আর দরদাম করার জন্য এটাই সবচেয়ে দরকারি।</p>
+    </div>
+    <div class="ch-end">— অধ্যায় এক শেষ —<br><a href="#toc">↑ সূচিপত্রে ফিরুন</a></div>
+  </article>
+
+  <article class="chapter" id="kosh">
+    <div class="ch-head">
+      <div class="orn">✦</div>
+      <div class="label">পরিশিষ্ট</div>
+      <h2>শব্দকোষ</h2>
+      <div class="ch-meta"><span>এই বইয়ের ৯৭টা শব্দ ও কথা, ইংরেজি উচ্চারণের ক্রমে</span></div>
+    </div>
+    <div class="ch-body kosh-body">
+      <p>বইয়ে যত থাই শব্দ এসেছে, সব এখানে এক জায়গায়। বাংলা মানে, বাংলা উচ্চারণ, ইংরেজি উচ্চারণ বা থাই অক্ষর, যেকোনোটা লিখে খুঁজুন। পাশের অধ্যায়ে চাপলে সেই অধ্যায়ে চলে যাবে।</p>
+      <input id="koshQ" type="search" placeholder="খুঁজুন: পানি, naam, নাম, น้ำ …" aria-label="শব্দকোষে খুঁজুন">
+      <p id="koshN" class="kn"></p>
+      <div id="koshList">
+<div class="kr" data-s="อะไร What arai à-rai আরাই কী"><span class="kz">อะไร</span><span class="kp">à-rai</span><span class="kb">আরাই</span><span class="km"><span class="ke">What</span> – কী</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="อะไร">শুনুন</button></div>
+<div class="kr" data-s="อร่อย Tasty aroi à-ròi আরয় মজা (খাবার)"><span class="kz">อร่อย</span><span class="kp">à-ròi</span><span class="kb">আরয়</span><span class="km"><span class="ke">Tasty</span> – মজা (খাবার)</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="อร่อย">শুনুন</button></div>
+<div class="kr" data-s="บ้าน House baan bâan বান বাড়ি"><span class="kz">บ้าน</span><span class="kp">bâan</span><span class="kb">বান</span><span class="km"><span class="ke">House</span> – বাড়ি</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="บ้าน">শুনুন</button></div>
+<div class="kr" data-s="บาท Baht(money) baat bàat বাৎ বাত (থাই টাকা)"><span class="kz">บาท</span><span class="kp">bàat</span><span class="kb">বাৎ</span><span class="km"><span class="ke">Baht (money)</span> – বাত (থাই টাকা)</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="บาท">শুনুন</button></div>
+<div class="kr" data-s="บังกลาเทศ Bangladesh bangklaatheet bang-klaa-thêet বাংলাথেৎ বাংলাদেশ"><span class="kz">บังกลาเทศ</span><span class="kp">bang-klaa-thêet</span><span class="kb">বাংলাথেৎ</span><span class="km"><span class="ke">Bangladesh</span> – বাংলাদেশ</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="บังกลาเทศ">শুনুন</button></div>
+<div class="kr" data-s="ช้า Slow chaa cháa ছা আস্তে, ধীরে"><span class="kz">ช้า</span><span class="kp">cháa</span><span class="kb">ছা</span><span class="km"><span class="ke">Slow</span> – আস্তে, ধীরে</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ช้า">শুনুন</button></div>
+<div class="kr" data-s="ใช่ Yes,right chai châi ছাই হ্যাঁ, ঠিক"><span class="kz">ใช่</span><span class="kp">châi</span><span class="kb">ছাই</span><span class="km"><span class="ke">Yes, right</span> – হ্যাঁ, ঠিক</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ใช่">শুনুন</button></div>
+<div class="kr" data-s="ฉัน I(women) chan chǎn ছান আমি (মেয়েরা)"><span class="kz">ฉัน</span><span class="kp">chǎn</span><span class="kb">ছান</span><span class="km"><span class="ke">I (women)</span> – আমি (মেয়েরা)</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ฉัน">শুনুন</button></div>
+<div class="kr" data-s="ฉันเป็นคนบังกลาเทศ IamBangladeshi chanpenkhonbangklaatheet chǎn pen khon bang-klaa-thêet ছান পেন খোন বাংলাথেৎ আমি বাংলাদেশি"><span class="kz">ฉันเป็นคนบังกลาเทศ</span><span class="kp">chǎn pen khon bang-klaa-thêet</span><span class="kb">ছান পেন খোন বাংলাথেৎ</span><span class="km"><span class="ke">I am Bangladeshi</span> – আমি বাংলাদেশি</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ฉันเป็นคนบังกลาเทศ">শুনুন</button></div>
+<div class="kr" data-s="เช่นกัน Likewise chenkan chên-kan ছেন কান আপনাকেও, একইভাবে"><span class="kz">เช่นกัน</span><span class="kp">chên-kan</span><span class="kb">ছেন কান</span><span class="km"><span class="ke">Likewise</span> – আপনাকেও, একইভাবে</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="เช่นกัน">শুনুন</button></div>
+<div class="kr" data-s="ชีวิต Life chiiwit chii-wít ছিউইৎ জীবন"><span class="kz">ชีวิต</span><span class="kp">chii-wít</span><span class="kb">ছিউইৎ</span><span class="km"><span class="ke">Life</span> – জীবন</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ชีวิต">শুনুন</button></div>
+<div class="kr" data-s="โชคดี Goodluck chookdii chôok dii ছোক দি শুভকামনা"><span class="kz">โชคดี</span><span class="kp">chôok dii</span><span class="kb">ছোক দি</span><span class="km"><span class="ke">Good luck</span> – শুভকামনা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="โชคดี">শুনুন</button></div>
+<div class="kr" data-s="ชื่อ Name chuue chûue ছু নাম, নাম হওয়া"><span class="kz">ชื่อ</span><span class="kp">chûue</span><span class="kb">ছু</span><span class="km"><span class="ke">Name</span> – নাম, নাম হওয়া</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ชื่อ">শুনুন</button></div>
+<div class="kr" data-s="ได้ Can,getto daai dâai দাই পারা, পাওয়া"><span class="kz">ได้</span><span class="kp">dâai</span><span class="kb">দাই</span><span class="km"><span class="ke">Can, get to</span> – পারা, পাওয়া</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ได้">শুনুন</button></div>
+<div class="kr" data-s="ดิฉัน I(women,formal) dichan dì-chǎn দিছান আমি (মেয়েরা, খুব ভদ্রভাবে)"><span class="kz">ดิฉัน</span><span class="kp">dì-chǎn</span><span class="kb">দিছান</span><span class="km"><span class="ke">I (women, formal)</span> – আমি (মেয়েরা, খুব ভদ্রভাবে)</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ดิฉัน">শুনুন</button></div>
+<div class="kr" data-s="ดี Good dii dii দি ভালো"><span class="kz">ดี</span><span class="kp">dii</span><span class="kb">দি</span><span class="km"><span class="ke">Good</span> – ভালো</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ดี">শুনুন</button></div>
+<div class="kr" data-s="ไฟ Fire,light fai fai ফাই আগুন, বাতি"><span class="kz">ไฟ</span><span class="kp">fai</span><span class="kb">ফাই</span><span class="km"><span class="ke">Fire, light</span> – আগুন, বাতি</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไฟ">শুনুন</button></div>
+<div class="kr" data-s="หิว Hungry hiw hǐw হিউ ক্ষুধা লাগা"><span class="kz">หิว</span><span class="kp">hǐw</span><span class="kb">হিউ</span><span class="km"><span class="ke">Hungry</span> – ক্ষুধা লাগা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="หิว">শুনুন</button></div>
+<div class="kr" data-s="อีกครั้ง Oncemore iikkhrang ìik khráng ইক খ্রাং আরেকবার"><span class="kz">อีกครั้ง</span><span class="kp">ìik khráng</span><span class="kb">ইক খ্রাং</span><span class="km"><span class="ke">Once more</span> – আরেকবার</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="อีกครั้ง">শুনুন</button></div>
+<div class="kr" data-s="จาก From jaak jàak চাক থেকে"><span class="kz">จาก</span><span class="kp">jàak</span><span class="kb">চাক</span><span class="km"><span class="ke">From</span> – থেকে</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="จาก">শুনুন</button></div>
+<div class="kr" data-s="ใจ Heart,mind jai jai চাই মন"><span class="kz">ใจ</span><span class="kp">jai</span><span class="kb">চাই</span><span class="km"><span class="ke">Heart, mind</span> – মন</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ใจ">শুনুন</button></div>
+<div class="kr" data-s="ไก่ Chicken kai kài কাই মুরগি"><span class="kz">ไก่</span><span class="kp">kài</span><span class="kb">কাই</span><span class="km"><span class="ke">Chicken</span> – মুরগি</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไก่">শুনুন</button></div>
+<div class="kr" data-s="ไก่ไข่ Layinghen kaikhai kài khài কাই খাই ডিম পাড়া মুরগি"><span class="kz">ไก่ไข่</span><span class="kp">kài khài</span><span class="kb">কাই খাই</span><span class="km"><span class="ke">Laying hen</span> – ডিম পাড়া মুরগি</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไก่ไข่">শুনুন</button></div>
+<div class="kr" data-s="กัน Eachother kan kan কান একে অপরকে"><span class="kz">กัน</span><span class="kp">kan</span><span class="kb">কান</span><span class="km"><span class="ke">Each other</span> – একে অপরকে</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="กัน">শুনুন</button></div>
+<div class="kr" data-s="กรุณา Please(formal) karunaa kà-rú-naa কারুনা দয়া করে (বাংলার &quot;করুণা&quot;)"><span class="kz">กรุณา</span><span class="kp">kà-rú-naa</span><span class="kb">কারুনা</span><span class="km"><span class="ke">Please (formal)</span> – দয়া করে (বাংলার "করুণা")</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="กรุณา">শুনুন</button></div>
+<div class="kr" data-s="ค่ะ (Politeword,women) kha khâ খা ভদ্রতার শব্দ (মেয়েরা); হ্যাঁ"><span class="kz">ค่ะ</span><span class="kp">khâ</span><span class="kb">খা</span><span class="km"><span class="ke">(Polite word, women)</span> – ভদ্রতার শব্দ (মেয়েরা); হ্যাঁ</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ค่ะ">শুনুন</button></div>
+<div class="kr" data-s="คะ (Politewordinquestions,women) kha khá খা প্রশ্নে মেয়েদের ভদ্রতার শব্দ"><span class="kz">คะ</span><span class="kp">khá</span><span class="kb">খা</span><span class="km"><span class="ke">(Polite word in questions, women)</span> – প্রশ্নে মেয়েদের ভদ্রতার শব্দ</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="คะ">শুনুন</button></div>
+<div class="kr" data-s="ข้าว Rice khaao khâao খাও ভাত, চাল"><span class="kz">ข้าว</span><span class="kp">khâao</span><span class="kb">খাও</span><span class="km"><span class="ke">Rice</span> – ভাত, চাল</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ข้าว">শুনুন</button></div>
+<div class="kr" data-s="ไข่ Egg khai khài খাই ডিম"><span class="kz">ไข่</span><span class="kp">khài</span><span class="kb">খাই</span><span class="km"><span class="ke">Egg</span> – ডিম</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไข่">শুনুন</button></div>
+<div class="kr" data-s="เข้า Enter khao khâo খাও ঢোকা"><span class="kz">เข้า</span><span class="kp">khâo</span><span class="kb">খাও</span><span class="km"><span class="ke">Enter</span> – ঢোকা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="เข้า">শুনুন</button></div>
+<div class="kr" data-s="เข้าใจ Understand khaojai khâo-jai খাও চাই বোঝা"><span class="kz">เข้าใจ</span><span class="kp">khâo-jai</span><span class="kb">খাও চাই</span><span class="km"><span class="ke">Understand</span> – বোঝা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="เข้าใจ">শুনুন</button></div>
+<div class="kr" data-s="ขอบคุณ Thankyou khawpkhun khàwp-khun খোপ খুন ধন্যবাদ"><span class="kz">ขอบคุณ</span><span class="kp">khàwp-khun</span><span class="kb">খোপ খুন</span><span class="km"><span class="ke">Thank you</span> – ধন্যবাদ</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ขอบคุณ">শুনুন</button></div>
+<div class="kr" data-s="ขอบคุณมาก Thankyouverymuch khawpkhunmaak khàwp-khun mâak খোপ খুন মাক অনেক ধন্যবাদ"><span class="kz">ขอบคุณมาก</span><span class="kp">khàwp-khun mâak</span><span class="kb">খোপ খুন মাক</span><span class="km"><span class="ke">Thank you very much</span> – অনেক ধন্যবাদ</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ขอบคุณมาก">শুনুন</button></div>
+<div class="kr" data-s="ขอโทษ Sorry,excuseme khawthoot khǎw-thôot খো থোৎ দুঃখিত, মাফ করবেন"><span class="kz">ขอโทษ</span><span class="kp">khǎw-thôot</span><span class="kb">খো থোৎ</span><span class="km"><span class="ke">Sorry, excuse me</span> – দুঃখিত, মাফ করবেন</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ขอโทษ">শুনুন</button></div>
+<div class="kr" data-s="คน Person khon khon খোন মানুষ, লোক"><span class="kz">คน</span><span class="kp">khon</span><span class="kb">খোন</span><span class="km"><span class="ke">Person</span> – মানুষ, লোক</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="คน">শুনুন</button></div>
+<div class="kr" data-s="ครับ (Politeword,men) khrap khráp খ্রাপ ভদ্রতার শব্দ (ছেলেরা); হ্যাঁ"><span class="kz">ครับ</span><span class="kp">khráp</span><span class="kb">খ্রাপ</span><span class="km"><span class="ke">(Polite word, men)</span> – ভদ্রতার শব্দ (ছেলেরা); হ্যাঁ</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ครับ">শুনুন</button></div>
+<div class="kr" data-s="คุณ You khun khun খুন তুমি, আপনি"><span class="kz">คุณ</span><span class="kp">khun</span><span class="kb">খুন</span><span class="km"><span class="ke">You</span> – তুমি, আপনি</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="คุณ">শুনুন</button></div>
+<div class="kr" data-s="ล่ะ (And…?word) la lâ লা তাহলে…? (প্রশ্ন ফিরিয়ে দেওয়া)"><span class="kz">ล่ะ</span><span class="kp">lâ</span><span class="kb">লা</span><span class="km"><span class="ke">(And…? word)</span> – তাহলে…? (প্রশ্ন ফিরিয়ে দেওয়া)</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ล่ะ">শুনুন</button></div>
+<div class="kr" data-s="ลา Leave,saygoodbye laa laa লা বিদায় নেওয়া"><span class="kz">ลา</span><span class="kp">laa</span><span class="kb">লা</span><span class="km"><span class="ke">Leave, say goodbye</span> – বিদায় নেওয়া</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ลา">শুনুন</button></div>
+<div class="kr" data-s="ลาก่อน Goodbye laakawn laa-kàwn লা কোন বিদায়"><span class="kz">ลาก่อน</span><span class="kp">laa-kàwn</span><span class="kb">লা কোন</span><span class="km"><span class="ke">Goodbye</span> – বিদায়</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ลาก่อน">শুনুন</button></div>
+<div class="kr" data-s="แล้ว And,then laew láew লেও আর, তারপর"><span class="kz">แล้ว</span><span class="kp">láew</span><span class="kb">লেও</span><span class="km"><span class="ke">And, then</span> – আর, তারপর</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="แล้ว">শুনুন</button></div>
+<div class="kr" data-s="แล้วคุณล่ะ Andyou? laewkhunla láew khun lâ লেও খুন লা আর আপনি?"><span class="kz">แล้วคุณล่ะ</span><span class="kp">láew khun lâ</span><span class="kb">লেও খুন লা</span><span class="km"><span class="ke">And you?</span> – আর আপনি?</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="แล้วคุณล่ะ">শুনুন</button></div>
+<div class="kr" data-s="แล้วพบกันใหม่ Seeyouagain laewphopkanmai láew phóp kan mài লেও ফোপ কান মাই আবার দেখা হবে"><span class="kz">แล้วพบกันใหม่</span><span class="kp">láew phóp kan mài</span><span class="kb">লেও ফোপ কান মাই</span><span class="km"><span class="ke">See you again</span> – আবার দেখা হবে</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="แล้วพบกันใหม่">শুনুন</button></div>
+<div class="kr" data-s="โลก World look lôok লোক পৃথিবী"><span class="kz">โลก</span><span class="kp">lôok</span><span class="kb">লোক</span><span class="km"><span class="ke">World</span> – পৃথিবী</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="โลก">শুনুন</button></div>
+<div class="kr" data-s="มา Come maa maa মা আসা"><span class="kz">มา</span><span class="kp">maa</span><span class="kb">মা</span><span class="km"><span class="ke">Come</span> – আসা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="มา">শুনুন</button></div>
+<div class="kr" data-s="ม้า Horse maa máa মা ঘোড়া"><span class="kz">ม้า</span><span class="kp">máa</span><span class="kb">মা</span><span class="km"><span class="ke">Horse</span> – ঘোড়া</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ม้า">শুনুন</button></div>
+<div class="kr" data-s="หมา Dog maa mǎa মা কুকুর"><span class="kz">หมา</span><span class="kp">mǎa</span><span class="kb">মা</span><span class="km"><span class="ke">Dog</span> – কুকুর</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="หมา">শুনুন</button></div>
+<div class="kr" data-s="ไม้ Wood maai máai মাই কাঠ"><span class="kz">ไม้</span><span class="kp">máai</span><span class="kb">মাই</span><span class="km"><span class="ke">Wood</span> – কাঠ</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไม้">শুনুন</button></div>
+<div class="kr" data-s="ไม้ใหม่ไม่ไหม้ไหม Newwooddoesn&#x27;tburn,doesit? maaimaimaimaimai máai mài mâi mâi mǎi মাই মাই মাই মাই মাই নতুন কাঠ পোড়ে না, তাই না?"><span class="kz">ไม้ใหม่ไม่ไหม้ไหม</span><span class="kp">máai mài mâi mâi mǎi</span><span class="kb">মাই মাই মাই মাই মাই</span><span class="km"><span class="ke">New wood doesn&#x27;t burn, does it?</span> – নতুন কাঠ পোড়ে না, তাই না?</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไม้ใหม่ไม่ไหม้ไหม">শুনুন</button></div>
+<div class="kr" data-s="มาจาก Comefrom maajaak maa jàak মা চাক থেকে আসা"><span class="kz">มาจาก</span><span class="kp">maa jàak</span><span class="kb">মা চাক</span><span class="km"><span class="ke">Come from</span> – থেকে আসা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="มาจาก">শুনুন</button></div>
+<div class="kr" data-s="มาก Very,alot maak mâak মাক খুব, অনেক"><span class="kz">มาก</span><span class="kp">mâak</span><span class="kb">মাক</span><span class="km"><span class="ke">Very, a lot</span> – খুব, অনেক</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="มาก">শুনুন</button></div>
+<div class="kr" data-s="แม่ Mother mae mâe মে মা"><span class="kz">แม่</span><span class="kp">mâe</span><span class="kb">মে</span><span class="km"><span class="ke">Mother</span> – মা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="แม่">শুনুন</button></div>
+<div class="kr" data-s="ไม่ Not,no mai mâi মাই না"><span class="kz">ไม่</span><span class="kp">mâi</span><span class="kb">মাই</span><span class="km"><span class="ke">Not, no</span> – না</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไม่">শুনুন</button></div>
+<div class="kr" data-s="ไหม (Questionword) mai mǎi মাই প্রশ্নের শব্দ: কি?"><span class="kz">ไหม</span><span class="kp">mǎi</span><span class="kb">মাই</span><span class="km"><span class="ke">(Question word)</span> – প্রশ্নের শব্দ: কি?</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไหม">শুনুন</button></div>
+<div class="kr" data-s="ไมล์ Mile mai mai মাই মাইল"><span class="kz">ไมล์</span><span class="kp">mai</span><span class="kb">মাই</span><span class="km"><span class="ke">Mile</span> – মাইল</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไมล์">শুনুন</button></div>
+<div class="kr" data-s="ใหม่ New mai mài মাই নতুন"><span class="kz">ใหม่</span><span class="kp">mài</span><span class="kb">মাই</span><span class="km"><span class="ke">New</span> – নতুন</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ใหม่">শুনুন</button></div>
+<div class="kr" data-s="ไหม้ Burn mai mâi মাই পোড়া"><span class="kz">ไหม้</span><span class="kp">mâi</span><span class="kb">মাই</span><span class="km"><span class="ke">Burn</span> – পোড়া</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไหม้">শুনুন</button></div>
+<div class="kr" data-s="ไม่ใช่ No,notright maichai mâi châi মাই ছাই না, ঠিক না"><span class="kz">ไม่ใช่</span><span class="kp">mâi châi</span><span class="kb">মাই ছাই</span><span class="km"><span class="ke">No, not right</span> – না, ঠিক না</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไม่ใช่">শুনুন</button></div>
+<div class="kr" data-s="ไม่เข้าใจ Don&#x27;tunderstand maikhaojai mâi khâo-jai মাই খাও চাই বুঝিনি"><span class="kz">ไม่เข้าใจ</span><span class="kp">mâi khâo-jai</span><span class="kb">মাই খাও চাই</span><span class="km"><span class="ke">Don&#x27;t understand</span> – বুঝিনি</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไม่เข้าใจ">শুনুন</button></div>
+<div class="kr" data-s="ไม่เป็นไร Noproblem maipenrai mâi pen rai মাই পেন রাই কোনো সমস্যা নেই, ঠিক আছে"><span class="kz">ไม่เป็นไร</span><span class="kp">mâi pen rai</span><span class="kb">মাই পেন রাই</span><span class="km"><span class="ke">No problem</span> – কোনো সমস্যা নেই, ঠিক আছে</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไม่เป็นไร">শুনুন</button></div>
+<div class="kr" data-s="มือ Hand muue muue মু হাত"><span class="kz">มือ</span><span class="kp">muue</span><span class="kb">মু</span><span class="km"><span class="ke">Hand</span> – হাত</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="มือ">শুনুন</button></div>
+<div class="kr" data-s="นะ (Softword) na ná না কথা নরম করার শব্দ: &quot;কেমন&quot;, &quot;কিন্তু&quot;"><span class="kz">นะ</span><span class="kp">ná</span><span class="kb">না</span><span class="km"><span class="ke">(Soft word)</span> – কথা নরম করার শব্দ: "কেমন", "কিন্তু"</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="นะ">শুনুন</button></div>
+<div class="kr" data-s="น้ำ Water naam náam নাম পানি"><span class="kz">น้ำ</span><span class="kp">náam</span><span class="kb">নাম</span><span class="km"><span class="ke">Water</span> – পানি</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="น้ำ">শুনুন</button></div>
+<div class="kr" data-s="หน่อย Alittle(please) nawy nàwy নয় একটু (অনুরোধে)"><span class="kz">หน่อย</span><span class="kp">nàwy</span><span class="kb">নয়</span><span class="km"><span class="ke">A little (please)</span> – একটু (অনুরোধে)</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="หน่อย">শুনুন</button></div>
+<div class="kr" data-s="งาน Work ngaan ngaan ঙান কাজ"><span class="kz">งาน</span><span class="kp">ngaan</span><span class="kb">ঙান</span><span class="km"><span class="ke">Work</span> – কাজ</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="งาน">শুনুন</button></div>
+<div class="kr" data-s="เป็น Is,be pen pen পেন হওয়া"><span class="kz">เป็น</span><span class="kp">pen</span><span class="kb">পেন</span><span class="km"><span class="ke">Is, be</span> – হওয়া</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="เป็น">শুনুন</button></div>
+<div class="kr" data-s="ภาษา Language phaasaa phaa-sǎa ফাসা ভাষা"><span class="kz">ภาษา</span><span class="kp">phaa-sǎa</span><span class="kb">ফাসা</span><span class="km"><span class="ke">Language</span> – ভাষা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ภาษา">শুনুন</button></div>
+<div class="kr" data-s="ภาษาไทย Thailanguage phaasaathai phaa-sǎa thai ফাসা থাই থাই ভাষা"><span class="kz">ภาษาไทย</span><span class="kp">phaa-sǎa thai</span><span class="kb">ফাসা থাই</span><span class="km"><span class="ke">Thai language</span> – থাই ভাষা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ภาษาไทย">শুনুন</button></div>
+<div class="kr" data-s="พ่อ Father phaw phâw ফো বাবা"><span class="kz">พ่อ</span><span class="kp">phâw</span><span class="kb">ফো</span><span class="km"><span class="ke">Father</span> – বাবা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="พ่อ">শুনুন</button></div>
+<div class="kr" data-s="พลอย Ploy(aname;gem) phlawy phlawy ফ্লয় প্লয় (মেয়ের নাম, মানে রত্ন)"><span class="kz">พลอย</span><span class="kp">phlawy</span><span class="kb">ফ্লয়</span><span class="km"><span class="ke">Ploy (a name; gem)</span> – প্লয় (মেয়ের নাম, মানে রত্ন)</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="พลอย">শুনুন</button></div>
+<div class="kr" data-s="ผม I(men) phom phǒm ফোম আমি (ছেলেরা)"><span class="kz">ผม</span><span class="kp">phǒm</span><span class="kb">ফোম</span><span class="km"><span class="ke">I (men)</span> – আমি (ছেলেরা)</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ผม">শুনুন</button></div>
+<div class="kr" data-s="พบ Meet phop phóp ফোপ দেখা হওয়া"><span class="kz">พบ</span><span class="kp">phóp</span><span class="kb">ফোপ</span><span class="km"><span class="ke">Meet</span> – দেখা হওয়া</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="พบ">শুনুন</button></div>
+<div class="kr" data-s="พูด Speak phuut phûut ফুৎ কথা বলা"><span class="kz">พูด</span><span class="kp">phûut</span><span class="kb">ফুৎ</span><span class="km"><span class="ke">Speak</span> – কথা বলা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="พูด">শুনুন</button></div>
+<div class="kr" data-s="พูดช้าๆ หน่อย Pleasespeakslowly phuutchaachaanawy phûut cháa-cháa nàwy ফুৎ ছা ছা নয় একটু আস্তে বলুন"><span class="kz">พูดช้าๆ หน่อย</span><span class="kp">phûut cháa-cháa nàwy</span><span class="kb">ফুৎ ছা ছা নয়</span><span class="km"><span class="ke">Please speak slowly</span> – একটু আস্তে বলুন</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="พูดช้าๆ หน่อย">শুনুন</button></div>
+<div class="kr" data-s="พูดอีกครั้งได้ไหม Canyousayitagain? phuutiikkhrangdaaimai phûut ìik khráng dâai mǎi ফুৎ ইক খ্রাং দাই মাই আরেকবার বলবেন?"><span class="kz">พูดอีกครั้งได้ไหม</span><span class="kp">phûut ìik khráng dâai mǎi</span><span class="kb">ফুৎ ইক খ্রাং দাই মাই</span><span class="km"><span class="ke">Can you say it again?</span> – আরেকবার বলবেন?</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="พูดอีกครั้งได้ไหม">শুনুন</button></div>
+<div class="kr" data-s="ปลา Fish plaa plaa প্লা মাছ"><span class="kz">ปลา</span><span class="kp">plaa</span><span class="kb">প্লা</span><span class="km"><span class="ke">Fish</span> – মাছ</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ปลา">শুনুন</button></div>
+<div class="kr" data-s="ประเทศ Country pratheet prà-thêet প্রাথেৎ দেশ"><span class="kz">ประเทศ</span><span class="kp">prà-thêet</span><span class="kb">প্রাথেৎ</span><span class="km"><span class="ke">Country</span> – দেশ</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ประเทศ">শুনুন</button></div>
+<div class="kr" data-s="ราตรี Night raatrii raa-trii রাত্রি রাত্রি"><span class="kz">ราตรี</span><span class="kp">raa-trii</span><span class="kb">রাত্রি</span><span class="km"><span class="ke">Night</span> – রাত্রি</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ราตรี">শুনুন</button></div>
+<div class="kr" data-s="ราตรีสวัสดิ์ Goodnight raatriisawat raa-trii sà-wàt রাত্রি সাওয়াৎ শুভ রাত্রি"><span class="kz">ราตรีสวัสดิ์</span><span class="kp">raa-trii sà-wàt</span><span class="kb">রাত্রি সাওয়াৎ</span><span class="km"><span class="ke">Good night</span> – শুভ রাত্রি</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ราตรีสวัสดิ์">শুনুন</button></div>
+<div class="kr" data-s="รัก Love rak rák রাক ভালোবাসা"><span class="kz">รัก</span><span class="kp">rák</span><span class="kb">রাক</span><span class="km"><span class="ke">Love</span> – ভালোবাসা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="รัก">শুনুন</button></div>
+<div class="kr" data-s="รถ Car,vehicle rot rót রোৎ গাড়ি"><span class="kz">รถ</span><span class="kp">rót</span><span class="kb">রোৎ</span><span class="km"><span class="ke">Car, vehicle</span> – গাড়ি</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="รถ">শুনুন</button></div>
+<div class="kr" data-s="รู้จัก Know(someone) ruujak rúu-jàk রু চাক চেনা"><span class="kz">รู้จัก</span><span class="kp">rúu-jàk</span><span class="kb">রু চাক</span><span class="km"><span class="ke">Know (someone)</span> – চেনা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="รู้จัก">শুনুন</button></div>
+<div class="kr" data-s="สบาย Comfortable,well sabaai sà-baai সাবাই আরামে, ভালো"><span class="kz">สบาย</span><span class="kp">sà-baai</span><span class="kb">সাবাই</span><span class="km"><span class="ke">Comfortable, well</span> – আরামে, ভালো</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="สบาย">শুনুন</button></div>
+<div class="kr" data-s="สบายดี Iamfine sabaaidii sà-baai dii সাবাই দি ভালো আছি"><span class="kz">สบายดี</span><span class="kp">sà-baai dii</span><span class="kb">সাবাই দি</span><span class="km"><span class="ke">I am fine</span> – ভালো আছি</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="สบายดี">শুনুন</button></div>
+<div class="kr" data-s="สบายดีไหม Howareyou? sabaaidiimai sà-baai dii mǎi সাবাই দি মাই কেমন আছেন?"><span class="kz">สบายดีไหม</span><span class="kp">sà-baai dii mǎi</span><span class="kb">সাবাই দি মাই</span><span class="km"><span class="ke">How are you?</span> – কেমন আছেন?</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="สบายดีไหม">শুনুন</button></div>
+<div class="kr" data-s="สวัสดี Hello/Goodbye sawatdii sà-wàt-dii সাওয়াৎদি নমস্কার, শুভেচ্ছা"><span class="kz">สวัสดี</span><span class="kp">sà-wàt-dii</span><span class="kb">সাওয়াৎদি</span><span class="km"><span class="ke">Hello / Goodbye</span> – নমস্কার, শুভেচ্ছা</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="สวัสดี">শুনুন</button></div>
+<div class="kr" data-s="สวย Beautiful suai sǔai সুয়াই সুন্দর"><span class="kz">สวย</span><span class="kp">sǔai</span><span class="kb">সুয়াই</span><span class="km"><span class="ke">Beautiful</span> – সুন্দর</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="สวย">শুনুন</button></div>
+<div class="kr" data-s="สุข Happiness suk sùk সুক সুখ"><span class="kz">สุข</span><span class="kp">sùk</span><span class="kb">সুক</span><span class="km"><span class="ke">Happiness</span> – সুখ</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="สุข">শুনুন</button></div>
+<div class="kr" data-s="ตา Eye taa taa তা চোখ"><span class="kz">ตา</span><span class="kp">taa</span><span class="kb">তা</span><span class="km"><span class="ke">Eye</span> – চোখ</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ตา">শুনুন</button></div>
+<div class="kr" data-s="ไทย Thai thai thai থাই থাই"><span class="kz">ไทย</span><span class="kp">thai</span><span class="kb">থাই</span><span class="km"><span class="ke">Thai</span> – থাই</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไทย">শুনুন</button></div>
+<div class="kr" data-s="ทะเล Sea thalee thá-lee থালে সমুদ্র"><span class="kz">ทะเล</span><span class="kp">thá-lee</span><span class="kb">থালে</span><span class="km"><span class="ke">Sea</span> – সমুদ্র</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ทะเล">শুনুন</button></div>
+<div class="kr" data-s="ไหว้ Wai(Thaigreeting) wai wâi ওয়াই হাত জোড় করে সম্মান জানানো"><span class="kz">ไหว้</span><span class="kp">wâi</span><span class="kb">ওয়াই</span><span class="km"><span class="ke">Wai (Thai greeting)</span> – হাত জোড় করে সম্মান জানানো</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ไหว้">শুনুন</button></div>
+<div class="kr" data-s="วัน Day wan wan ওয়ান দিন"><span class="kz">วัน</span><span class="kp">wan</span><span class="kb">ওয়ান</span><span class="km"><span class="ke">Day</span> – দিন</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="วัน">শুনুন</button></div>
+<div class="kr" data-s="เวลา Time weelaa wee-laa ওয়েলা সময় (বাংলার &quot;বেলা&quot;)"><span class="kz">เวลา</span><span class="kp">wee-laa</span><span class="kb">ওয়েলা</span><span class="km"><span class="ke">Time</span> – সময় (বাংলার "বেলা")</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="เวลา">শুনুন</button></div>
+<div class="kr" data-s="ยา Medicine yaa yaa ইয়া ওষুধ"><span class="kz">ยา</span><span class="kp">yaa</span><span class="kb">ইয়া</span><span class="km"><span class="ke">Medicine</span> – ওষুধ</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ยา">শুনুন</button></div>
+<div class="kr" data-s="ยินดี Glad yindii yin-dii ইনদি খুশি"><span class="kz">ยินดี</span><span class="kp">yin-dii</span><span class="kb">ইনদি</span><span class="km"><span class="ke">Glad</span> – খুশি</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ยินดี">শুনুন</button></div>
+<div class="kr" data-s="ยินดีที่ได้รู้จัก Nicetomeetyou yindiithiidaairuujak yin-dii thîi dâai rúu-jàk ইনদি থি দাই রু চাক আপনার সাথে পরিচিত হয়ে খুশি হলাম"><span class="kz">ยินดีที่ได้รู้จัก</span><span class="kp">yin-dii thîi dâai rúu-jàk</span><span class="kb">ইনদি থি দাই রু চাক</span><span class="km"><span class="ke">Nice to meet you</span> – আপনার সাথে পরিচিত হয়ে খুশি হলাম</span><a class="kc" href="#ch1">অধ্যায় ১</a><button class="s" data-t="ยินดีที่ได้รู้จัก">শুনুন</button></div>
+      </div>
+    </div>
+  </article>
+  <p class="coming">শিখতে শিখতে নতুন অধ্যায় যোগ হবে…</p>
+
+  <h2 class="section-title">লেখক পরিচিতি</h2>
+  <div class="author-card">
+    <h3>নুরজাহান আঁখি</h3>
+    <p>চট্টগ্রামের মেয়ে। কবিতা, ছোটগল্প, উপন্যাস, ভূতের গল্প, রহস্য, ইতিহাস আর গান লেখেন। এই বইয়ে সহজ বাংলায় সাজিয়েছেন থাই ভাষার প্রথম পাঠগুলো।</p>
+    <p style="margin-top:.8rem;font-style:italic">আমার শব্দ, আমার গল্প, আমার পৃথিবী।</p>
+  </div>
+</main>
+
+<footer>
+  © নুরজাহান আঁখি · <a href="index.html">আঁখির লেখালয়</a> · <a href="onnyanno-lekha.html">অন্যান্য লেখা</a>
+</footer>
+
+<a href="#" class="to-top" id="toTop" aria-label="ওপরে যান">↑</a>
+<div class="toast" id="toast">কপি হয়েছে</div>
+
+<script>
+(function(){
+  var bnD=['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  function toBn(n){return String(n).replace(/\d/g,function(d){return bnD[d];});}
+  function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
+  /* stacked-table labels */
+  document.querySelectorAll('table.stack').forEach(function(t){
+    if(t.querySelectorAll('thead th').length===5) t.classList.add('drill');
+    var hs=Array.prototype.map.call(t.querySelectorAll('thead th'),function(h){return h.textContent;});
+    t.querySelectorAll('tbody tr').forEach(function(r){Array.prototype.forEach.call(r.cells,function(c,i){c.setAttribute('data-l',hs[i]||'');});});
+  });
+  /* reading time (tables and drills read slower: ~110 words a minute) */
+  document.querySelectorAll('.chapter').forEach(function(ch){
+    var body=document.getElementById(ch.id+'-body'); if(!body) return;
+    var words=body.textContent.trim().split(/\s+/).length;
+    var mins=Math.max(1,Math.round(words/110));
+    document.querySelectorAll('.rt[data-for="'+ch.id+'"]').forEach(function(el){el.textContent='পড়তে সময় লাগবে প্রায় '+toBn(mins)+' মিনিট';});
+  });
+  /* text size */
+  var root=document.documentElement;
+  var base=parseFloat(getComputedStyle(root).getPropertyValue('--fs'))||19,size=base;
+  var sv=store('thb-fs'); if(sv) size=parseFloat(sv);
+  function apply(){root.style.setProperty('--fs',size+'px');store('thb-fs',String(size));}
+  apply();
+  document.getElementById('fsUp').onclick=function(){size=Math.min(28,size+1);apply();};
+  document.getElementById('fsDown').onclick=function(){size=Math.max(14,size-1);apply();};
+  document.getElementById('fsReset').onclick=function(){size=base;apply();};
+  /* theme */
+  var themeBtn=document.getElementById('theme');
+  if(store('thb-theme')==='day') document.body.classList.add('day');
+  function syncTheme(){themeBtn.textContent=document.body.classList.contains('day')?'☾':'☀';}
+  syncTheme();
+  themeBtn.onclick=function(){document.body.classList.toggle('day');syncTheme();store('thb-theme',document.body.classList.contains('day')?'day':'night');};
+  /* toast + copy */
+  var toast=document.getElementById('toast');
+  function showToast(t){toast.textContent=t;toast.classList.add('show');setTimeout(function(){toast.classList.remove('show');},1800);}
+  function fallbackCopy(text){var ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();try{document.execCommand('copy');showToast('কপি হয়েছে');}catch(e){showToast('কপি করা গেল না');}document.body.removeChild(ta);}
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.onclick=function(){
+      var id=btn.getAttribute('data-copy'),ch=document.getElementById(id),body=document.getElementById(id+'-body');
+      var ds=Array.prototype.map.call(body.querySelectorAll('details'),function(d){var o=d.open;d.open=true;return [d,o];});
+      var t=body.innerText;
+      ds.forEach(function(x){x[0].open=x[1];});
+      t=t.replace(/উত্তর দেখুন/g,'').replace(/[ \t]*♪?\s?শুনুন[ \t]*/g,' ').replace(/\n{3,}/g,'\n\n').trim();
+      var text=ch.querySelector('.label').innerText+': '+ch.querySelector('h2').innerText+'\n\n'+t+'\n\n— সাওয়াদি থেকে শুরু · নুরজাহান আঁখি';
+      if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(text).then(function(){showToast('কপি হয়েছে');},function(){fallbackCopy(text);});}
+      else fallbackCopy(text);
+    };
+  });
+  /* Thai pronunciation */
+  var warn=document.getElementById('voiceWarn');
+  var synth=window.speechSynthesis,voice=null,current=null;
+  var slow=store('thb-slow')==='1',slowBtn=document.getElementById('slow');
+  function syncSlow(){slowBtn.setAttribute('aria-pressed',slow?'true':'false');store('thb-slow',slow?'1':'0');}
+  syncSlow();
+  slowBtn.onclick=function(){slow=!slow;syncSlow();showToast(slow?'ধীরে শোনাবে':'স্বাভাবিক গতিতে শোনাবে');};
+  function pick(){if(!synth)return;var vs=synth.getVoices()||[];
+    voice=vs.filter(function(v){return /^th/i.test(v.lang);})[0]||null;}
+  if(synth){pick();if(synth.addEventListener)synth.addEventListener('voiceschanged',pick);else synth.onvoiceschanged=pick;}
+  function say(btn){
+    if(!synth||!window.SpeechSynthesisUtterance){warn.style.display='block';showToast('এখানে শোনা যাবে না, Chrome-এ খুলুন');return;}
+    pick();
+    if(!voice&&(synth.getVoices()||[]).length) warn.style.display='block';
+    synth.cancel();
+    if(current) current.classList.remove('on');
+    var u=new SpeechSynthesisUtterance(btn.getAttribute('data-t'));
+    u.lang='th-TH'; if(voice) u.voice=voice; u.rate=slow?0.55:0.9;
+    current=btn; btn.classList.add('on');
+    u.onend=u.onerror=function(){btn.classList.remove('on');};
+    try{synth.speak(u);}catch(e){btn.classList.remove('on');warn.style.display='block';}
+  }
+  document.addEventListener('click',function(e){var b=e.target.closest('.s');if(b){e.preventDefault();say(b);}});
+  /* progress + to-top */
+  var bar=document.getElementById('progress'),top=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){var h=document.documentElement.scrollHeight-innerHeight;
+    bar.style.width=(h>0?(scrollY/h)*100:0)+'%';top.classList.toggle('on',scrollY>900);},{passive:true});
+})();
+</script>
+<script>
+(function(){
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root=document.documentElement;
+  window.addEventListener('load',function(){document.body.classList.add('loaded');});
+  setTimeout(function(){document.body.classList.add('loaded');},2500);
+  if(reduce||!('IntersectionObserver' in window)){root.classList.remove('js');return;}
+  document.querySelectorAll('.cover h1 .w').forEach(function(w,i){w.style.animationDelay=(1.2+i*0.6)+'s';});
+  document.querySelectorAll('.ch-head, .ch-end, .toc li, .rule').forEach(function(t){t.classList.add('reveal');});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(t){io.observe(t);});
+  /* background: frangipani petals drifting slowly down */
+  var cv=document.createElement('canvas');cv.id='motes';document.body.insertBefore(cv,document.body.firstChild);
+  var ctx=cv.getContext('2d'),W,H,dpr=Math.min(2,window.devicePixelRatio||1);
+  function size(){W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);}
+  size();addEventListener('resize',size);
+  var M=[],n=W<600?7:13;
+  function spawn(m,anywhere){m.x=Math.random()*W;m.y=anywhere?Math.random()*H:-20;m.s=4+Math.random()*4;m.vy=.18+Math.random()*.25;m.sw=Math.random()*6.28;m.rot=Math.random()*6.28;m.vr=(Math.random()-.5)*.01;m.a=.12+Math.random()*.2;return m;}
+  for(var i=0;i<n;i++)M.push(spawn({},true));
+  function flower(m,day){
+    ctx.save();ctx.translate(m.x,m.y);ctx.rotate(m.rot);ctx.globalAlpha=m.a;
+    for(var p=0;p<5;p++){ctx.rotate(Math.PI*2/5);ctx.beginPath();ctx.ellipse(0,-m.s*.9,m.s*.45,m.s*.9,0,0,Math.PI*2);
+      ctx.fillStyle=day?'rgba(178,58,104,.55)':'rgba(255,240,230,.85)';ctx.fill();}
+    ctx.beginPath();ctx.arc(0,0,m.s*.35,0,Math.PI*2);ctx.fillStyle=day?'rgba(160,98,15,.8)':'rgba(240,181,78,.95)';ctx.fill();
+    ctx.restore();
+  }
+  function frame(){
+    ctx.clearRect(0,0,W,H);
+    var day=document.body.classList.contains('day');
+    M.forEach(function(m){m.y+=m.vy;m.sw+=.008;m.x+=Math.sin(m.sw)*.35;m.rot+=m.vr;if(m.y>H+20)spawn(m,false);flower(m,day);});
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+<script>
+(function(){
+  var q=document.getElementById('koshQ'); if(!q) return;
+  var rows=[].slice.call(document.querySelectorAll('#koshList .kr')), n=document.getElementById('koshN');
+  var bn=['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  function count(k){n.textContent=String(k).replace(/\d/g,function(d){return bn[d];})+'টা শব্দ';}
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,'');}
+  var idx=rows.map(function(r){return norm(r.getAttribute('data-s'));});
+  count(rows.length);
+  q.addEventListener('input',function(){var v=norm(q.value),k=0;rows.forEach(function(r,i){var ok=!v||idx[i].indexOf(v)>-1;r.hidden=!ok;if(ok)k++;});count(k);});
+})();
+</script>
+<script>
+(function(){function op(){var h=location.hash;if(h.indexOf('#sb-')===0){var d=document.querySelector(h);if(d){d.open=true;d.scrollIntoView();}}}
+window.addEventListener('hashchange',op);document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#sb-"]');if(a){var d=document.querySelector(a.getAttribute('href'));if(d)d.open=true;}});op();})();
+</script>
+<script>
+(function(){
+  var bn=['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  function B(n){return String(n).replace(/\d/g,function(d){return bn[d];});}
+  document.querySelectorAll('.quiz').forEach(function(qz){
+    var qs=[].slice.call(qz.querySelectorAll('.q')), out=qz.querySelector('.qn'), msg=qz.querySelector('.qmsg');
+    function upd(){var done=0,ok=0;qs.forEach(function(q){if(q.dataset.done){done++;if(q.dataset.done==='1')ok++;}});
+      out.textContent=B(ok);
+      if(done===qs.length){var r=ok/qs.length;msg.textContent=r===1?'অসাধারণ! সব ঠিক। เก่งมาก! (কেং মাক!)':r>=.8?'খুব ভালো! আর একটু ঝালিয়ে নিলেই পুরো নম্বর।':r>=.5?'ভালো চেষ্টা। ভুলগুলোর অধ্যায় আরেকবার পড়ে নিন।':'চিন্তা নেই, অধ্যায়গুলো আরেকবার পড়ে আবার দিন। สู้ๆ! (সু সু!)';}
+      else msg.textContent=B(done)+'টা হয়েছে, '+B(qs.length-done)+'টা বাকি';}
+    qs.forEach(function(q){
+      q.querySelectorAll('.qo').forEach(function(b){
+        b.addEventListener('click',function(e){
+          if(e.target.closest('.s'))return;
+          if(q.dataset.done)return;
+          var a=q.dataset.a, right=b.dataset.i===a;
+          q.dataset.done=right?'1':'0';
+          q.querySelectorAll('.qo').forEach(function(x){x.disabled=true;if(x.dataset.i===a)x.classList.add('ok');});
+          if(!right)b.classList.add('bad');
+          var fb=q.querySelector('.qfb'); if(!fb.dataset.base)fb.dataset.base=fb.innerHTML;
+          fb.innerHTML='<b>'+(right?'ঠিক! ':'ভুল হয়েছে। ')+'</b>'+fb.dataset.base; fb.hidden=false; upd();
+        });
+      });
+    });
+    qz.querySelector('.qreset').addEventListener('click',function(){
+      qs.forEach(function(q){delete q.dataset.done;q.querySelectorAll('.qo').forEach(function(x){x.disabled=false;x.classList.remove('ok','bad');});q.querySelector('.qfb').hidden=true;});
+      upd(); qz.scrollIntoView({behavior:'smooth'});
+    });
+    upd();
+  });
+})();
+</script>
+<script src="assets/book-tools.js" defer></script>
+</body>
+</html>
