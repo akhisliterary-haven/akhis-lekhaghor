@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="bn" class="js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ষোলোই ডিসেম্বরের ভোর — নুরজাহান আঁখি | আঁখির লেখালয়</title>
+<meta name="description" content="ষোলোই ডিসেম্বরের ভোর — নুরজাহান আঁখির মুক্তিযুদ্ধের ছোটগল্পের বই। ১৯৭১ সালের সাধারণ মানুষের গল্প: মাঝি, মা, কিশোর, শরণার্থী আর বিজয়ের সকাল।">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="আঁখির লেখালয়">
+<meta property="og:title" content="ষোলোই ডিসেম্বরের ভোর — নুরজাহান আঁখি | আঁখির লেখালয়">
+<meta property="og:description" content="১৯৭১ সালের সাধারণ মানুষের গল্প। একজন মাঝি, একজন মা, একটা কিশোর, একটা শরণার্থী শিবির। আর সেই ভোর, যার জন্য সবাই অপেক্ষা করেছিল।">
+<meta property="og:url" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/sholoi-decemberer-bhor.html">
+<meta property="og:image" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/assets/share/sholoi-decemberer-bhor.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="bn_BD">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ষোলোই ডিসেম্বরের ভোর — নুরজাহান আঁখি | আঁখির লেখালয়">
+<meta name="twitter:description" content="১৯৭১ সালের সাধারণ মানুষের গল্প। একজন মাঝি, একজন মা, একটা কিশোর, একটা শরণার্থী শিবির। আর সেই ভোর, যার জন্য সবাই অপেক্ষা করেছিল।">
+<meta name="twitter:image" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/assets/share/sholoi-decemberer-bhor.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Noto+Serif+Bengali:wght@400;600;700&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b120e;
+    --bg2:#122019;
+    --ink:#ece6d8;
+    --ink-soft:#9aa39d;
+    --gold:#c9a35a;
+    --gold-soft:rgba(201,163,90,.14);
+    --maroon:#d1453b;
+    --emerald:#4c9a6a;
+    --line:rgba(236,230,216,.1);
+    --card:rgba(16,28,21,.86);
+    --fs:19px;
+  }
+  body.day{
+    --bg:#f6f1e6;
+    --bg2:#ece4d3;
+    --ink:#1e2421;
+    --ink-soft:#626a64;
+    --gold:#8a6a2a;
+    --gold-soft:rgba(138,106,42,.1);
+    --maroon:#8e2b36;
+    --emerald:#2f6b55;
+    --line:rgba(30,36,33,.12);
+    --card:rgba(255,253,248,.88);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{background:var(--bg);color:var(--ink);font-family:'Noto Serif Bengali','Tiro Bangla',serif;line-height:1.95;transition:background .5s,color .5s;overflow-x:hidden}
+
+  .topbar{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem 1rem;
+    background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);font-family:'Hind Siliguri',sans-serif}
+  .topbar a.home{color:var(--ink-soft);text-decoration:none;font-size:.92rem;white-space:nowrap}
+  .topbar a.home:hover{color:var(--gold)}
+  .controls{display:flex;align-items:center;gap:.35rem}
+  .controls button{font-family:'Hind Siliguri',sans-serif;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;
+    min-width:2.4rem;height:2.1rem;padding:0 .7rem;cursor:pointer;font-size:.95rem;transition:.25s}
+  .controls button:hover{border-color:var(--gold);color:var(--gold)}
+  .controls .lbl{font-size:.82rem;color:var(--ink-soft);margin-right:.15rem}
+  @media (max-width:430px){ .controls .lbl,.topbar a.home span{display:none} }
+  .progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--emerald),var(--gold),var(--maroon))}
+
+  /* ---------- cover: a lone boat on a dark river, and the red sun of dawn rising ---------- */
+  .cover{position:relative;min-height:94vh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;
+    text-align:center;padding:10vh 1.5rem 5.5rem;background:#0b120e}
+  .scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .sky1{stop-color:#05080a}.sky2{stop-color:#0d1a1a}.sky3{stop-color:#2a1d18}
+  .loaded .sky3{animation:dawn 7s 1s ease forwards}
+  @keyframes dawn{to{stop-color:#6b2a1f}}
+  body.day .sky1{stop-color:#e8dcc4}body.day .sky2{stop-color:#f1e4cb}body.day .sky3{stop-color:#f4c9a0}
+  .sun{fill:#d1453b;transform:translateY(90px);transform-box:fill-box}
+  .loaded .sun{animation:rise 7s 1s cubic-bezier(.3,.5,.2,1) forwards}
+  @keyframes rise{to{transform:translateY(0)}}
+  .sunglow{fill:url(#sunG);opacity:0}
+  .loaded .sunglow{animation:glow 7s 1.5s ease forwards}
+  @keyframes glow{to{opacity:1}}
+  .field{fill:#0f2a1a}.field2{fill:#0a1f13}
+  body.day .field{fill:#3f7a4e}body.day .field2{fill:#2f6440}
+  .river{fill:url(#rivG)}
+  .rv1{stop-color:#1a1512}.rv2{stop-color:#060a0b}
+  body.day .rv1{stop-color:#e7b892}body.day .rv2{stop-color:#9fb3ad}
+  .shine{fill:#d1453b;opacity:0}
+  .loaded .shine{animation:glow 6s 3s ease forwards}
+  .reed{stroke:#07110b;stroke-width:3;fill:none;stroke-linecap:round}
+  body.day .reed{stroke:#2c4a33}
+  .boat{fill:#040605}
+  body.day .boat{fill:#2b2620}
+  .boatg{animation:bob 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes bob{0%,100%{transform:translateY(0) rotate(-.6deg)}50%{transform:translateY(3px) rotate(.6deg)}}
+  .flagpole{stroke:#040605;stroke-width:3}
+  body.day .flagpole{stroke:#2b2620}
+  .flag{opacity:0}
+  .loaded .flag{animation:glow 2s 6.5s ease forwards}
+  .fg{fill:#1f6b3d}.fr{fill:#d1453b}
+  .cover-content{position:relative;z-index:2}
+  .cover .genre{font-family:'Hind Siliguri',sans-serif;font-size:.95rem;letter-spacing:.06em;color:#c9a35a}
+  .cover h1{font-family:'Tiro Bangla',serif;font-weight:400;font-size:clamp(2.4rem,10vw,4.6rem);line-height:1.2;margin:.9rem 0 .8rem;color:#f3ecdc;
+    text-shadow:0 2px 24px rgba(0,0,0,.6)}
+  .cover h1 .w{display:inline-block}
+  .cover .whisper{font-size:1.02rem;color:#cfc8b8;font-style:italic}
+  .cover .author{margin-top:1.8rem;font-family:'Hind Siliguri',sans-serif;color:#c9a35a;font-size:1.05rem;letter-spacing:.08em}
+  body.day .cover .genre,body.day .cover .author{color:#8a6a2a}
+  body.day .cover .whisper{color:#4a4a40}
+  body.day .cover h1{color:#1e2421;text-shadow:0 2px 20px rgba(255,255,255,.8)}
+  .cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:38%;background:linear-gradient(transparent,rgba(11,18,14,.8) 50%,rgba(11,18,14,.97));pointer-events:none}
+  body.day .cover::after{background:linear-gradient(transparent,rgba(246,241,230,.82) 50%,rgba(246,241,230,.97))}
+  .scroll-hint{position:absolute;bottom:1.4rem;left:50%;transform:translateX(-50%);z-index:3;font-family:'Hind Siliguri',sans-serif;font-size:.85rem;color:#cfc8b8;text-decoration:none;animation:hint 2.4s ease-in-out infinite}
+  body.day .scroll-hint{color:#4a4a40}
+  @keyframes hint{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+  /* title: each word slides in like a piece moved on the board, then settles */
+  .js .cover .genre,.js .cover h1 .w,.js .cover .whisper,.js .cover .author{opacity:0}
+  .loaded .cover .genre{animation:fadeUp 1.2s .2s forwards}
+  .loaded .cover h1 .w{animation:move 1.1s cubic-bezier(.5,0,.2,1.2) forwards}
+  .loaded .cover .whisper{animation:fadeUp 1.4s 3.4s forwards}
+  .loaded .cover .author{animation:fadeUp 1.4s 4s forwards}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  @keyframes move{0%{opacity:0;transform:translateY(22px);filter:blur(6px)}100%{opacity:1;transform:none;filter:none}}
+
+  .wrap{max-width:740px;margin:0 auto;padding:0 1.25rem;position:relative;z-index:1}
+  .intro{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:16px;padding:1.5rem 1.5rem;margin-top:3.5rem;
+    font-size:calc(var(--fs) * .92);color:var(--ink-soft)}
+  .intro p+p{margin-top:.8em}
+  .intro b{color:var(--ink);font-weight:600}
+  .section-title{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.7rem;text-align:center;margin:4rem 0 1.5rem;color:var(--gold)}
+  .toc{list-style:none;display:grid;gap:.55rem}
+  .toc li a,.toc li.soon{display:flex;align-items:center;gap:1rem;padding:.85rem 1.1rem;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:.3s}
+  .toc li a:hover{border-color:var(--gold);transform:translateX(4px);box-shadow:0 0 22px var(--gold-soft)}
+  .toc .num{font-family:'Tiro Bangla',serif;font-size:1.35rem;color:var(--gold);width:2rem;text-align:center;flex-shrink:0}
+  .toc .t{flex:1}.toc .t b{display:block;font-weight:600;font-size:1.04rem}
+  .toc .t small{font-family:'Hind Siliguri',sans-serif;color:var(--ink-soft);font-size:.82rem}
+  .toc .arr{color:var(--gold)}
+  .toc li.soon{opacity:.45}
+
+  .chapter{margin-top:4.5rem;padding:2.4rem clamp(1.1rem,5vw,2.6rem) 2rem;background:var(--card);border:1px solid var(--line);border-radius:20px;position:relative}
+  .chapter::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;border-radius:20px 20px 0 0;
+    background:linear-gradient(90deg,var(--emerald) 0 42%,var(--maroon) 42% 58%,var(--emerald) 58%);opacity:.7}
+  .ch-head{text-align:center;margin-bottom:2rem}
+  .ch-head .orn{font-size:1.6rem;color:var(--gold);line-height:1}
+  .ch-head .label{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;color:var(--ink-soft);margin-top:.5rem;letter-spacing:.06em}
+  .ch-head h2{font-family:'Tiro Bangla',serif;font-weight:400;font-size:clamp(1.9rem,7vw,2.6rem);margin:.3rem 0 .6rem;line-height:1.35}
+  .ch-meta{display:flex;justify-content:center;align-items:center;gap:.8rem;flex-wrap:wrap;font-family:'Hind Siliguri',sans-serif;font-size:.86rem;color:var(--emerald)}
+  .copy-btn{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 40%,transparent);
+    border-radius:999px;padding:.3rem 1rem;cursor:pointer;transition:.25s}
+  .copy-btn:hover{background:var(--gold);color:var(--bg)}
+  .ch-body{font-size:var(--fs);line-height:2}
+  .ch-body p{margin:0 0 1.05em}
+  .sep{text-align:center;color:var(--gold);margin:1.6em 0;letter-spacing:.6em}
+  .ch-end{text-align:center;margin-top:2.2rem;padding-top:1.4rem;border-top:1px dashed var(--line);font-family:'Hind Siliguri',sans-serif;font-size:.9rem;color:var(--ink-soft)}
+  .ch-end a{color:var(--gold);text-decoration:none}
+  .coming{text-align:center;margin:3rem 0 0;font-family:'Hind Siliguri',sans-serif;color:var(--ink-soft);font-style:italic}
+
+  .author-card{margin-top:2rem;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.6rem;text-align:center;font-size:calc(var(--fs) * .9)}
+  .author-card h3{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.5rem;color:var(--gold);margin-bottom:.5rem}
+  footer{text-align:center;padding:4rem 1rem 3rem;font-family:'Hind Siliguri',sans-serif;font-size:.88rem;color:var(--ink-soft);position:relative;z-index:1}
+  footer a{color:var(--gold);text-decoration:none}
+  .toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,30px);opacity:0;background:var(--gold);color:#0d1311;font-family:'Hind Siliguri',sans-serif;
+    padding:.6rem 1.3rem;border-radius:999px;transition:.35s;z-index:99;pointer-events:none}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{position:fixed;right:1rem;bottom:1rem;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--card);border:1px solid var(--line);color:var(--gold);
+    display:flex;align-items:center;justify-content:center;text-decoration:none;opacity:0;pointer-events:none;transition:.3s;z-index:40}
+  .to-top.on{opacity:1;pointer-events:auto}
+  #dust{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+  .js .reveal{opacity:0;transform:translateY(14px);transition:opacity 1s ease,transform 1s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .js .reveal,.js .cover .genre,.js .cover h1 .w,.js .cover .whisper,.js .cover .author{opacity:1;transform:none}
+    .sun{transform:none}.sunglow,.shine,.flag{opacity:1}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="home" href="chotogolpo.html">← <span>ছোটগল্প</span></a>
+  <div class="controls">
+    <span class="lbl">লেখার আকার</span>
+    <button id="fsDown" aria-label="লেখা ছোট করুন">অ−</button>
+    <button id="fsReset" aria-label="লেখা আগের মাপে">অ</button>
+    <button id="fsUp" aria-label="লেখা বড় করুন">অ+</button>
+    <button id="theme" aria-label="রং বদলান">☀</button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<section class="cover">
+  <svg class="scene" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="sky1"/><stop offset=".6" class="sky2"/><stop offset="1" class="sky3"/></linearGradient>
+      <linearGradient id="rivG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="rv1"/><stop offset="1" class="rv2"/></linearGradient>
+      <radialGradient id="sunG" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#e8643f" stop-opacity=".45"/><stop offset="1" stop-color="#e8643f" stop-opacity="0"/></radialGradient>
+      <clipPath id="above"><rect width="1200" height="560"/></clipPath>
+    </defs>
+    <rect width="1200" height="900" fill="url(#skyG)"/>
+    <g transform="translate(0 -190)">
+    <g clip-path="url(#above)">
+      <ellipse class="sunglow" cx="600" cy="540" rx="420" ry="240"/>
+      <circle class="sun" cx="600" cy="540" r="86"/>
+    </g>
+    <path class="field2" d="M0 560 Q200 540 420 552 Q600 560 800 548 Q1000 538 1200 556 L1200 600 L0 600Z"/>
+    <path class="field" d="M0 572 Q300 562 600 570 Q900 578 1200 566 L1200 610 L0 610Z"/>
+    <rect class="river" x="0" y="600" width="1200" height="500"/>
+    <g class="shine"><rect x="560" y="618" width="80" height="3" rx="2"/><rect x="540" y="640" width="120" height="3" rx="2" opacity=".7"/><rect x="575" y="664" width="50" height="3" rx="2" opacity=".5"/><rect x="530" y="690" width="140" height="2" rx="1" opacity=".35"/></g>
+    <path class="reed" d="M40 640 Q34 595 28 550"/><path class="reed" d="M62 640 Q67 580 76 520"/><path class="reed" d="M80 640 Q74 605 68 570"/><path class="reed" d="M104 640 Q109 585 118 530"/><path class="reed" d="M128 640 Q122 600 116 560"/><path class="reed" d="M1080 640 Q1085 590 1094 540"/><path class="reed" d="M1100 640 Q1094 575 1088 510"/><path class="reed" d="M1122 640 Q1127 598 1136 555"/><path class="reed" d="M1146 640 Q1140 583 1134 525"/><path class="reed" d="M1168 640 Q1173 603 1182 565"/>
+    <g class="boatg">
+      <path class="boat" d="M430 738 Q520 770 640 768 Q740 766 800 730 L780 744 Q700 782 610 784 Q500 784 444 752Z"/>
+      <path class="boat" d="M560 744 Q600 700 660 704 Q700 708 712 742 Q640 752 560 744Z"/>
+      <line class="flagpole" x1="784" y1="736" x2="790" y2="650"/>
+      <g class="flag"><rect class="fg" x="790" y="650" width="54" height="34"/><circle class="fr" cx="814" cy="667" r="10"/></g>
+      <path class="boat" d="M488 748 L512 698 L516 700 L494 752Z"/>
+    </g>
+    </g>
+  </svg>
+  <div class="cover-content">
+    <div class="genre">মুক্তিযুদ্ধের ছোটগল্প</div>
+    <h1><span class="w">ষোলোই</span> <span class="w">ডিসেম্বরের</span> <span class="w">ভোর</span></h1>
+    <p class="whisper">অন্ধকার যত লম্বাই হোক, ভোর একদিন আসে।</p>
+    <div class="author">নুরজাহান আঁখি</div>
+  </div>
+  <a class="scroll-hint" href="#toc">↓ সূচিপত্র</a>
+</section>
+
+<main class="wrap">
+
+  <div class="intro reveal">
+    <p>১৯৭১ সাল। নয় মাসের যুদ্ধ। ইতিহাসের বইয়ে সেই সময়ের তারিখ আছে, সংখ্যা আছে, বড় বড় নাম আছে। কিন্তু সেই নয় মাস পার করেছিল লাখ লাখ সাধারণ মানুষ। যাদের নাম কোথাও লেখা নেই।</p>
+    <p>একজন বুড়ো মাঝি, যিনি অন্ধকার নদীতে নিঃশব্দে বৈঠা বাইতেন। একজন মা, যিনি রাত জেগে অচেনা ছেলেদের জন্য ভাত রাঁধতেন। একটা কিশোর, যার বন্দুক তুলতে হাত কাঁপত। একটা মেয়ে, যে সীমানার ওপারে শরণার্থী শিবিরে বসে বাড়ির কথা ভাবত।</p>
+    <p><b>ষোলোই ডিসেম্বরের ভোর</b> সেই মানুষদের গল্প। প্রতিটা গল্প আলাদা। কিন্তু সবাই অপেক্ষা করছিল একটা ভোরের জন্য।</p>
+  </div>
+
+  <h2 class="section-title" id="toc">সূচিপত্র</h2>
+  <ul class="toc">
+    <li><a href="#ch1"><span class="num">১</span><span class="t"><b>রাতের মাঝি</b><small class="rt" data-for="ch1"></small></span><span class="arr">→</span></a></li>
+    <li class="soon"><span class="num">২</span><span class="t"><b>রেডিওর কণ্ঠ</b><small>শিগগিরই আসছে</small></span></li>
+    <li class="soon"><span class="num">৩</span><span class="t"><b>কর্ণফুলীর ডুবুরি</b><small>শিগগিরই আসছে</small></span></li>
+    <li class="soon"><span class="num">৪</span><span class="t"><b>মায়ের হাঁড়ি</b><small>শিগগিরই আসছে</small></span></li>
+    <li class="soon"><span class="num">৫</span><span class="t"><b>সীমানার ওপারে</b><small>শিগগিরই আসছে</small></span></li>
+    <li class="soon"><span class="num">৬</span><span class="t"><b>পনেরো বছরের যোদ্ধা</b><small>শিগগিরই আসছে</small></span></li>
+    <li class="soon"><span class="num">৭</span><span class="t"><b>চোদ্দ তারিখের রাত</b><small>শিগগিরই আসছে</small></span></li>
+    <li class="soon"><span class="num">৮</span><span class="t"><b>বিজয়ের সকাল</b><small>শিগগিরই আসছে</small></span></li>
+    <li class="soon"><span class="num">৯</span><span class="t"><b>ফেরা</b><small>শিগগিরই আসছে</small></span></li>
+    <li class="soon"><span class="num">১০</span><span class="t"><b>নানুর গল্প</b><small>শিগগিরই আসছে</small></span></li>
+  </ul>
+
+  <article class="chapter" id="ch1">
+    <div class="ch-head">
+      <div class="orn">✺</div>
+      <div class="label">গল্প এক</div>
+      <h2>রাতের মাঝি</h2>
+      <div class="ch-meta">
+        <span class="rt" data-for="ch1"></span>
+        <button class="copy-btn" data-copy="ch1">⧉ কপি করুন</button>
+      </div>
+    </div>
+    <div class="ch-body" id="ch1-body">
+<p>শ্রাবণ মাস। সারাদিন বৃষ্টি হয়েছে। সন্ধ্যার পর একটু থেমেছে, কিন্তু আকাশ এখনো কালো হয়ে আছে।</p>
+<p>কাজলি নদীর ঘাটে একটা পুরোনো জারুল গাছ। তার গোড়ায় দড়ি দিয়ে বাঁধা সোবহান মাঝির নৌকা। ছোট নৌকা। মাথার ওপর বাঁশের চাটাইয়ের ছই। ছইয়ের ভেতরে একটা কাঁথা, একটা পানির কলস আর একটা হারিকেন।</p>
+<p>সোবহান মাঝি ঘাটের সিঁড়িতে বসে ছিলেন। বয়স বাষট্টি। মাথার চুল সব সাদা। হাত দুটো শক্ত, কালো, দড়ির মতো রগ বের হয়ে আছে। চল্লিশ বছর ধরে এই নদীতে বৈঠা বাইছেন। কাজলির প্রতিটা বাঁক, প্রতিটা চর, প্রতিটা ঘূর্ণি তাঁর চেনা। লোকে বলে, সোবহান মাঝি চোখ বেঁধে দিলেও এই নদী পার হতে পারবেন।</p>
+<p>কথাটা মিথ্যা না।</p>
+<p>কিন্তু আজকাল নদী পার হওয়ার লোক নেই।</p>
+<p>বৈশাখ মাসে আর্মি এসেছিল। নদীর ওপারে কাশিমপুর বাজার। এক দুপুরে তিনটা ট্রাক এসে থামল বাজারের সামনে। তারপর গুলি। তারপর আগুন। সন্ধ্যা পর্যন্ত বাজার জ্বলল। এপার থেকে সোবহান মাঝি দেখেছিলেন, কালো ধোঁয়া উঠে আকাশ ঢেকে দিচ্ছে।</p>
+<p>সেই থেকে আর্মি ওপারের হাইস্কুলে ঘাঁটি গেড়েছে। স্কুলের মাঠে তাঁবু। ছাদে বালুর বস্তা। রাতে নদীতে টহল দেয় একটা লঞ্চ। লঞ্চের মাথায় বড় একটা বাতি। সেই বাতি ঘুরে ঘুরে নদীর ওপর আলো ফেলে।</p>
+<p>আর এপারে গ্রামে এখন হাশেম মুন্সির রাজত্ব। শান্তি কমিটির লোক। সাদা পাঞ্জাবি পরে, মাথায় টুপি দিয়ে ঘুরে বেড়ায়। কে কোথায় যায়, কার বাড়িতে কে আসে, সব খবর রাখে। আর সেই খবর পৌঁছে দেয় ওপারের স্কুলঘরে।</p>
+<p>গ্রামের মানুষ এখন সন্ধ্যার পর ঘর থেকে বের হয় না।</p>
+<p>সোবহান মাঝিও বের হতেন না। কিন্তু ঘরে তাঁর ঘুম আসে না। তাই রাতে এসে ঘাটে বসে থাকেন। নদী দেখেন। আর ভাবেন মজনুর কথা।</p>
+<p>মজনু তাঁর একমাত্র ছেলে। বয়স বাইশ। বাজার পোড়ানোর দশ দিন পর এক রাতে সে বাবার পায়ে হাত দিয়ে সালাম করেছিল।</p>
+<p>"আব্বা, আমি যাই।"</p>
+<p>"কোথায় যাবি?"</p>
+<p>মজনু কিছু বলেনি। শুধু তাকিয়ে ছিল। সোবহান মাঝি বুঝেছিলেন। কিছু বলেননি। বাধাও দেননি। শুধু বলেছিলেন, "তোর মা যেন না জানে কোন রাতে গেছিস।"</p>
+<p>তিন মাস হয়ে গেল। মজনুর কোনো খবর নেই।</p>
+<p>জমিলা বেগম, সোবহান মাঝির বউ, প্রতিদিন ফজরের নামাজের পর অনেকক্ষণ জায়নামাজে বসে থাকেন। কিছু বলেন না। রাতে ভাত বাড়ার সময় তিনটা থালা বের করেন। তারপর একটা থালা আবার তুলে রাখেন।</p>
+<p>সোবহান মাঝি এসব দেখেন। কিছু বলেন না।</p>
+<p>নদীর দিকে তাকিয়ে তিনি বিড়িটা শেষ করলেন। উঠতে যাবেন, ঠিক তখন পেছনে বাঁশঝাড়ের দিকে একটা শব্দ হলো।</p>
+<p>শুকনো পাতায় পা পড়ার শব্দ।</p>
+<p>সোবহান মাঝি জমে গেলেন। হাশেম মুন্সির লোক? নাকি আর্মি?</p>
+<p>"চাচা।"</p>
+<p>ফিসফিস করে কেউ ডাকল। গলাটা অল্প বয়সী।</p>
+<p>"কে?"</p>
+<p>বাঁশঝাড়ের অন্ধকার থেকে একটা ছেলে বের হয়ে এল। রোগা, লম্বা। পরনে লুঙ্গি আর ছেঁড়া একটা শার্ট। কাঁধে একটা ঝোলা। পায়ে কাদা। মুখটা অন্ধকারে ভালো দেখা যায় না। কিন্তু চোখ দুটো জ্বলজ্বল করছে।</p>
+<p>"চাচা, আপনি সোবহান মাঝি?"</p>
+<p>"কে জিজ্ঞেস করে?"</p>
+<p>ছেলেটা একটু চুপ করে থাকল। তারপর আরেকটু কাছে এসে বলল, "আমার নাম মিলন। আমরা পাঁচজন। ওপারে যেতে হবে। আজ রাতেই।"</p>
+<p>সোবহান মাঝি কিছুক্ষণ ছেলেটার দিকে তাকিয়ে থাকলেন। কাঁধের ঝোলাটা ভারী। ঝোলার নিচে কিছু একটা শক্ত জিনিস উঁচু হয়ে আছে।</p>
+<p>তিনি বুঝলেন এরা কারা।</p>
+<p>"না।"</p>
+<p>"চাচা..."</p>
+<p>"না, বাবা। নদীতে লঞ্চ আছে। বাতি আছে। ধরা পড়লে তোমরাও মরবা, আমিও মরব। আমার বাড়িতে বুড়ি বউ আছে। আমি পারব না।"</p>
+<p>মিলন কিছু বলল না। মাথা নিচু করে দাঁড়িয়ে থাকল।</p>
+<p>বাঁশঝাড়ের ভেতর থেকে আরও চারটা ছায়া বের হয়ে এল। সবার বয়স কম। একজনকে দেখে মনে হয় পনেরো-ষোলোর বেশি হবে না। সবাই ভেজা। সবাই কাদামাখা। একজন একটু খুঁড়িয়ে হাঁটছে।</p>
+<p>"ওর কী হইছে?" সোবহান মাঝি জিজ্ঞেস করলেন।</p>
+<p>"পায়ে কাঁটা ঢুকছে, চাচা। দুই দিন ধরে হাঁটতেছি। বিল দিয়ে, ধানক্ষেত দিয়ে। রাস্তায় উঠলেই আর্মি।"</p>
+<p>"দুই দিন? খাইছ কিছু?"</p>
+<p>মিলন হাসল। ক্লান্ত একটা হাসি। "কালকে একটা বাড়িতে মুড়ি দিছিল।"</p>
+<p>সোবহান মাঝি আবার নদীর দিকে তাকালেন।</p>
+<p>নদী অন্ধকার। দূরে ওপারে স্কুলঘরের দিকে দুই-একটা বাতি জ্বলছে। হাওয়ায় হিজল গাছের পাতা নড়ছে।</p>
+<p>তাঁর মনে পড়ল মজনুর কথা। মজনুও কি এখন কোথাও এভাবে দাঁড়িয়ে আছে? ভেজা, ক্ষুধার্ত, কাদামাখা? কোনো অচেনা বুড়োর কাছে বলছে, "চাচা, ওপারে যেতে হবে"? আর সেই বুড়ো বলছে, "না, বাবা, আমি পারব না"?</p>
+<p>বুকের ভেতরটা কেমন যেন করে উঠল।</p>
+<p>"বসো," তিনি বললেন। "এইখানে, জারুল গাছের নিচে। কেউ শব্দ করবা না।"</p>
+<p>তারপর তিনি বাড়ির দিকে হাঁটা দিলেন।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>জমিলা বেগম জেগেই ছিলেন। উঠানে পা দিতেই দরজা খুললেন।</p>
+<p>"এত রাতে কই গেছিলা?"</p>
+<p>"ভাত আছে?"</p>
+<p>জমিলা বেগম অবাক হয়ে তাকালেন। "তুমি তো খাইলা।"</p>
+<p>"আমার জন্য না।"</p>
+<p>জমিলা বেগম আর কিছু জিজ্ঞেস করলেন না। স্বামীর মুখের দিকে একবার তাকালেন। তারপর রান্নাঘরে গেলেন। হাঁড়িতে যা ভাত ছিল, সব একটা গামছায় বেঁধে দিলেন। সাথে দুইটা পেঁয়াজ, কয়েকটা কাঁচামরিচ আর একটু লবণ। তারপর মাটির একটা বাটিতে ডাল ঢেলে কলাপাতা দিয়ে মুখ বেঁধে দিলেন।</p>
+<p>গামছার পুঁটলিটা হাতে দিতে দিতে আস্তে বললেন, "কয়জন?"</p>
+<p>"পাঁচজন।"</p>
+<p>জমিলা বেগম একটু চুপ করে থাকলেন। তারপর বললেন, "মজনুর বয়সী?"</p>
+<p>"কেউ কেউ আরও ছোট।"</p>
+<p>জমিলা বেগম আঁচলে চোখ মুছলেন। তারপর ঘরে গিয়ে একটা পুরোনো কাঁথা নিয়ে এলেন। "এইটাও নিয়া যাও। ভিজা আছে নিশ্চয়ই।"</p>
+<p>সোবহান মাঝি পুঁটলি আর কাঁথা নিয়ে বের হলেন। দরজায় দাঁড়িয়ে জমিলা বেগম বললেন, "সাবধানে যাইয়ো।"</p>
+<p>তিনি জানতেন, স্বামী শুধু খাবার দিতে যাচ্ছেন না।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>ছেলেরা গোগ্রাসে খেল। ঠান্ডা ভাত, ডাল, পেঁয়াজ। কেউ কোনো কথা বলল না। শুধু খাওয়ার শব্দ।</p>
+<p>সবচেয়ে ছোট ছেলেটা খেতে খেতে একবার থেমে গেল। তারপর হঠাৎ কাঁদতে শুরু করল। কোনো শব্দ নেই। শুধু চোখ দিয়ে পানি পড়ছে।</p>
+<p>"কী হইছে?" সোবহান মাঝি জিজ্ঞেস করলেন।</p>
+<p>"কিছু না, চাচা।" ছেলেটা হাতের উল্টা পিঠ দিয়ে চোখ মুছল। "আম্মাও এমন করে ডাল রান্ধে।"</p>
+<p>সোবহান মাঝি আর কিছু জিজ্ঞেস করলেন না।</p>
+<p>খাওয়া শেষ হলে মিলন কাছে এসে বসল। গলা নিচু করে বলল, "চাচা, আপনাকে সব খুলে বলি। ওপারে স্কুলের পশ্চিম দিকে একটা খাল আছে। খালের ওপর পাকা পুল।"</p>
+<p>"জানি। হাড়িভাঙার পুল।"</p>
+<p>"ওই পুল দিয়েই আর্মির ট্রাক আসে। গোলাবারুদ আসে। রসদ আসে। পুলটা না থাকলে ওদের অনেক দূর ঘুরে আসতে হবে।"</p>
+<p>সোবহান মাঝি চুপ করে শুনছিলেন।</p>
+<p>"আমাদের কাজ পুলটা ভাঙা। আজ রাতেই। কাল ভোরে আর্মির একটা বড় দল আসার কথা। ওরা এলে এই পুরো এলাকায় আরও গ্রাম পুড়বে।"</p>
+<p>"তোমরা পাঁচজন পারবা?"</p>
+<p>মিলন ঝোলাটা একটু ছুঁয়ে দেখাল। "জিনিস আছে, চাচা। ট্রেনিং নিয়া আসছি।"</p>
+<p>"কোথায় ট্রেনিং?"</p>
+<p>"ইন্ডিয়ায়। মেলাঘরে।"</p>
+<p>সোবহান মাঝি হঠাৎ সোজা হয়ে বসলেন। "মেলাঘর? ওইখানে... ওইখানে মজনু নামে কাউরে চিনো? কাজলি পাড়ের ছেলে। লম্বা, শ্যামলা। ডান ভুরুর ওপর একটা কাটা দাগ।"</p>
+<p>মিলন একটু ভাবল। তারপর মাথা নাড়ল। "চাচা, ওইখানে হাজার হাজার ছেলে। সবার নাম তো জানি না। তবে খুঁজে দেখব। কথা দিলাম।"</p>
+<p>সোবহান মাঝি মাথা নাড়লেন। আর কিছু বললেন না।</p>
+<p>তারপর উঠে দাঁড়ালেন। নৌকার দড়ি খুলতে খুলতে বললেন, "শোনো সবাই। নৌকায় উঠে কেউ কথা বলবা না। নড়বা না। ছইয়ের ভেতর শুইয়া থাকবা। হারিকেন জ্বলবে না। আমি যখন বলব মাথা নামাও, তখন একদম পাটাতনের সাথে মিশে যাবা। বুঝছ?"</p>
+<p>পাঁচজন একসাথে মাথা নাড়ল।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>নৌকা ছাড়ল।</p>
+<p>কাজলি নদী এই জায়গায় খুব চওড়া না। দিনের বেলা হলে আধা ঘণ্টা লাগে ওপারে যেতে। কিন্তু সোজা গেলে চলবে না। সোজা গেলে নৌকা গিয়ে উঠবে স্কুলঘরের ঘাটে। আর্মির নাকের ডগায়।</p>
+<p>সোবহান মাঝি নৌকা নিলেন ভাটির দিকে। স্রোতের সাথে। বৈঠা পানিতে পড়ছে আস্তে, খুব আস্তে। কোনো ছলাৎ শব্দ নেই। চল্লিশ বছরের অভ্যাস। বৈঠা যেন পানি কাটছে না, পানিকে আদর করছে।</p>
+<p>আকাশে মেঘ। চাঁদ নেই। চারদিকে শুধু অন্ধকার আর নদীর গন্ধ। দুই পাড়ে ঝিঁঝিঁ ডাকছে। মাঝে মাঝে একটা মাছ লাফিয়ে উঠছে পানিতে।</p>
+<p>ছইয়ের ভেতর পাঁচটা ছেলে শুয়ে আছে। কারও নিঃশ্বাসের শব্দও শোনা যায় না।</p>
+<p>আধা মাইলের মতো ভাটিতে এসে নদীটা একটা বাঁক নিয়েছে। বাঁকের মুখে একটা চর। চরের ওপর মানুষ সমান উঁচু কাশবন আর হোগলা। সোবহান মাঝির পরিকল্পনা ছিল চরের আড়াল দিয়ে ওপারের দিকে যাওয়া। ওখানে পাড় নিচু, জঙ্গল ঘন। ওখান থেকে হাড়িভাঙার পুল হাঁটাপথে বিশ মিনিট।</p>
+<p>চরের কাছাকাছি আসতেই শব্দটা শোনা গেল।</p>
+<p>ভট ভট ভট ভট।</p>
+<p>লঞ্চ।</p>
+<p>সোবহান মাঝির হাত থেমে গেল। শব্দটা আসছে উজান থেকে। দ্রুত এগিয়ে আসছে।</p>
+<p>তারপর আলো দেখা গেল। বড়, সাদা একটা আলো। নদীর ওপর ঘুরছে। ডান থেকে বাঁয়ে। বাঁ থেকে ডানে। পানির ওপর আলো পড়ে ঝিকমিক করছে।</p>
+<p>"মাথা নামাও," সোবহান মাঝি ফিসফিস করে বললেন।</p>
+<p>তিনি এক টানে নৌকাটা ঘুরিয়ে দিলেন চরের দিকে। দুই টান। তিন টান। নৌকার মাথা গিয়ে ঢুকল হোগলার বনে। হোগলা পাতা দুই পাশ থেকে নৌকাটাকে ঢেকে দিল।</p>
+<p>তারপর সোবহান মাঝি বৈঠা তুলে নিজেও শুয়ে পড়লেন নৌকার পেছনে।</p>
+<p>লঞ্চের শব্দ আরও কাছে এল। ভট ভট ভট। ইঞ্জিনের তেলপোড়া গন্ধ নাকে এল। লঞ্চ থেকে কারা যেন কথা বলছে। উর্দুতে। একজন জোরে হাসল।</p>
+<p>আলোটা ঘুরে এল চরের দিকে।</p>
+<p>সোবহান মাঝি চোখ বন্ধ করলেন।</p>
+<p>হোগলা পাতার ফাঁক দিয়ে আলো এসে পড়ল নৌকার ওপর। সোবহান মাঝি চোখ বন্ধ করেও টের পেলেন, চোখের পাতার ওপাশটা লাল হয়ে গেছে।</p>
+<p>এক সেকেন্ড।</p>
+<p>দুই সেকেন্ড।</p>
+<p>তিন সেকেন্ড।</p>
+<p>তাঁর মনে হলো, এই তিন সেকেন্ড তিন বছরের সমান।</p>
+<p>ছইয়ের ভেতর থেকে খুব আস্তে একটা শব্দ এল। কেউ একজন দোয়া পড়ছে। ঠোঁট নাড়ছে, কিন্তু গলা দিয়ে আওয়াজ বের হচ্ছে না।</p>
+<p>তারপর আলোটা সরে গেল।</p>
+<p>লঞ্চটা চরের পাশ দিয়ে চলে গেল ভাটির দিকে। ভট ভট শব্দটা আস্তে আস্তে দূরে মিলিয়ে গেল। আলোটা একসময় একটা ছোট বিন্দু হয়ে গেল। তারপর বাঁক ঘুরে হারিয়ে গেল।</p>
+<p>কেউ অনেকক্ষণ নড়ল না।</p>
+<p>তারপর ছইয়ের ভেতর থেকে মিলনের ফিসফিস গলা শোনা গেল, "চাচা, আপনি ঠিক আছেন?"</p>
+<p>সোবহান মাঝি উঠে বসলেন। টের পেলেন, তাঁর লুঙ্গি ঘামে ভিজে গেছে। শ্রাবণের এই ঠান্ডা রাতেও।</p>
+<p>"ঠিক আছি," তিনি বললেন। "চলো।"</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>চরের পেছন দিয়ে নৌকা এগোল। এবার আরও আস্তে। ওপারের পাড় যত কাছে আসছে, সোবহান মাঝি তত আস্তে বৈঠা বাইছেন। পাড়ে একটা বড় শিমুল গাছ। তার নিচে পাড়টা ভাঙা। নৌকা ভেড়ানোর জন্য জায়গাটা ভালো।</p>
+<p>নৌকার তলা কাদায় ঠেকল।</p>
+<p>ছেলেরা একে একে নামল। কাদায় পা ডুবে যাচ্ছে। খোঁড়া ছেলেটাকে দুইজন ধরে নামাল। মিলন সবার শেষে নামল।</p>
+<p>নামার আগে সে একবার সোবহান মাঝির দিকে ফিরল।</p>
+<p>"চাচা, ফিরার সময় আমরা আর এই পথে আসব না। অন্য দিক দিয়ে যাব। আপনি চলে যান।"</p>
+<p>"আমি এইখানে থাকব," সোবহান মাঝি বললেন। "ভোর পর্যন্ত। কেউ যদি ফিরতে চায়, শিমুল গাছের নিচে আইসা তিনবার ডাহুকের ডাক দিবা।"</p>
+<p>মিলন কিছুক্ষণ তাকিয়ে থাকল। তারপর হঠাৎ নিচু হয়ে সোবহান মাঝির পা ছুঁয়ে সালাম করল।</p>
+<p>ঠিক মজনুর মতো।</p>
+<p>সোবহান মাঝি কিছু বলতে পারলেন না। শুধু মিলনের মাথায় একবার হাত রাখলেন।</p>
+<p>তারপর পাঁচটা ছায়া জঙ্গলের অন্ধকারে মিলিয়ে গেল।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>রাত গড়াতে লাগল।</p>
+<p>সোবহান মাঝি নৌকা নিয়ে শিমুল গাছের নিচে কচুরিপানার আড়ালে বসে থাকলেন। মশা কামড়াচ্ছে। একটা ব্যাঙ ডাকছে একটানা। আকাশে মেঘ সরে গিয়ে দুই-একটা তারা বের হয়েছে।</p>
+<p>তিনি অপেক্ষা করছিলেন।</p>
+<p>কিসের অপেক্ষা, তিনি নিজেও ঠিক জানেন না। হয়তো একটা শব্দের। হয়তো ছেলেগুলোর ফিরে আসার। হয়তো খারাপ কোনো খবরের।</p>
+<p>বসে থাকতে থাকতে তাঁর মনে পড়ল মজনুর ছোটবেলার কথা। পাঁচ বছর বয়সে মজনু প্রথম নৌকায় উঠেছিল। ভয় পেয়ে বাবার কোমর জড়িয়ে ধরে ছিল। "আব্বা, নৌকা যদি উল্টায়?"</p>
+<p>"উল্টাবে না। আমি আছি না?"</p>
+<p>"তুমি সব সময় থাকবা?"</p>
+<p>"সব সময়।"</p>
+<p>বড় হয়ে মজনু নিজেই বৈঠা ধরতে শিখেছিল। বাবার চেয়ে জোরে বাইত। কিন্তু বাবার মতো নিঃশব্দে বাইতে পারত না। সোবহান মাঝি হাসতেন। বলতেন, "নদীর সাথে ঝগড়া করিস না রে। নদীর সাথে কথা বল।"</p>
+<p>এখন মজনু কোথায় আছে, কে জানে। কোন নদীর পাড়ে, কোন জঙ্গলে, কোন অন্ধকারে।</p>
+<p>"তুমি সব সময় থাকবা?"</p>
+<p>"সব সময়।"</p>
+<p>কথা রাখতে পারেননি তিনি।</p>
+<p>রাত তখন কত হবে? তিনটা? সাড়ে তিনটা? হঠাৎ পশ্চিম দিকের আকাশটা লাল হয়ে উঠল।</p>
+<p>তারপর শব্দ।</p>
+<p>গুড়ুম!</p>
+<p>এত জোরে যে নদীর পানি কেঁপে উঠল। শিমুল গাছের ডাল থেকে ঘুমন্ত পাখিরা চিৎকার করে উড়ে গেল। গ্রামের দিক থেকে কুকুর ডেকে উঠল একসাথে।</p>
+<p>হাড়িভাঙার পুল।</p>
+<p>সোবহান মাঝি দাঁড়িয়ে গেলেন নৌকার ওপর। পশ্চিমের আকাশে আগুনের আভা। তারপর গুলির শব্দ। ঠা ঠা ঠা ঠা। অনেকক্ষণ ধরে। স্কুলঘরের দিক থেকে সাইরেনের মতো কিছু একটা বাজছে।</p>
+<p>তিনি দাঁড়িয়েই থাকলেন। বুক ধড়ফড় করছে।</p>
+<p>ছেলেগুলো কি পালাতে পেরেছে?</p>
+<p>গুলির শব্দ একসময় থেমে গেল।</p>
+<p>তারপর অনেকক্ষণ আর কিছু নেই। শুধু নীরবতা।</p>
+<p>ফজরের আজানের একটু আগে, যখন পুবের আকাশ ধূসর হতে শুরু করেছে, জঙ্গলের ভেতর থেকে একটা ডাক এল।</p>
+<p>ডাহুকের ডাক।</p>
+<p>একবার।</p>
+<p>দুইবার।</p>
+<p>তিনবার।</p>
+<p>সোবহান মাঝি লাফিয়ে উঠলেন।</p>
+<p>জঙ্গল থেকে বের হয়ে এল তিনজন। মিলন আর আরও দুইজন। সবার গায়ে কাদা আর ছাই। একজনের হাত থেকে রক্ত পড়ছে।</p>
+<p>"আর দুইজন?" সোবহান মাঝি জিজ্ঞেস করলেন। গলাটা কেঁপে গেল।</p>
+<p>"ওরা অন্য দিক দিয়ে গেছে, চাচা। পরিকল্পনা মতো। ভয় নাই।" মিলন হাঁপাচ্ছে। কিন্তু তার মুখে একটা হাসি। "পুল নাই, চাচা। মাঝখান থেকে দুই ভাগ। কাল ভোরে ওদের কোনো ট্রাক আসবে না।"</p>
+<p>সোবহান মাঝি কিছু বললেন না। শুধু বললেন, "উঠো। তাড়াতাড়ি।"</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>ফেরার পথে সূর্য উঠল।</p>
+<p>সোবহান মাঝি ছেলেগুলোকে নামিয়ে দিলেন এপারের একটা নির্জন জায়গায়, বাঁশঝাড়ের পেছনে। ওখান থেকে ওরা চলে যাবে বিলের পথে। কোথায় যাবে, সোবহান মাঝি জিজ্ঞেস করেননি। জানলে বিপদ।</p>
+<p>যাওয়ার আগে মিলন তার ঝোলা থেকে একটা ছোট কাপড়ের টুকরা বের করল। ভাঁজ করা। সোবহান মাঝির হাতে দিল।</p>
+<p>"এইটা রাখেন, চাচা।"</p>
+<p>সোবহান মাঝি ভাঁজ খুললেন।</p>
+<p>একটা পতাকা। হাতে সেলাই করা। সবুজ জমিন। মাঝখানে লাল একটা গোল সূর্য। আর সেই লাল সূর্যের ভেতরে হলুদ রঙের একটা ছোট মানচিত্র।</p>
+<p>"এইটা কী, বাবা?"</p>
+<p>"আমাদের দেশের পতাকা, চাচা। নতুন দেশের।"</p>
+<p>সোবহান মাঝি অনেকক্ষণ পতাকাটার দিকে তাকিয়ে থাকলেন। সবুজ। লাল। হলুদ। আঙুল দিয়ে সেলাইগুলো ছুঁয়ে দেখলেন। কারও মা হয়তো রাত জেগে সেলাই করেছে।</p>
+<p>"লুকায়ে রাখবেন," মিলন বলল। "যেদিন দেশ স্বাধীন হবে, সেদিন নৌকার মাথায় উড়াবেন।"</p>
+<p>"সেই দিন আসবে?"</p>
+<p>মিলন হাসল। এই প্রথম তাকে ঠিক তার বয়সী একটা ছেলের মতো লাগল।</p>
+<p>"আসবে, চাচা। আসতেই হবে।"</p>
+<p>তারপর তিনজন বাঁশঝাড়ের ভেতর মিলিয়ে গেল।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>সেদিন দুপুরে হাশেম মুন্সি এল।</p>
+<p>সাথে দুইজন লোক। হাতে লাঠি। সোবহান মাঝি তখন উঠানে বসে জাল সেলাই করছিলেন।</p>
+<p>"সোবহান মিয়া।"</p>
+<p>"আসেন, মুন্সি সাব।"</p>
+<p>হাশেম মুন্সি বসল না। দাঁড়িয়ে দাঁড়িয়ে চারদিকে চোখ বোলাল। ঘরের দরজা, রান্নাঘর, গোয়ালঘর।</p>
+<p>"কাল রাতে হাড়িভাঙার পুল উড়ায়ে দিছে। শুনছ?"</p>
+<p>"শুনছি। রাতে বড় শব্দ হইছিল। ভয়ে ঘুম ভাইঙ্গা গেছিল।"</p>
+<p>"মুক্তি আসছিল।" হাশেম মুন্সি থুতু ফেলল। "নদী পার হইয়া আসছিল। নৌকা ছাড়া তো নদী পার হওয়া যায় না। এই ঘাটে নৌকা কয়টা, সোবহান মিয়া?"</p>
+<p>"আমার একটা। আর রহিমের একটা। রহিমের নৌকা তো এক মাস ধরে ডাঙায় তোলা। তলা ফুটা।"</p>
+<p>"তাইলে তোমারটা।"</p>
+<p>সোবহান মাঝি জাল থেকে চোখ তুললেন। শান্ত গলায় বললেন, "মুন্সি সাব, আমার বয়স বাষট্টি। চোখে রাতে ভালো দেখি না। হাতে আগের জোর নাই। কাল রাতে আমি ঘাটে গেছিলাম সন্ধ্যায়। দুইটা পুঁটি মাছ ধরছি। তারপর বাড়ি আইসা ঘুমাইছি। জমিলারে জিজ্ঞেস করেন।"</p>
+<p>জমিলা বেগম রান্নাঘরের দরজায় দাঁড়িয়ে ছিলেন। মাথায় ঘোমটা টানা। বললেন, "সারা রাত তো উনার নাক ডাকার শব্দে আমি ঘুমাইতে পারি নাই, মুন্সি সাব।"</p>
+<p>হাশেম মুন্সির সাথের একটা লোক হেসে ফেলল। হাশেম মুন্সি তার দিকে কড়া চোখে তাকাল।</p>
+<p>তারপর সোবহান মাঝির দিকে ফিরে বলল, "তোমার ছেলে মজনু কোথায়, সোবহান মিয়া?"</p>
+<p>উঠানটা হঠাৎ চুপ হয়ে গেল।</p>
+<p>সোবহান মাঝি জাল সেলাইয়ের সুইটা নামিয়ে রাখলেন।</p>
+<p>"নারায়ণগঞ্জে গেছে। কাজের খোঁজে। চৈত্র মাসে গেছে। তারপর আর খবর নাই। শহরের যে অবস্থা, কে জানে বাঁইচা আছে কি না।"</p>
+<p>কথাটা বলতে গিয়ে তাঁর গলা কেঁপে গেল। আর সেই কাঁপনটা মিথ্যা ছিল না।</p>
+<p>হাশেম মুন্সি কিছুক্ষণ তাকিয়ে থাকল। তারপর বলল, "নৌকাটা সাবধানে রাইখো, সোবহান মিয়া। আর্মি যদি জানে এই নৌকায় মুক্তি পার হইছে, নৌকাও পুড়বে, ঘরও পুড়বে।"</p>
+<p>তারপর চলে গেল।</p>
+<p>জমিলা বেগম অনেকক্ষণ রান্নাঘরের দরজায় দাঁড়িয়ে থাকলেন। তারপর স্বামীর পাশে এসে বসলেন।</p>
+<p>"আবার যাইবা?" আস্তে জিজ্ঞেস করলেন।</p>
+<p>সোবহান মাঝি জাল সেলাই করতে থাকলেন। কোনো উত্তর দিলেন না।</p>
+<p>জমিলা বেগমও আর কিছু জিজ্ঞেস করলেন না। উত্তরটা তিনি জানতেন।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>সেই রাতের পর থেকে কাজলি নদীর ঘাটে একটা নিয়ম চালু হলো। কোনো কোনো রাতে বাঁশঝাড়ের ভেতর থেকে তিনবার ডাহুক ডাকে। আর সোবহান মাঝি উঠে যান।</p>
+<p>কখনো দুইজন আসে। কখনো সাতজন। কখনো একজন আহত ছেলেকে বয়ে আনে আরেকজন। কখনো আসে শুধু একটা চিঠি, যেটা ওপারের কারও কাছে পৌঁছাতে হবে। কখনো আসে কাপড়ে মোড়ানো ভারী বাক্স, যেটা কী, সোবহান মাঝি জিজ্ঞেস করেন না।</p>
+<p>আর প্রতিবার জমিলা বেগম ভাত রাঁধেন। বেশি করে। গামছায় বেঁধে দেন।</p>
+<p>গ্রামের লোকে কিছু জানে না। জানে শুধু, সোবহান মাঝির বয়স হয়েছে, রাতে ঘুম হয় না, তাই ঘাটে বসে থাকেন।</p>
+<p>লঞ্চ আরও কয়েকবার এসেছে। একবার একদম কাছ দিয়ে গেছে, এত কাছে যে লঞ্চের ঢেউয়ে নৌকা দুলে উঠেছিল। প্রতিবার সোবহান মাঝি নৌকা নিয়ে ঢুকে গেছেন হোগলার বনে, কচুরিপানার নিচে, ভাঙা পাড়ের ছায়ায়। কাজলি নদী তাঁকে লুকিয়ে রেখেছে। চল্লিশ বছর তিনি এই নদীর সাথে কথা বলেছেন। এখন নদী তার প্রতিদান দিচ্ছে।</p>
+<p>মিলনের পতাকাটা তিনি রেখেছেন ছইয়ের ভেতর, বাঁশের চাটাইয়ের দুই স্তরের মাঝখানে। কেউ খুঁজলেও পাবে না। মাঝে মাঝে রাতে, যখন নদী একদম চুপ, তিনি হাত বাড়িয়ে চাটাইয়ের ওপর দিয়ে জায়গাটা ছুঁয়ে দেখেন।</p>
+<p>আছে।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>আশ্বিন মাসের এক রাতে, ধানক্ষেতে যখন সোনালি রং ধরতে শুরু করেছে, বাঁশঝাড়ে আবার ডাহুক ডাকল।</p>
+<p>সোবহান মাঝি গিয়ে দেখলেন, একটা ছেলে একা দাঁড়িয়ে আছে। অচেনা মুখ।</p>
+<p>"চাচা, আপনি সোবহান মাঝি?"</p>
+<p>"হ।"</p>
+<p>ছেলেটা পকেট থেকে একটা ভাঁজ করা কাগজ বের করল। "মিলন ভাই পাঠাইছে। আপনার জন্য।"</p>
+<p>সোবহান মাঝি কাগজটা নিলেন। পড়তে জানেন না তিনি। অন্ধকারে কাগজটা হাতে নিয়ে দাঁড়িয়ে থাকলেন।</p>
+<p>"কী লেখা আছে, বাবা? পইড়া শুনাও।"</p>
+<p>ছেলেটা দেশলাই জ্বালাল। হাত দিয়ে আগুনটা আড়াল করে পড়ল:</p>
+<p>"চাচা, মজনু ভাইকে খুঁজে পেয়েছি। দুই নম্বর সেক্টরে আছে। ভালো আছে। ডান ভুরুর ওপর কাটা দাগ। আপনার কথা বলেছি। শুনে অনেকক্ষণ কিছু বলেনি। তারপর বলেছে, আব্বারে বলবা, নদীর সাথে আর ঝগড়া করি না। কথা বলি।"</p>
+<p>দেশলাইয়ের কাঠিটা নিভে গেল।</p>
+<p>অন্ধকারে সোবহান মাঝি দাঁড়িয়ে থাকলেন। কাগজটা বুকের সাথে চেপে ধরে।</p>
+<p>তারপর তিনি বসে পড়লেন জারুল গাছের গোড়ায়। আর তিন মাসে এই প্রথম, বাষট্টি বছরের সোবহান মাঝি শব্দ করে কাঁদলেন।</p>
+<p>ছেলেটা চুপ করে পাশে দাঁড়িয়ে থাকল।</p>
+<p>অনেকক্ষণ পর সোবহান মাঝি চোখ মুছে উঠে দাঁড়ালেন। দড়ি খুললেন।</p>
+<p>"কোন দিকে যাবা, বাবা? চলো, পার করে দিই।"</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>সেই রাতে বাড়ি ফিরে তিনি জমিলা বেগমকে ঘুম থেকে তুললেন। কিছু বললেন না প্রথমে। শুধু কাগজটা তাঁর হাতে দিলেন।</p>
+<p>জমিলা বেগমও পড়তে জানেন না। কিন্তু স্বামীর মুখ দেখে তিনি বুঝে গেলেন।</p>
+<p>পরদিন রাতে ভাত বাড়ার সময় তিনি তিনটা থালা বের করলেন।</p>
+<p>আর এবার একটা থালাও তুলে রাখলেন না।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>শীত আসছে। নদীর পানি কমছে। চরগুলো জেগে উঠছে। সকালে কুয়াশায় ওপারের স্কুলঘর দেখা যায় না।</p>
+<p>সোবহান মাঝি এখনো রাতে ঘাটে বসে থাকেন। এখনো ডাহুক ডাকলে উঠে যান।</p>
+<p>আর মাঝে মাঝে, যখন নদী একদম চুপ থাকে, তিনি ছইয়ের ভেতর হাত বাড়িয়ে চাটাইয়ের ফাঁকটা ছুঁয়ে দেখেন।</p>
+<p>সবুজ। লাল। হলুদ।</p>
+<p>আছে।</p>
+<p>যেদিন দেশ স্বাধীন হবে, সেদিন এই পতাকা উড়বে নৌকার মাথায়। আর সেদিন সোবহান মাঝি নদী পার হবেন দিনের আলোয়। বুক ফুলিয়ে। বৈঠার ছলাৎ ছলাৎ শব্দ করে।</p>
+<p>সেদিন আর লুকানোর দরকার হবে না।</p>
+<p>সেই দিনের জন্যই এখন রাতের মাঝি অপেক্ষা করেন।</p>
+    </div>
+    <div class="ch-end">— গল্প এক শেষ —<br><a href="#toc">↑ সূচিপত্রে ফিরুন</a></div>
+  </article>
+
+  <p class="coming">পরের গল্পগুলো শিগগিরই আসছে…</p>
+
+  <h2 class="section-title">লেখক পরিচিতি</h2>
+  <div class="author-card">
+    <h3>নুরজাহান আঁখি</h3>
+    <p>চট্টগ্রামের মেয়ে। কবিতা, ছোটগল্প, উপন্যাস, ভূতের গল্প, রহস্য আর গান লেখেন। তাঁর সব লেখা এক জায়গায় রাখা আছে নিজের সাহিত্যভুবন <b>আঁখির লেখালয়</b>-এ।</p>
+    <p style="margin-top:.8rem;font-style:italic">আমার শব্দ, আমার গল্প, আমার পৃথিবী।</p>
+  </div>
+
+</main>
+
+<footer>
+  © নুরজাহান আঁখি · <a href="index.html">আঁখির লেখালয়</a> · <a href="chotogolpo.html">ছোটগল্প</a>
+</footer>
+
+<a href="#" class="to-top" id="toTop" aria-label="ওপরে যান">↑</a>
+<div class="toast" id="toast">কপি হয়েছে</div>
+
+<script>
+(function(){
+  var bnD = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  function toBn(n){ return String(n).replace(/\d/g, function(d){ return bnD[d]; }); }
+  /* reading time, about 150 words a minute */
+  document.querySelectorAll('.chapter').forEach(function(ch){
+    var body = document.getElementById(ch.id + '-body'); if(!body) return;
+    var words = body.textContent.trim().split(/\s+/).length;
+    var mins = Math.max(1, Math.round(words / 150));
+    document.querySelectorAll('.rt[data-for="' + ch.id + '"]').forEach(function(el){ el.textContent = 'পড়তে সময় লাগবে প্রায় ' + toBn(mins) + ' মিনিট'; });
+  });
+  var root = document.documentElement;
+  var base = parseFloat(getComputedStyle(root).getPropertyValue('--fs')) || 19, size = base;
+  try{ var s = localStorage.getItem('sdb-fs'); if(s) size = parseFloat(s); }catch(e){}
+  function apply(){ root.style.setProperty('--fs', size + 'px'); try{ localStorage.setItem('sdb-fs', size); }catch(e){} }
+  apply();
+  document.getElementById('fsUp').onclick = function(){ size = Math.min(28, size + 1); apply(); };
+  document.getElementById('fsDown').onclick = function(){ size = Math.max(14, size - 1); apply(); };
+  document.getElementById('fsReset').onclick = function(){ size = base; apply(); };
+  var themeBtn = document.getElementById('theme');
+  try{ if(localStorage.getItem('sdb-theme') === 'day') document.body.classList.add('day'); }catch(e){}
+  function syncTheme(){ themeBtn.textContent = document.body.classList.contains('day') ? '☾' : '☀'; }
+  syncTheme();
+  themeBtn.onclick = function(){ document.body.classList.toggle('day'); syncTheme();
+    try{ localStorage.setItem('sdb-theme', document.body.classList.contains('day') ? 'day' : 'night'); }catch(e){} };
+  var toast = document.getElementById('toast');
+  function showToast(t){ toast.textContent = t; toast.classList.add('show'); setTimeout(function(){ toast.classList.remove('show'); }, 1800); }
+  function fallbackCopy(text){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); showToast('কপি হয়েছে'); }catch(e){ showToast('কপি করা গেল না'); } document.body.removeChild(ta); }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.onclick = function(){
+      var id = btn.getAttribute('data-copy'), ch = document.getElementById(id);
+      var paras = Array.prototype.map.call(document.querySelectorAll('#' + id + '-body p'), function(p){ return p.innerText.trim(); });
+      var text = ch.querySelector('.label').innerText + ': ' + ch.querySelector('h2').innerText + '\n\n' + paras.join('\n\n') + '\n\n— ষোলোই ডিসেম্বরের ভোর · নুরজাহান আঁখি';
+      if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(text).then(function(){ showToast('কপি হয়েছে'); }, function(){ fallbackCopy(text); }); }
+      else fallbackCopy(text);
+    };
+  });
+  var bar = document.getElementById('progress'), top = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){ var h = document.documentElement.scrollHeight - innerHeight;
+    bar.style.width = (h > 0 ? (scrollY / h) * 100 : 0) + '%'; top.classList.toggle('on', scrollY > 900); }, {passive:true});
+})();
+</script>
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+  window.addEventListener('load', function(){ document.body.classList.add('loaded'); });
+  setTimeout(function(){ document.body.classList.add('loaded'); }, 2500);
+  if(reduce || !('IntersectionObserver' in window)){ root.classList.remove('js'); return; }
+  document.querySelectorAll('.cover h1 .w').forEach(function(w,i){ w.style.animationDelay = (0.9 + i*0.45) + 's'; });
+  document.querySelectorAll('.ch-head, .ch-end, .toc li').forEach(function(t){ t.classList.add('reveal'); });
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(t){ io.observe(t); });
+  /* background: fireflies over the river */
+  var cv = document.createElement('canvas'); cv.id = 'dust'; document.body.insertBefore(cv, document.body.firstChild);
+  var ctx = cv.getContext('2d'), W, H, dpr = Math.min(2, window.devicePixelRatio || 1);
+  function size(){ W = innerWidth; H = innerHeight; cv.width = W*dpr; cv.height = H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); }
+  size(); addEventListener('resize', size);
+  var D = [], n = W < 600 ? 18 : 32;
+  for(var i=0;i<n;i++) D.push({x:Math.random()*W, y:Math.random()*H, r:.5+Math.random()*1.2, vx:(Math.random()-.5)*.12, vy:(Math.random()-.5)*.1, ph:Math.random()*6.28});
+  function frame(){
+    ctx.clearRect(0,0,W,H);
+    var c = document.body.classList.contains('day') ? '120,140,60' : '214,230,120';
+    D.forEach(function(d){ d.x += d.vx; d.y += d.vy; d.ph += .02;
+      if(d.x<0) d.x=W; if(d.x>W) d.x=0; if(d.y<0) d.y=H; if(d.y>H) d.y=0;
+      ctx.fillStyle = 'rgba(' + c + ',' + Math.max(0,(.05 + .45*Math.sin(d.ph))) + ')'; ctx.beginPath(); ctx.arc(d.x,d.y,d.r,0,Math.PI*2); ctx.fill(); });
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+<script src="assets/book-tools.js" defer></script>
+</body>
+</html>
