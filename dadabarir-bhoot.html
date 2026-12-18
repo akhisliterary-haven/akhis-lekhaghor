@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="bn" class="js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>দাদাবাড়ির ভূত — নুরজাহান আঁখি | আঁখির লেখালয়</title>
+<meta name="description" content="দাদাবাড়ির ভূত — নুরজাহান আঁখির হাসির উপন্যাস। চট্টগ্রামের পুরোনো বাড়ি বিক্রি ঠেকাতে তিন ভাইবোন মিলে বাড়িতে ভূত বানায়। তারপর যা হয়, তা আর কারও হাতে থাকে না।">
+<meta property="og:type" content="book">
+<meta property="og:site_name" content="আঁখির লেখালয়">
+<meta property="og:title" content="দাদাবাড়ির ভূত — নুরজাহান আঁখি | আঁখির লেখালয়">
+<meta property="og:description" content="বাড়ি বিক্রি ঠেকাতে তিন ভাইবোন মিলে নিজেদের বাড়িতে ভূত বানায়। তারপর যা হয়, তা আর কারও হাতে থাকে না।">
+<meta property="og:url" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/dadabarir-bhoot.html">
+<meta property="og:image" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/assets/share/dadabarir-bhoot.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="bn_BD">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="দাদাবাড়ির ভূত — নুরজাহান আঁখি | আঁখির লেখালয়">
+<meta name="twitter:description" content="বাড়ি বিক্রি ঠেকাতে তিন ভাইবোন মিলে নিজেদের বাড়িতে ভূত বানায়। তারপর যা হয়, তা আর কারও হাতে থাকে না।">
+<meta name="twitter:image" content="https://akhisliterary-haven.github.io/akhis-lekhaghor/assets/share/dadabarir-bhoot.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Galada&family=Tiro+Bangla&family=Noto+Serif+Bengali:wght@400;600;700&family=Hind+Siliguri:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0d0c1f;
+    --bg2:#16142e;
+    --ink:#ece7f2;
+    --ink-soft:#a29db6;
+    --gold:#e6b85c;
+    --gold-soft:rgba(230,184,92,.14);
+    --maroon:#d1453b;
+    --emerald:#8fb3a2;
+    --line:rgba(236,231,242,.1);
+    --card:rgba(22,20,46,.86);
+    --fs:19px;
+  }
+  body.day{
+    --bg:#f7f2e8;
+    --bg2:#ede5d6;
+    --ink:#221f2c;
+    --ink-soft:#655f72;
+    --gold:#8a6324;
+    --gold-soft:rgba(138,99,36,.1);
+    --maroon:#a3322b;
+    --emerald:#3d6b5a;
+    --line:rgba(34,31,44,.12);
+    --card:rgba(255,253,248,.9);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:70px}
+  body{background:var(--bg);color:var(--ink);font-family:'Noto Serif Bengali','Tiro Bangla',serif;line-height:1.95;transition:background .5s,color .5s;overflow-x:hidden}
+
+  .topbar{position:sticky;top:0;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.55rem 1rem;
+    background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);font-family:'Hind Siliguri',sans-serif}
+  .topbar a.home{color:var(--ink-soft);text-decoration:none;font-size:.92rem;white-space:nowrap}
+  .topbar a.home:hover{color:var(--gold)}
+  .controls{display:flex;align-items:center;gap:.35rem}
+  .controls button{font-family:'Hind Siliguri',sans-serif;background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;
+    min-width:2.4rem;height:2.1rem;padding:0 .7rem;cursor:pointer;font-size:.95rem;transition:.25s}
+  .controls button:hover{border-color:var(--gold);color:var(--gold)}
+  .controls .lbl{font-size:.82rem;color:var(--ink-soft);margin-right:.15rem}
+  @media (max-width:430px){ .controls .lbl,.topbar a.home span{display:none} }
+  .progress{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:linear-gradient(90deg,var(--emerald),var(--gold),var(--maroon))}
+
+  /* ---------- cover: an old house at night, a bedsheet ghost on the roof ---------- */
+  .cover{position:relative;min-height:94vh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
+    text-align:center;padding:16vh 1.5rem 5.5rem;background:#090a22}
+  body.day .cover{background:#8fb6d8}
+  .scene{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  @media (max-aspect-ratio:5/4){ .cover .scene{inset:auto auto 0 50%;transform:translateX(-50%);width:max(100vw,720px);height:auto} }
+
+  .sk1{stop-color:#090a22}.sk2{stop-color:#1d1840}.sk3{stop-color:#3a2547}
+  body.day .sk1{stop-color:#8fb6d8}body.day .sk2{stop-color:#c9dbe6}body.day .sk3{stop-color:#f2dcc0}
+  .star{fill:#fff6d8;animation:tw 3.5s ease-in-out infinite}
+  body.day .star{opacity:0;animation:none}
+  @keyframes tw{0%,100%{opacity:.25}50%{opacity:1}}
+  .moon{fill:#fbefc5}.crater{fill:#e9d9a4;opacity:.7}
+  body.day .moon{fill:#fffdf3}body.day .crater{opacity:.25}
+  .moonglow{animation:pulse 6s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.75}50%{opacity:1}}
+  .far{fill:#15122c}body.day .far{fill:#9aa7b7}
+  .trunk{stroke:#1a1410;stroke-width:16;fill:none;stroke-linecap:round}
+  .leaves circle{fill:#123022}body.day .leaves circle{fill:#4f8a52}
+  .guava{fill:#6f9a3e}body.day .guava{fill:#b4d36a}
+  body.day .trunk{stroke:#5a4030}
+  .wl1{stop-color:#6e5f3c}.wl2{stop-color:#4a3f29}
+  body.day .wl1{stop-color:#d8be7c}body.day .wl2{stop-color:#bfa262}
+  .wallshade,.band{fill:#3a3120}body.day .wallshade,body.day .band{fill:#9c8350}
+  .crack{stroke:#2c2517;stroke-width:2;fill:none}
+  .patch{fill:#5d5033;opacity:.7}body.day .patch{fill:#a99063}
+  .frame{fill:#2b2418}.shut{fill:#244a3c;stroke:#183229;stroke-width:2}
+  body.day .frame{fill:#6b5434}body.day .shut{fill:#3f7a5f;stroke:#2c5a45}
+  .ajar{transform:skewY(-6deg);transform-origin:826px 538px}
+  .pane{fill:#f7c766}.bar{fill:#2b2418}
+  .winglow{animation:flick 4s steps(1) infinite}
+  @keyframes flick{0%,100%{opacity:1}46%{opacity:.6}48%{opacity:1}72%{opacity:.8}}
+  body.day .pane{fill:#f3dca0}body.day .winglow{opacity:.2;animation:none}
+  .door{fill:#2f2215}body.day .door{fill:#6a4a2c}
+  .step,.bwall,.pillar{fill:#2a2418}body.day .step,body.day .bwall,body.day .pillar{fill:#a08a66}
+  .ck{fill:#5a4d31}.ckroof{fill:#2e2718}.ckdoor{fill:#2b2014}.ckwin{fill:#1c1710}.tank{fill:#2c2a2a}
+  .ckgap{fill:#ffcf6e;opacity:0;animation:gap 5s ease-in-out infinite}
+  @keyframes gap{0%,55%,100%{opacity:0}62%,80%{opacity:.9}}
+  .lock{fill:#a68a42}
+  body.day .ck{fill:#c8ae72}body.day .ckroof{fill:#7c6640}body.day .ckdoor{fill:#6a4a2c}body.day .ckwin{fill:#4a3a28}body.day .tank{fill:#5b6066}
+  .sheet{fill:#f1efe6}.eye{fill:#14101c}.shoe{fill:#d1453b}.lace{fill:#fff}
+  .ghost{transform-box:fill-box;transform-origin:50% 100%;animation:sway 3.2s ease-in-out infinite}
+  @keyframes sway{0%,100%{transform:rotate(-2.5deg) translateY(0)}50%{transform:rotate(2.5deg) translateY(-4px)}}
+  .catbody,.tail{fill:#0b0a10}.tail{fill:none;stroke:#0b0a10;stroke-width:6;stroke-linecap:round}
+  body.day .catbody{fill:#3b3434}body.day .tail{stroke:#3b3434}
+  .cateyes ellipse{fill:#ffd23f}
+  .cateyes{animation:blink 5s infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+  .plaque{fill:#d8c79a}.plaquet{font-family:'Hind Siliguri',sans-serif;font-size:14px;fill:#3a2c18}
+  .ground{fill:#0b0a14}body.day .ground{fill:#7d6d55}
+  .cover-content{position:relative;z-index:2}
+  .cover .genre{font-family:'Hind Siliguri',sans-serif;font-size:.95rem;letter-spacing:.06em;color:#e6b85c}
+  .cover h1{font-family:'Galada','Tiro Bangla',serif;font-weight:400;font-size:clamp(3rem,13vw,5.6rem);line-height:1.2;margin:.9rem 0 .8rem;color:#fbefc5;
+    text-shadow:0 2px 24px rgba(0,0,0,.6)}
+  .cover h1 .w{display:inline-block}
+  .cover .whisper{font-size:1.02rem;color:#cfc8b8;font-style:italic}
+  .cover .author{margin-top:1.8rem;font-family:'Hind Siliguri',sans-serif;color:#e6b85c;font-size:1.05rem;letter-spacing:.08em}
+  body.day .cover .genre,body.day .cover .author{color:#8a6a2a}
+  body.day .cover .whisper{color:#4a4a40}
+  body.day .cover h1{color:#2a2140;text-shadow:0 2px 20px rgba(255,255,255,.8)}
+  .cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(transparent,rgba(13,12,31,.85) 60%,#0d0c1f);pointer-events:none}
+  body.day .cover::after{background:linear-gradient(transparent,rgba(247,242,232,.85) 60%,#f7f2e8)}
+  .scroll-hint{position:absolute;bottom:1.4rem;left:50%;transform:translateX(-50%);z-index:3;font-family:'Hind Siliguri',sans-serif;font-size:.85rem;color:#cfc8b8;text-decoration:none;animation:hint 2.4s ease-in-out infinite}
+  body.day .scroll-hint{color:#4a4a40}
+  @keyframes hint{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,6px)}}
+  /* title: words pop in with a little wobble, like a sheet ghost saying boo */
+  .js .cover .genre,.js .cover h1 .w,.js .cover .whisper,.js .cover .author{opacity:0}
+  .loaded .cover .genre{animation:fadeUp 1.2s .2s forwards}
+  .loaded .cover h1 .w{animation:move 1.1s cubic-bezier(.5,0,.2,1.2) forwards}
+  .loaded .cover .whisper{animation:fadeUp 1.4s 3.4s forwards}
+  .loaded .cover .author{animation:fadeUp 1.4s 4s forwards}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+  @keyframes move{0%{opacity:0;transform:translateY(26px) scale(.8) rotate(-6deg)}60%{opacity:1;transform:translateY(-6px) scale(1.06) rotate(3deg)}100%{opacity:1;transform:none}}
+
+  .wrap{max-width:740px;margin:0 auto;padding:0 1.25rem;position:relative;z-index:1}
+  .intro{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:16px;padding:1.5rem 1.5rem;margin-top:3.5rem;
+    font-size:calc(var(--fs) * .92);color:var(--ink-soft)}
+  .intro p+p{margin-top:.8em}
+  .intro b{color:var(--ink);font-weight:600}
+  .section-title{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.7rem;text-align:center;margin:4rem 0 1.5rem;color:var(--gold)}
+  .toc{list-style:none;display:grid;gap:.55rem}
+  .toc li a,.toc li.soon{display:flex;align-items:center;gap:1rem;padding:.85rem 1.1rem;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:.3s}
+  .toc li a:hover{border-color:var(--gold);transform:translateX(4px);box-shadow:0 0 22px var(--gold-soft)}
+  .toc .num{font-family:'Tiro Bangla',serif;font-size:1.35rem;color:var(--gold);width:2rem;text-align:center;flex-shrink:0}
+  .toc .t{flex:1}.toc .t b{display:block;font-weight:600;font-size:1.04rem}
+  .toc .t small{font-family:'Hind Siliguri',sans-serif;color:var(--ink-soft);font-size:.82rem}
+  .toc .arr{color:var(--gold)}
+  .toc li.soon{opacity:.45}
+
+  .chapter{margin-top:4.5rem;padding:2.4rem clamp(1.1rem,5vw,2.6rem) 2rem;background:var(--card);border:1px solid var(--line);border-radius:20px;position:relative}
+  .chapter::before{content:"";position:absolute;inset:0 0 auto 0;height:6px;border-radius:20px 20px 0 0;
+    background:linear-gradient(90deg,#3a2f6b,var(--gold),#3a2f6b);opacity:.7}
+  .ch-head{text-align:center;margin-bottom:2rem}
+  .ch-head .orn{font-size:1.6rem;color:var(--gold);line-height:1}
+  .ch-head .label{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;color:var(--ink-soft);margin-top:.5rem;letter-spacing:.06em}
+  .ch-head h2{font-family:'Tiro Bangla',serif;font-weight:400;font-size:clamp(1.9rem,7vw,2.6rem);margin:.3rem 0 .6rem;line-height:1.35}
+  .ch-meta{display:flex;justify-content:center;align-items:center;gap:.8rem;flex-wrap:wrap;font-family:'Hind Siliguri',sans-serif;font-size:.86rem;color:var(--emerald)}
+  .copy-btn{font-family:'Hind Siliguri',sans-serif;font-size:.85rem;background:var(--gold-soft);color:var(--gold);border:1px solid color-mix(in srgb,var(--gold) 40%,transparent);
+    border-radius:999px;padding:.3rem 1rem;cursor:pointer;transition:.25s}
+  .copy-btn:hover{background:var(--gold);color:var(--bg)}
+  .ch-body{font-size:var(--fs);line-height:2}
+  .ch-body p{margin:0 0 1.05em}
+  .sep{text-align:center;color:var(--gold);margin:1.6em 0;letter-spacing:.6em}
+  .ch-end{text-align:center;margin-top:2.2rem;padding-top:1.4rem;border-top:1px dashed var(--line);font-family:'Hind Siliguri',sans-serif;font-size:.9rem;color:var(--ink-soft)}
+  .ch-end a{color:var(--gold);text-decoration:none}
+  .coming{text-align:center;margin:2.2rem 0 0;font-family:'Hind Siliguri',sans-serif;color:var(--ink-soft);font-style:italic}
+
+  .author-card{margin-top:2rem;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.6rem;text-align:center;font-size:calc(var(--fs) * .9)}
+  .author-card h3{font-family:'Tiro Bangla',serif;font-weight:400;font-size:1.5rem;color:var(--gold);margin-bottom:.5rem}
+  footer{text-align:center;padding:4rem 1rem 3rem;font-family:'Hind Siliguri',sans-serif;font-size:.88rem;color:var(--ink-soft);position:relative;z-index:1}
+  footer a{color:var(--gold);text-decoration:none}
+  .toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,30px);opacity:0;background:var(--gold);color:#0d1311;font-family:'Hind Siliguri',sans-serif;
+    padding:.6rem 1.3rem;border-radius:999px;transition:.35s;z-index:99;pointer-events:none}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{position:fixed;right:1rem;bottom:1rem;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--card);border:1px solid var(--line);color:var(--gold);
+    display:flex;align-items:center;justify-content:center;text-decoration:none;opacity:0;pointer-events:none;transition:.3s;z-index:40}
+  .to-top.on{opacity:1;pointer-events:auto}
+  #dust{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+  .js .reveal{opacity:0;transform:translateY(14px);transition:opacity 1s ease,transform 1s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .js .reveal,.js .cover .genre,.js .cover h1 .w,.js .cover .whisper,.js .cover .author{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="home" href="novels.html">← <span>উপন্যাস</span></a>
+  <div class="controls">
+    <span class="lbl">লেখার আকার</span>
+    <button id="fsDown" aria-label="লেখা ছোট করুন">অ−</button>
+    <button id="fsReset" aria-label="লেখা আগের মাপে">অ</button>
+    <button id="fsUp" aria-label="লেখা বড় করুন">অ+</button>
+    <button id="theme" aria-label="রং বদলান">☀</button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<section class="cover">
+  <svg class="scene" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dbSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="sk1"/><stop offset=".6" class="sk2"/><stop offset="1" class="sk3"/></linearGradient>
+    <radialGradient id="dbMoonG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff3c4" stop-opacity=".55"/><stop offset="1" stop-color="#fff3c4" stop-opacity="0"/></radialGradient>
+    <radialGradient id="dbWinG" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffc864" stop-opacity=".6"/><stop offset="1" stop-color="#ffc864" stop-opacity="0"/></radialGradient>
+    <linearGradient id="dbWall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="wl1"/><stop offset="1" class="wl2"/></linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#dbSky)"/>
+  <g class="stars"><circle class="star" cx="389" cy="63" r="0.8" style="animation-delay:0.3s"/><circle class="star" cx="643" cy="154" r="0.8" style="animation-delay:3.6s"/><circle class="star" cx="258" cy="36" r="1.6" style="animation-delay:0.3s"/><circle class="star" cx="109" cy="178" r="2" style="animation-delay:0.5s"/><circle class="star" cx="268" cy="264" r="0.8" style="animation-delay:2.3s"/><circle class="star" cx="476" cy="410" r="0.8" style="animation-delay:2.2s"/><circle class="star" cx="160" cy="176" r="2" style="animation-delay:0.5s"/><circle class="star" cx="370" cy="343" r="1" style="animation-delay:0.4s"/><circle class="star" cx="685" cy="79" r="0.8" style="animation-delay:2.2s"/><circle class="star" cx="75" cy="25" r="1" style="animation-delay:2.0s"/><circle class="star" cx="638" cy="326" r="1.6" style="animation-delay:2.3s"/><circle class="star" cx="544" cy="126" r="1" style="animation-delay:2.8s"/><circle class="star" cx="293" cy="241" r="2" style="animation-delay:2.0s"/><circle class="star" cx="412" cy="189" r="2" style="animation-delay:3.9s"/><circle class="star" cx="142" cy="176" r="1.2" style="animation-delay:0.6s"/><circle class="star" cx="587" cy="16" r="0.8" style="animation-delay:3.1s"/><circle class="star" cx="688" cy="368" r="1.2" style="animation-delay:1.4s"/><circle class="star" cx="420" cy="209" r="1.6" style="animation-delay:0.3s"/><circle class="star" cx="112" cy="113" r="0.8" style="animation-delay:0.2s"/><circle class="star" cx="842" cy="272" r="1.6" style="animation-delay:1.1s"/><circle class="star" cx="463" cy="281" r="0.8" style="animation-delay:3.8s"/><circle class="star" cx="427" cy="257" r="1.6" style="animation-delay:0.2s"/><circle class="star" cx="922" cy="54" r="1" style="animation-delay:1.6s"/><circle class="star" cx="1100" cy="209" r="1" style="animation-delay:1.8s"/><circle class="star" cx="659" cy="371" r="1.6" style="animation-delay:3.5s"/><circle class="star" cx="334" cy="174" r="1.2" style="animation-delay:2.7s"/><circle class="star" cx="457" cy="97" r="0.8" style="animation-delay:0.7s"/><circle class="star" cx="278" cy="98" r="1.6" style="animation-delay:3.3s"/><circle class="star" cx="219" cy="118" r="1" style="animation-delay:1.7s"/><circle class="star" cx="443" cy="238" r="1" style="animation-delay:2.8s"/><circle class="star" cx="619" cy="259" r="0.8" style="animation-delay:1.8s"/><circle class="star" cx="1045" cy="400" r="2" style="animation-delay:1.6s"/><circle class="star" cx="479" cy="43" r="1.6" style="animation-delay:0.2s"/><circle class="star" cx="81" cy="88" r="1" style="animation-delay:0.4s"/><circle class="star" cx="721" cy="43" r="2" style="animation-delay:0.6s"/><circle class="star" cx="122" cy="153" r="0.8" style="animation-delay:0.3s"/><circle class="star" cx="250" cy="158" r="1.2" style="animation-delay:3.8s"/><circle class="star" cx="723" cy="199" r="0.8" style="animation-delay:3.4s"/><circle class="star" cx="1192" cy="196" r="1.6" style="animation-delay:1.2s"/><circle class="star" cx="173" cy="315" r="1.2" style="animation-delay:1.9s"/><circle class="star" cx="830" cy="217" r="1" style="animation-delay:3.8s"/><circle class="star" cx="634" cy="62" r="2" style="animation-delay:3.7s"/><circle class="star" cx="910" cy="125" r="0.8" style="animation-delay:2.8s"/><circle class="star" cx="313" cy="154" r="1" style="animation-delay:1.4s"/><circle class="star" cx="267" cy="227" r="2" style="animation-delay:1.3s"/><circle class="star" cx="268" cy="341" r="1" style="animation-delay:3.2s"/><circle class="star" cx="982" cy="311" r="1" style="animation-delay:0.8s"/><circle class="star" cx="591" cy="307" r="0.8" style="animation-delay:3.2s"/><circle class="star" cx="567" cy="81" r="2" style="animation-delay:3.8s"/><circle class="star" cx="537" cy="394" r="1.2" style="animation-delay:3.8s"/><circle class="star" cx="438" cy="93" r="1" style="animation-delay:1.9s"/><circle class="star" cx="405" cy="203" r="2" style="animation-delay:3.4s"/><circle class="star" cx="575" cy="274" r="0.8" style="animation-delay:3.3s"/><circle class="star" cx="144" cy="163" r="1" style="animation-delay:1.9s"/><circle class="star" cx="214" cy="331" r="1.2" style="animation-delay:0.3s"/><circle class="star" cx="1135" cy="303" r="1.6" style="animation-delay:1.6s"/><circle class="star" cx="1136" cy="304" r="1" style="animation-delay:4.0s"/><circle class="star" cx="33" cy="248" r="1.6" style="animation-delay:3.2s"/><circle class="star" cx="175" cy="347" r="1.6" style="animation-delay:2.6s"/><circle class="star" cx="420" cy="230" r="1" style="animation-delay:0.1s"/><circle class="star" cx="959" cy="305" r="0.8" style="animation-delay:2.1s"/><circle class="star" cx="1120" cy="182" r="1" style="animation-delay:3.3s"/><circle class="star" cx="253" cy="106" r="1.2" style="animation-delay:2.0s"/><circle class="star" cx="916" cy="137" r="2" style="animation-delay:1.7s"/><circle class="star" cx="157" cy="382" r="1.2" style="animation-delay:3.6s"/><circle class="star" cx="795" cy="342" r="2" style="animation-delay:1.7s"/><circle class="star" cx="1101" cy="211" r="2" style="animation-delay:0.6s"/><circle class="star" cx="613" cy="367" r="1" style="animation-delay:2.4s"/><circle class="star" cx="931" cy="63" r="1" style="animation-delay:1.9s"/><circle class="star" cx="870" cy="234" r="1.2" style="animation-delay:2.7s"/></g>
+  <circle class="moonglow" cx="960" cy="170" r="210" fill="url(#dbMoonG)"/>
+  <circle class="moon" cx="960" cy="170" r="74"/>
+  <circle class="crater" cx="935" cy="150" r="13"/><circle class="crater" cx="985" cy="195" r="9"/><circle class="crater" cx="972" cy="140" r="6"/>
+
+  <!-- neighbourhood skyline far behind -->
+  <path class="far" d="M0 560 L0 470 L70 470 L70 430 L150 430 L150 500 L210 500 L210 455 L260 440 L300 455 L300 520 L330 520 L330 560 Z"/>
+  <path class="far" d="M880 560 L880 500 L930 500 L930 410 L1010 410 L1010 470 L1060 470 L1060 430 L1130 430 L1130 480 L1200 480 L1200 560 Z"/>
+  <rect class="far" x="1015" y="300" width="14" height="110"/><circle class="far" cx="1022" cy="296" r="13"/>
+
+  <!-- guava tree -->
+  <path class="trunk" d="M205 820 Q200 720 215 640 Q222 600 250 570 M214 660 Q180 620 150 600"/>
+  <g class="leaves">
+    <circle cx="240" cy="540" r="70"/><circle cx="170" cy="570" r="58"/><circle cx="300" cy="575" r="55"/><circle cx="205" cy="500" r="55"/><circle cx="135" cy="620" r="40"/>
+  </g>
+  <circle class="guava" cx="262" cy="585" r="9"/><circle class="guava" cx="190" cy="600" r="8"/><circle class="guava" cx="228" cy="520" r="7"/>
+
+  <!-- the house -->
+  <rect class="wallshade" x="322" y="452" width="566" height="22" rx="2"/>
+  <rect x="330" y="470" width="550" height="350" fill="url(#dbWall)"/>
+  <rect class="band" x="324" y="636" width="562" height="12"/>
+  <path class="crack" d="M440 470 L452 500 L444 522 L458 560"/>
+  <path class="crack" d="M820 660 L808 690 L816 712"/>
+  <rect class="patch" x="760" y="560" width="46" height="30" rx="4"/>
+  <rect class="patch" x="372" y="720" width="38" height="26" rx="4"/>
+
+  <!-- upper floor windows -->
+  <g class="win"><path class="frame" d="M380 610 L380 530 Q410 500 440 530 L440 610 Z"/><rect class="shut" x="384" y="538" width="26" height="70"/><rect class="shut" x="410" y="538" width="26" height="70"/></g>
+  <circle class="winglow" cx="605" cy="565" r="70" fill="url(#dbWinG)"/>
+  <g class="win lit"><path class="frame" d="M575 610 L575 530 Q605 500 635 530 L635 610 Z"/><path class="pane" d="M580 606 L580 532 Q605 508 630 532 L630 606 Z"/><rect class="bar" x="603" y="515" width="4" height="92"/><rect class="bar" x="580" y="560" width="50" height="3"/></g>
+  <g class="win"><path class="frame" d="M770 610 L770 530 Q800 500 830 530 L830 610 Z"/><rect class="shut" x="774" y="538" width="26" height="70"/><rect class="shut ajar" x="800" y="538" width="26" height="70"/></g>
+
+  <!-- ground floor -->
+  <g class="win"><rect class="frame" x="380" y="690" width="60" height="80"/><rect class="shut" x="384" y="694" width="26" height="72"/><rect class="shut" x="410" y="694" width="26" height="72"/></g>
+  <g class="win"><rect class="frame" x="770" y="690" width="60" height="80"/><rect class="shut" x="774" y="694" width="26" height="72"/><rect class="shut" x="800" y="694" width="26" height="72"/></g>
+  <path class="door" d="M570 820 L570 700 Q605 668 640 700 L640 820 Z"/>
+  <rect class="step" x="552" y="808" width="106" height="12"/>
+
+  <!-- chilekotha on the roof -->
+  <rect class="ck" x="690" y="352" width="140" height="100"/>
+  <rect class="ckroof" x="680" y="342" width="160" height="14"/>
+  <rect class="ckdoor" x="722" y="386" width="46" height="66"/>
+  <rect class="ckgap" x="766" y="386" width="5" height="66"/>
+  <rect class="lock" x="760" y="414" width="10" height="12" rx="2"/>
+  <rect class="ckwin" x="790" y="380" width="26" height="22"/>
+  <rect class="tank" x="420" y="404" width="70" height="48" rx="6"/>
+
+  <!-- the bedsheet ghost, sneakers showing -->
+  <g class="ghost">
+    <path class="sheet" d="M540 452 Q535 380 575 360 Q615 345 640 375 Q660 400 652 452 L640 444 L628 454 L614 444 L600 454 L586 444 L572 454 L556 444 Z"/>
+    <ellipse class="eye" cx="584" cy="396" rx="7" ry="10"/><ellipse class="eye" cx="612" cy="396" rx="7" ry="10"/>
+    <rect class="shoe" x="566" y="450" width="22" height="9" rx="4"/><rect class="shoe" x="604" y="450" width="22" height="9" rx="4"/>
+    <rect class="lace" x="570" y="451" width="10" height="2"/><rect class="lace" x="608" y="451" width="10" height="2"/>
+  </g>
+
+  <!-- the cat on the parapet -->
+  <g class="cat">
+    <path class="catbody" d="M858 452 Q852 420 866 410 L862 394 L873 404 Q880 401 887 404 L896 394 L894 410 Q906 422 900 452 Z"/>
+    <path class="tail" d="M900 446 Q925 444 922 420"/>
+    <g class="cateyes"><ellipse cx="872" cy="415" rx="3" ry="2.4"/><ellipse cx="887" cy="415" rx="3" ry="2.4"/></g>
+  </g>
+
+  <!-- boundary wall and gate -->
+  <rect class="bwall" x="0" y="770" width="555" height="50"/>
+  <rect class="bwall" x="655" y="770" width="545" height="50"/>
+  <rect class="pillar" x="540" y="736" width="24" height="84"/><rect class="pillar" x="646" y="736" width="24" height="84"/>
+  <rect class="plaque" x="566" y="742" width="78" height="22" rx="3"/>
+  <text class="plaquet" x="605" y="758" text-anchor="middle">১৯৬৮</text>
+  <rect class="ground" x="0" y="818" width="1200" height="82"/>
+</svg>
+  <div class="cover-content">
+    <div class="genre">হাসির উপন্যাস</div>
+    <h1><span class="w">দাদাবাড়ির</span> <span class="w">ভূত</span></h1>
+    <p class="whisper">এই বাড়িতে ভূত আছে। আমরা নিজেরা বানিয়েছি।</p>
+    <div class="author">নুরজাহান আঁখি</div>
+  </div>
+  <a class="scroll-hint" href="#toc">↓ সূচিপত্র</a>
+</section>
+
+<main class="wrap">
+
+  <div class="intro reveal">
+    <p>চট্টগ্রামের চন্দনপুরায়, এক সরু গলির শেষ মাথায়, আটান্ন বছরের পুরোনো একটা দোতলা বাড়ি। নাম জব্বার মঞ্জিল। পাড়ার লোকে ডাকে "জ্বর মঞ্জিল"।</p>
+    <p>এই বাড়িতে থাকেন একাশি বছরের দাদি, তাঁর লাঠি, তিন নাতি-নাতনি আর একটা অলস বিড়াল। একদিন ঢাকা থেকে বড় চাচা এসে জানান, বাড়িটা বিক্রি হবে। এখানে উঠবে দশতলা বিল্ডিং।</p>
+    <p>ডেভেলপার সাহেব আবার ভূতে খুব ভয় পান। তাই তিন ভাইবোন ঠিক করে, পনেরো দিনের মধ্যে নিজেদের বাড়িটাকে চট্টগ্রামের সবচেয়ে ভয়ংকর ভূতের বাড়ি বানাবে।</p>
+    <p><b>দাদাবাড়ির ভূত</b> সেই পনেরো দিনের গল্প। একটা বাড়ির, একটা পরিবারের, আর এমন কিছু ভূতের, যাদের পায়ে স্নিকার্স।</p>
+  </div>
+
+  <h2 class="section-title" id="toc">সূচিপত্র</h2>
+  <ul class="toc">
+    <li><a href="#ch1"><span class="num">১</span><span class="t"><b>বাড়িটা বিক্রি হবে</b><small class="rt" data-for="ch1"></small></span><span class="arr">→</span></a></li>
+  </ul>
+
+  <article class="chapter" id="ch1">
+    <div class="ch-head">
+      <div class="orn">👻</div>
+      <div class="label">অধ্যায় এক</div>
+      <h2>বাড়িটা বিক্রি হবে</h2>
+      <div class="ch-meta">
+        <span class="rt" data-for="ch1"></span>
+        <button class="copy-btn" data-copy="ch1">⧉ কপি করুন</button>
+      </div>
+    </div>
+    <div class="ch-body" id="ch1-body">
+<p>চট্টগ্রামের চন্দনপুরায় পুরোনো মসজিদের পেছন দিয়ে একটা গলি গেছে। গলিটা এত সরু যে দুইটা রিকশা মুখোমুখি পড়লে একজনকে পেছাতে হয়। কে পেছাবে, এই নিয়ে প্রতিদিন অন্তত একবার ঝগড়া হয়। ঝগড়া শেষ হয় একইভাবে। দুইজনই একসাথে পেছায়, তারপর দুইজনই একসাথে এগোয়, তারপর আবার আটকে যায়।</p>
+<p>গলির একদম শেষ মাথায় একটা দোতলা বাড়ি।</p>
+<p>বাড়ির রং হলুদ। মানে, একসময় হলুদ ছিল। এখন রংটা এমন যে কেউ জিজ্ঞেস করলে লোকে একটু ভেবে বলে, "হলুদ... বা ছাই... বা ওই যে পুরোনো খবরের কাগজের রং হয় না? ওইটা।"</p>
+<p>গেটের ওপর সিমেন্টে বড় বড় অক্ষরে লেখা: জব্বার মঞ্জিল, ১৯৬৮।</p>
+<p>"জব্বার" লেখাটার "ব" অক্ষরটা বহু বছর আগে খসে পড়েছে। ফলে পাড়ার ছেলেরা বাড়িটাকে ডাকে "জার মঞ্জিল"। কেউ কেউ আরও এক কাঠি সরেস। তারা বলে "জ্বর মঞ্জিল"।</p>
+<p>এই বাড়ি বানিয়েছিলেন হাজী আবদুল জব্বার। নিজে দাঁড়িয়ে থেকে। প্রতিটা ইট নিজে গুনে। লোকে বলে, তিনি নাকি রাজমিস্ত্রিকে এক ইট বেশি লাগাতে দেখে তিন দিন কথা বন্ধ রেখেছিলেন। কথাটা সত্যি কিনা কেউ জানে না। কিন্তু বাড়ির দেয়াল দেখলে বিশ্বাস হয়। একটা ইটও বাড়তি নেই। বরং দুই-একটা কম আছে বলে মনে হয়।</p>
+<p>হাজী সাহেব মারা গেছেন নয় বছর হলো।</p>
+<p>বাড়িতে এখন থাকে তাঁর স্ত্রী আম্বিয়া খাতুন, ছোট ছেলে মতিন, মতিনের বউ শাহানা, তাদের তিন ছেলেমেয়ে, বহু পুরোনো কাজের মানুষ জোহরা খালা, আর একটা বিড়াল।</p>
+<p>বিড়ালটার নাম নবাব।</p>
+<p>নামের সাথে তার স্বভাবের পুরো মিল। সে কোনো কাজ করে না। ইঁদুর দেখলে চোখ সরিয়ে নেয়, যেন ইঁদুরটা তার পরিচিত কেউ, দেখা হয়ে গেলে লজ্জার ব্যাপার। দিনের বেলা দাদির খাটের ওপর ঘুমায়। রাতের বেলা জোহরা খালার রান্নাঘরে টহল দেয়। আর মাঝে মাঝে ছাদের সিঁড়িতে বসে দূরে তাকিয়ে থাকে। দেখে মনে হয় সে জীবনের গভীর কোনো প্রশ্নের উত্তর খুঁজছে। আসলে সে খোঁজে পাশের বাড়ির রান্নাঘরের জানালা খোলা আছে কিনা।</p>
+<p>তো, গল্পটা শুরু হয় এক শুক্রবারে।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>শুক্রবার দুপুর মানে এই বাড়িতে একটা বিশেষ ব্যাপার।</p>
+<p>জুমার নামাজের পর সবাই একসাথে খেতে বসে। জোহরা খালা সেদিন সকাল থেকে রান্নাঘরে থাকেন। গরুর মাংস রান্না হয়। কালো ভুনা। চট্টগ্রামের মানুষ যেটাকে বলে মেজবানি ঝাল। সাথে ডাল, আর দাদির জন্য আলাদা করে একটা মাছের তরকারি, কারণ দাদি বলেন গরুর মাংস খেলে তাঁর হাঁটুতে ব্যথা হয়।</p>
+<p>তবে সেটা তিনি বলেন মাংসের দ্বিতীয় বাটি শেষ করার পর।</p>
+<p>সেদিনও সব ঠিকঠাক চলছিল।</p>
+<p>বড় বোন রুমকি ডাল বেড়ে দিচ্ছিল। রুমকির বয়স পঁচিশ। পাড়ার একটা প্রাইমারি স্কুলে পড়ায়। ক্লাস টুর বাচ্চাদের সামলাতে সামলাতে তার গলার স্বরে একটা স্থায়ী শিক্ষক-শিক্ষক ভাব চলে এসেছে। সে "ভাত খাও" বললেও শোনায় যেন বলছে, "হোমওয়ার্ক কই?"</p>
+<p>মেজো ভাই টুটুল খাচ্ছিল এক হাতে। আরেক হাতে ফোন। টুটুলের বয়স বিশ। সে কলেজে পড়ে। মানে, কলেজে তার নাম লেখা আছে। পড়াশোনা কতটা হয়, সেটা নিয়ে বাড়িতে আলোচনা নিষেধ। টুটুলের আসল স্বপ্ন সে একদিন বিখ্যাত ইউটিউবার হবে। তার একটা চ্যানেল আছে। নাম "টুটুল এক্সপ্লোরস"। সাবস্ক্রাইবার সাঁইত্রিশ জন। তার মধ্যে পাঁচজন এই বাড়ির মানুষ। জোহরা খালার ফোনেও সাবস্ক্রাইব করা আছে। জোহরা খালা নিজে জানেন না।</p>
+<p>ছোট ভাই মিঠু খাচ্ছিল চুপচাপ। মিঠু ক্লাস সেভেনে পড়ে। বয়স বারো। বাড়ির সবচেয়ে ছোট মানুষ, কিন্তু মাথাটা সবচেয়ে ঠান্ডা। মিঠু খুব কম কথা বলে। যখন বলে, তখন সাধারণত এমন কিছু বলে যেটা শুনে সবাই কিছুক্ষণ চুপ করে থাকে। তারপর কেউ একজন বলে, "এইটা তো ঠিকই বলছে।"</p>
+<p>আব্বা মতিন সাহেব খাচ্ছিলেন মাথা নিচু করে। তিনি একটা ব্যাংকে চাকরি করেন। পদের নাম সিনিয়র অফিসার। কিন্তু অফিসে সবাই তাঁকে ডাকে "মতিন ভাই, একটু দেখেন তো"। জীবনে তিনি কাউকে কোনোদিন "না" বলেননি। একবার এক লোক ভুল নম্বরে ফোন করে তাঁকে জিজ্ঞেস করেছিল, "রহিম সাহেব বলছেন?" মতিন সাহেব একটু চিন্তা করে বলেছিলেন, "জি, বলেন।" তারপর বিশ মিনিট ধরে এক অচেনা লোকের জমির মামলার কথা শুনেছিলেন।</p>
+<p>আম্মা শাহানা বেগম খাচ্ছিলেন না। তিনি সবার পাতের দিকে নজর রাখছিলেন। কে কম নিল, কে বেশি নিল, কে মাংসের হাড্ডি রেখে শুধু মাংস খেয়ে ফেলল। শাহানা বেগমের নজর এমন যে বাড়ির কেউ কোনোদিন তাঁর চোখ ফাঁকি দিতে পারেনি। টুটুল একবার চেষ্টা করেছিল। ক্লাস নাইনে। রিপোর্ট কার্ডে বাবার সই নকল করে। আম্মা রিপোর্ট কার্ডটা হাতে নিয়ে শুধু একবার তাকিয়েছিলেন। তারপর বলেছিলেন, "তোর আব্বা 'ম' লেখার সময় ওপরে একটা ফুটকি দেয় না। দেয়? দেয় না।"</p>
+<p>টুটুল সেদিন থেকে আম্মাকে ভয় পায়। একটু না। অনেক।</p>
+<p>আর দাদি?</p>
+<p>দাদি বসে ছিলেন টেবিলের মাথায়। হাজী সাহেবের চেয়ারে। দাদির বয়স একাশি। তিনি লাঠি নিয়ে হাঁটেন। তবে লাঠিটা তিনি হাঁটার কাজে যতটা ব্যবহার করেন, তার চেয়ে বেশি ব্যবহার করেন মানুষের দিকে তাক করার কাজে। কাউকে কিছু বলতে হলে তিনি লাঠিটা তুলে তার দিকে ধরেন। যেন লাঠির মাথা দিয়ে কথা বের হয়।</p>
+<p>দাদি তখন মাছের কাঁটা বাছছিলেন। আর মাঝে মাঝে চোখ তুলে মাংসের বাটির দিকে তাকাচ্ছিলেন।</p>
+<p>ঠিক তখন কলিং বেল বাজল।</p>
+<p>"এখন আবার কে?" আম্মা ভুরু কোঁচকালেন। "শুক্রবার দুপুরে কেউ মানুষের বাড়ি আসে?"</p>
+<p>জোহরা খালা গেট খুলতে গেলেন। একটু পরে ফিরে এলেন। মুখে একটা অদ্ভুত ভাব। খুশি না। দুঃখও না। যেন কেউ তাঁকে বলেছে বৃষ্টি হবে, কিন্তু ছাতা আনা যাবে না।</p>
+<p>"বড় ভাইজান আসছেন।"</p>
+<p>টেবিলে একসাথে চারটা চামচ থেমে গেল।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>বড় ভাইজান মানে মোবারক হোসেন। হাজী সাহেবের বড় ছেলে। মতিন সাহেবের বড় ভাই। ছেলেমেয়েদের বড় চাচা।</p>
+<p>বড় চাচা থাকেন ঢাকায়। গুলশানে না, তবে গুলশানের কাছাকাছি। এই "কাছাকাছি" কথাটা তিনি খুব জোর দিয়ে বলেন। কেউ জিজ্ঞেস করলে বলেন, "বাড্ডায় থাকি। তবে গুলশান থেকে মাত্র দশ মিনিট।" কথাটা সত্যি। রাত তিনটায়, রাস্তা যখন ফাঁকা থাকে, তখন দশ মিনিট।</p>
+<p>বড় চাচার ব্যবসা আছে। কীসের ব্যবসা, সেটা ঠিক কেউ জানে না। কারণ ব্যবসাটা প্রতি দুই বছর পর পর বদলায়। প্রথমে ছিল গার্মেন্টসের বোতাম। তারপর মাছের খাবার। তারপর কিছুদিন মোবাইলের কভার। তারপর একটা রেস্টুরেন্ট, যেটা চার মাস চলেছিল। এখন তিনি বলেন তিনি "রিয়েল এস্টেট কনসালট্যান্ট"। এর মানে কী, জিজ্ঞেস করলে তিনি হাত নেড়ে বলেন, "তুমি বুঝবা না।"</p>
+<p>বড় চাচা ঘরে ঢুকলেন হাসতে হাসতে।</p>
+<p>হাতে এক হাঁড়ি মিষ্টি।</p>
+<p>তাঁর পরনে সাদা পাঞ্জাবি, চোখে সানগ্লাস। ঘরের ভেতরে ঢুকেও সানগ্লাস খুললেন না। ফলে ঢুকেই প্রথমে দরজার পাশে রাখা জুতার র‍্যাকে একটা ধাক্কা খেলেন। তারপর সানগ্লাস খুললেন। তারপর আবার হাসলেন। যেন ধাক্কাটা খাওয়া তাঁর পরিকল্পনার অংশ ছিল।</p>
+<p>"আসসালামু আলাইকুম! আম্মা! কেমন আছেন? মতিন! শাহানা! আরে, বাচ্চারা তো সব বড় হয়ে গেছে!"</p>
+<p>"গত মাসেও আসছিলেন, চাচা," মিঠু শান্তভাবে বলল। "তখনও আমরা এই সাইজেরই ছিলাম।"</p>
+<p>বড় চাচা মিঠুর দিকে এক সেকেন্ড তাকিয়ে থাকলেন। তারপর আরও জোরে হাসলেন। "হা হা হা! খুব বুদ্ধি! খুব বুদ্ধি! ঠিক তোর দাদার মতো।"</p>
+<p>দাদি মাছের কাঁটা থেকে চোখ তুললেন। "তোর আব্বার বুদ্ধি থাকলে তুই এমন হইতি না।"</p>
+<p>বড় চাচার হাসি এক মুহূর্তের জন্য আটকে গেল। যেমন করে পুরোনো সিলিং ফ্যান ঘুরতে ঘুরতে হঠাৎ একবার কটকট শব্দ করে।</p>
+<p>তারপর আবার চলতে লাগল।</p>
+<p>"আম্মা, আপনি সবসময় মজা করেন," বলে তিনি চেয়ার টেনে বসলেন। "জোহরা, আমাকেও একটা প্লেট দাও। মাংস আছে না? গন্ধ পাইতেছি।"</p>
+<p>জোহরা খালা প্লেট আনলেন।</p>
+<p>আম্মা মাংসের বাটি এগিয়ে দিলেন। মুখে হাসি। কিন্তু হাসিটা চোখ পর্যন্ত পৌঁছাল না। আম্মার এই হাসিটা বাড়ির সবাই চেনে। এই হাসি দেখলে টুটুল ফোন রেখে দেয়, মতিন সাহেব খবরের কাগজ তুলে নেন, আর নবাব খাটের নিচে চলে যায়।</p>
+<p>নবাব সত্যিই খাটের নিচে চলে গেল।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>বড় চাচা খেলেন। অনেক খেলেন। তৃতীয় বাটি মাংস শেষ করে তিনি একটা লম্বা ঢেকুর তুললেন। তারপর হাত ধুয়ে, রুমাল দিয়ে মুখ মুছে, গলা খাঁকারি দিলেন।</p>
+<p>এই গলা খাঁকারির মানে সবাই জানে।</p>
+<p>বড় চাচা এখন কিছু একটা বলবেন। এবং যেটা বলবেন, সেটা ভালো কিছু হবে না।</p>
+<p>"শোনো সবাই," তিনি শুরু করলেন। "একটা সুখবর আছে।"</p>
+<p>টেবিলের চারপাশে কেউ কিছু বলল না। শুধু টুটুল ফিসফিস করে রুমকিকে বলল, "চাচার সুখবর মানে গতবার ছিল উনি আমাদের ছাদে মাশরুম চাষ করবেন।"</p>
+<p>"চুপ," রুমকি বলল।</p>
+<p>"আমি অনেকদিন ধরে চিন্তা করতেছি," বড় চাচা বললেন। "এই বাড়িটার কথা। আব্বা মারা গেছেন নয় বছর। বাড়িটার অবস্থা দেখছ? দেয়ালে ফাটল। ছাদে পানি চোঁয়ায়। পেছনের দিকের প্লাস্টার খসে পড়তেছে। কয়দিন পর মাথায় ভেঙে পড়বে।"</p>
+<p>"পড়বে না," দাদি বললেন। "তোর আব্বা বানাইছে। এক ইটও কম দেয় নাই।"</p>
+<p>"আম্মা, পঞ্চাশ বছর আগের বাড়ি..."</p>
+<p>"আটান্ন।"</p>
+<p>"ঠিক আছে, আটান্ন বছর। আরও খারাপ। তো আমি চিন্তা করলাম, এই জায়গাটা চন্দনপুরার মতো জায়গায়, মেইন রোড থেকে দুই মিনিট। এইখানে এখন এক কাঠা জমির দাম কত জানো? জানো না। আমি জানি।" তিনি একটু থামলেন। গলা নামিয়ে, যেন খুব গোপন কিছু বলছেন, বললেন, "অনেক।"</p>
+<p>"কত?" মিঠু জিজ্ঞেস করল।</p>
+<p>"অনেক মানে অনেক। তুমি বুঝবা না।"</p>
+<p>"তাহলে আপনিও জানেন না।"</p>
+<p>"মিঠু," আম্মা বললেন। গলায় একটা সতর্কবাণী। কিন্তু মিঠু খেয়াল করল, আম্মার ঠোঁটের কোণে খুব ছোট একটা হাসি ঝুলে আছে।</p>
+<p>বড় চাচা পাত্তা দিলেন না। "তো যা বলতেছিলাম। আমি একটা ডেভেলপার কোম্পানির সাথে কথা বলছি। খুব ভালো কোম্পানি। 'ভাই ভাই ডেভেলপার্স'। মালিক জনাব কামরুজ্জামান। সবাই ডাকে কামু ভাই। খুব ভালো মানুষ। খুব ধার্মিক। উনারা এই জায়গায় দশতলা বিল্ডিং বানাবেন। ফ্ল্যাট হবে। আমরা ওয়ারিশরা সবাই ফ্ল্যাট পাব। সাথে নগদ টাকা। লিফট থাকবে, জেনারেটর থাকবে, গাড়ির পার্কিং থাকবে।"</p>
+<p>তিনি এমনভাবে "লিফট" শব্দটা উচ্চারণ করলেন, যেন লিফট জিনিসটা আকাশ থেকে নামা কোনো আশীর্বাদ।</p>
+<p>টেবিলে অনেকক্ষণ কেউ কিছু বলল না।</p>
+<p>ঘড়ির টিকটিক শব্দ শোনা যাচ্ছিল। দেয়ালের পুরোনো ঘড়িটা। হাজী সাহেবের কেনা। প্রতি ঘণ্টায় একবার ঢং করে বাজে, আর প্রতিবার বাজার আগে এমনভাবে কাশি দেয় যেন বুড়ো মানুষ গলা পরিষ্কার করছে।</p>
+<p>শেষে মতিন সাহেব মুখ খুললেন।</p>
+<p>"ভাইজান... মানে... এইটা তো... মানে, আম্মার সাথে কথা বলছেন?"</p>
+<p>"এখন বলতেছি না? আম্মা তো এইখানেই বসা।"</p>
+<p>সবাই দাদির দিকে তাকাল।</p>
+<p>দাদি মাছের শেষ কাঁটাটা বেছে প্লেটের পাশে রাখলেন। আঙুল চেটে পরিষ্কার করলেন। তারপর পানির গ্লাসটা তুলে অর্ধেক খেলেন। গ্লাসটা আস্তে টেবিলে নামিয়ে রাখলেন।</p>
+<p>তারপর বললেন, "না।"</p>
+<p>শুধু এটুকুই।</p>
+<p>বড় চাচা একটু হাসলেন। বোঝানোর হাসি। যেভাবে মানুষ ছোট বাচ্চাকে বোঝায় যে আগুনে হাত দিলে ব্যথা লাগবে। "আম্মা, আপনি ব্যাপারটা ঠিক বুঝতেছেন না। আপনাকেও ফ্ল্যাট দেওয়া হবে। নিচতলায়। আপনার হাঁটুর সমস্যা, সিঁড়ি ভাঙতে হবে না। একদম নতুন ঘর। টাইলসের মেঝে। এটাচড বাথরুম। কমোড।"</p>
+<p>তিনি এমনভাবে "কমোড" বললেন, যেন এটাই তাঁর সবচেয়ে বড় যুক্তি।</p>
+<p>"আমি বুঝছি," দাদি বললেন। "তুই বুঝিস নাই। আমি বলছি না।"</p>
+<p>"কিন্তু আম্মা, বাড়ি তো শুধু আপনার একার না। আইনত আমরা ভাইবোন সবাই ওয়ারিশ। আমি, মতিন, রেহানা। আর তিনজনের মধ্যে দুইজন রাজি হইলেই..."</p>
+<p>"কে রাজি?" আম্মা জিজ্ঞেস করলেন। গলাটা খুব শান্ত। শাহানা বেগমের গলা যত শান্ত হয়, বিপদ তত বেশি।</p>
+<p>"আমি রাজি। আর রেহানা।"</p>
+<p>"রেহানা আপা রাজি?"</p>
+<p>"অবশ্যই রাজি। দাঁড়াও, আমি এখনই ফোন দিতেছি।"</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>রেহানা ফুপু থাকেন কানাডায়। টরন্টোতে। বিশ বছর আগে বিয়ে করে চলে গেছেন। এখন বছরে একবার দেশে আসেন, আর এসেই অভিযোগ করেন যে চট্টগ্রামে খুব গরম, খুব ধুলা, খুব হর্ন। তারপর তিন সপ্তাহ ধরে দুই বেলা শুঁটকি ভর্তা খান, আর যাওয়ার সময় স্যুটকেসে লুকিয়ে শুঁটকি নিয়ে যান। এয়ারপোর্টে প্রতিবার ধরা পড়েন। প্রতিবার কাঁদেন। প্রতিবার ছাড় পান।</p>
+<p>রেহানা ফুপুর একটা বিশেষ গুণ আছে। তিনি সবসময় সেই মানুষের সাথে একমত হন, যে তাঁর সাথে সবার শেষে কথা বলেছে।</p>
+<p>বড় চাচা ভিডিও কল দিলেন।</p>
+<p>অনেকক্ষণ রিং বাজার পর ফুপুর মুখ ভেসে উঠল। মুখে কী একটা সবুজ রঙের জিনিস মাখা। চুলে প্লাস্টিকের ক্লিপ।</p>
+<p>"মোবারক ভাই? এত রাতে? এখানে রাত দুইটা!"</p>
+<p>"রেহানা, শোন, আমি আম্মার বাড়িতে। সবাই আছে। ওই বিল্ডিংয়ের ব্যাপারটা বলতেছিলাম। তুই তো রাজি, না?"</p>
+<p>"হ্যাঁ, হ্যাঁ, অবশ্যই রাজি। খুব ভালো আইডিয়া। লিফট থাকবে তো? মা'র হাঁটুর জন্য।"</p>
+<p>"থাকবে, থাকবে।"</p>
+<p>বড় চাচা বিজয়ীর হাসি দিয়ে ফোনটা টেবিলের সবার দিকে ঘোরালেন।</p>
+<p>ঠিক তখন দাদি হাত বাড়িয়ে ফোনটা নিয়ে নিলেন।</p>
+<p>"রেহানা।"</p>
+<p>ফুপুর মুখ থেকে হাসি উবে গেল। সবুজ জিনিসটার নিচেও বোঝা গেল। "আ... আম্মা? আসসালামু আলাইকুম, আম্মা। কেমন আছেন? ওষুধ খাইতেছেন ঠিকমতো?"</p>
+<p>"তুই এই বাড়িতে জন্মাইছিস।"</p>
+<p>"জি, আম্মা।"</p>
+<p>"ওই যে পেছনের বারান্দা? ওইখানে তুই প্রথম হাঁটা শিখছিস। পেয়ারা গাছের নিচে পইড়া কপাল ফাটাইছিস। দাগ এখনো আছে।"</p>
+<p>ফুপু অজান্তে কপালে হাত দিলেন। সবুজ জিনিস আঙুলে লেগে গেল।</p>
+<p>"তোর বিয়া হইছে এই উঠানে। তোর আব্বা ওই সিঁড়িতে বইসা কানছে। মনে আছে?"</p>
+<p>"আছে, আম্মা।"</p>
+<p>"ওইখানে লিফট বানাবি?"</p>
+<p>ফুপু অনেকক্ষণ চুপ করে থাকলেন। তারপর খুব ছোট গলায় বললেন, "না, আম্মা। আমি রাজি না। মোবারক ভাই, সরি। আমি... আমি পরে কথা বলব। আমার ফেস মাস্ক শুকায়ে যাইতেছে।"</p>
+<p>কল কেটে গেল।</p>
+<p>বড় চাচা ফোনটার দিকে তাকিয়ে থাকলেন। মুখে এমন একটা ভাব, যেন কেউ তাঁর হাতের মিষ্টি নিয়ে দৌড় দিয়েছে।</p>
+<p>তারপর তিনি আবার ফোন হাতে নিলেন।</p>
+<p>"আম্মা, আমি একটু বারান্দায় যাই। নেটওয়ার্ক ভালো না।"</p>
+<p>পনেরো মিনিট পর তিনি ফিরে এলেন। মুখে আবার হাসি।</p>
+<p>"রেহানা আবার রাজি।"</p>
+<p>দাদি কিছু বললেন না। শুধু লাঠিটা তুলে বড় চাচার দিকে তাক করলেন। অনেকক্ষণ ধরে রাখলেন। তারপর নামিয়ে রাখলেন।</p>
+<p>কিছুই বললেন না।</p>
+<p>সেটাই ছিল সবচেয়ে ভয়ের।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>বড় চাচা যাওয়ার আগে আসল খবরটা দিলেন।</p>
+<p>"পনেরো দিন পর কামু ভাই নিজে আসবেন। বাড়িটা দেখবেন। মাপজোখ করবেন। তারপর সব ঠিক থাকলে কাগজে সই। আমি আর রেহানা সই করলে আর কোনো সমস্যা নাই। মতিন, তুইও করিস। তোর জন্যই ভালো। তোর তো বেতন বাড়ে না।"</p>
+<p>মতিন সাহেব কিছু একটা বলতে গেলেন। তারপর থেমে গেলেন। তারপর বললেন, "জি, ভাইজান।"</p>
+<p>আম্মা মতিন সাহেবের দিকে এমনভাবে তাকালেন যে মতিন সাহেব সাথে সাথে যোগ করলেন, "মানে, জি, ভাইজান, চিন্তা কইরা দেখব।"</p>
+<p>"চিন্তার কিছু নাই। চিন্তা আমি কইরা ফেলছি।"</p>
+<p>বড় চাচা মিষ্টির হাঁড়িটা টেবিলের মাঝখানে রাখলেন। "এইটা সবাই খাইও। সুখবরের মিষ্টি।"</p>
+<p>তারপর সানগ্লাস পরলেন। দরজার দিকে হাঁটলেন। আবার জুতার র‍্যাকে ধাক্কা খেলেন।</p>
+<p>এবার আর হাসলেন না।</p>
+<p>গেট বন্ধ হওয়ার শব্দ হলো। গলিতে একটা রিকশা থামল। তারপর আরেকটা। তারপর শুরু হলো ঝগড়া, কে পেছাবে। সেই ঝগড়ায় বড় চাচার গলাও শোনা গেল। তিনি বলছিলেন, "জানেন আমি কে? আমি রিয়েল এস্টেট কনসালট্যান্ট!"</p>
+<p>রিকশাওয়ালা কী বলল, সেটা শোনা গেল না। তবে কিছুক্ষণ পর বড় চাচার রিকশাটাই পেছাল।</p>
+<p>ঘরের ভেতরে সবাই চুপ।</p>
+<p>মিষ্টির হাঁড়িটা টেবিলের মাঝখানে বসে আছে। কেউ ছুঁল না।</p>
+<p>শুধু নবাব খাটের নিচ থেকে বের হয়ে এল, টেবিলে লাফ দিল, হাঁড়ির ঢাকনার ওপর একবার নাক ঘষল, তারপর মুখ বাঁকিয়ে চলে গেল।</p>
+<p>"নবাবও বোঝে," জোহরা খালা বললেন।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>সেদিন বিকেলটা কাটল খুব অদ্ভুতভাবে।</p>
+<p>আব্বা সারা বিকেল খবরের কাগজ পড়লেন। একই পাতা। তিনবার। শেষে রুমকি খেয়াল করল, কাগজটা উল্টো করে ধরা।</p>
+<p>আম্মা রান্নাঘরে গিয়ে সব হাঁড়িপাতিল নতুন করে মাজলেন। যেগুলো সকালেই মাজা হয়েছিল, সেগুলোও। হাঁড়ির সাথে এমনভাবে কথা বলছিলেন, যেন হাঁড়িটাই বড় ভাইজান। "লিফট! কমোড! আমার শ্বশুরের বাড়িতে কমোড!" ঠং। "দশতলা!" ঠং ঠং।</p>
+<p>জোহরা খালা বারান্দায় বসে তসবি পড়লেন। আর মাঝে মাঝে আকাশের দিকে তাকিয়ে বিড়বিড় করলেন, "হাজী সাব, আপনি দেখতেছেন তো? আপনি কিছু করেন।"</p>
+<p>টুটুল তার ঘরে গিয়ে একটা ভিডিও বানানোর চেষ্টা করল। শিরোনাম: "আমাদের বাড়ি বিক্রি হয়ে যাচ্ছে (ইমোশনাল)"। কিন্তু ক্যামেরা অন করে কী বলবে বুঝতে না পেরে দশ মিনিট চুপ করে বসে থাকল। তারপর ভিডিওটা ডিলিট করল।</p>
+<p>রুমকি স্কুলের খাতা দেখতে বসল। একটা বাচ্চা "আমার প্রিয় বাড়ি" রচনায় লিখেছে, "আমার বাড়িতে একটা লিফট আছে। লিফট খুব ভালো। লিফটে উঠলে পেট গুড়গুড় করে।" রুমকি বহুক্ষণ ধরে খাতাটার দিকে তাকিয়ে থাকল। তারপর লাল কালি দিয়ে লিখল, "বানান ঠিক আছে। কিন্তু আমি একমত না।"</p>
+<p>তারপর লেখাটা কেটে দিল। ক্লাস টুর বাচ্চার সাথে তর্ক করা ঠিক না।</p>
+<p>আর দাদি?</p>
+<p>দাদি সারা বিকেল তাঁর ঘরে বসে থাকলেন। দরজা ভেজানো। কেউ ঢুকল না। কেউ ঢোকার সাহস পেল না।</p>
+<p>শুধু মিঠু একবার দরজার ফাঁক দিয়ে দেখল।</p>
+<p>দাদি খাটে বসে আছেন। হাতে দাদার একটা পুরোনো ছবি। সাদাকালো। ছবিতে দাদা দাঁড়িয়ে আছেন এই বাড়ির গেটের সামনে। পেছনে আধা-বানানো দেয়াল। দাদার মুখে একটা গর্বের হাসি। আর হাতে একটা ইট।</p>
+<p>দাদি ছবিটার সাথে কথা বলছিলেন। খুব আস্তে।</p>
+<p>"তুমি তো চইলা গেলা। আমারে একলা রাইখা। এখন এইসব কে দেখবে?"</p>
+<p>মিঠু আস্তে সরে এল।</p>
+<p>তার বুকের ভেতর কেমন যেন একটা লাগল। ভারী। যেন কেউ একটা ইট রেখে দিয়েছে।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>রাতে খাওয়ার পর সবাই যার যার ঘরে চলে গেল।</p>
+<p>রাত সাড়ে এগারোটায় মিঠু টুটুলের দরজায় টোকা দিল।</p>
+<p>"ভাইয়া। ছাদে আসো। আপুকেও ডাকছি।"</p>
+<p>"এত রাতে ছাদে কেন? আমি এডিট করতেছি।"</p>
+<p>"কী এডিট করতেছ?"</p>
+<p>টুটুল একটু চুপ করে থাকল। "কিছু না। আচ্ছা আসতেছি।"</p>
+<p>জব্বার মঞ্জিলের ছাদটা বেশ বড়। চারপাশে নিচু রেলিং। এক কোণে দাদির টবের বাগান। মরিচ, তুলসী, পুদিনা, আর একটা লেবু গাছ, যেটায় গত তিন বছরে মোট দুইটা লেবু ধরেছে। দাদি দুইটাকেই নাম দিয়েছিলেন।</p>
+<p>আরেক কোণে চিলেকোঠা।</p>
+<p>চিলেকোঠা মানে ছাদের ওপরে ছোট্ট একটা ঘর। এই ঘরটা ছিল দাদার। দাদা শেষ বয়সে এখানেই বেশি থাকতেন। একটা ইজিচেয়ার, একটা রেডিও, একটা আলমারি ভর্তি পুরোনো কাগজপত্র। দাদা মারা যাওয়ার পর দাদি ঘরটায় তালা দিয়ে দিয়েছেন। নয় বছর ধরে তালা। চাবি থাকে দাদির আঁচলে বাঁধা।</p>
+<p>বাড়ির কেউ কোনোদিন ঘরটা খোলার কথা বলেনি।</p>
+<p>রুমকি আগেই ছাদে পৌঁছে গিয়েছিল। রেলিংয়ে হেলান দিয়ে দাঁড়িয়ে ছিল। চাদর গায়ে। ডিসেম্বরের রাত, চট্টগ্রামেও একটু শীত পড়েছে। দূরে বন্দরের দিক থেকে জাহাজের ভোঁ শোনা যাচ্ছে।</p>
+<p>টুটুল এল একটা চাদর আর একটা প্যাকেট বিস্কুট নিয়ে।</p>
+<p>"মিটিং বলছিস, নাস্তা ছাড়া মিটিং হয় নাকি," সে বলল।</p>
+<p>তিনজন রেলিংয়ের পাশে মাদুর পেতে বসল।</p>
+<p>অনেকক্ষণ কেউ কিছু বলল না।</p>
+<p>তারপর রুমকি বলল, "আমি আজকে স্কুলের প্রিন্সিপাল আপাকে ফোন দিছিলাম। উনার ভাই উকিল। জিজ্ঞেস করলাম।"</p>
+<p>"কী বলল?"</p>
+<p>"বলল, ওয়ারিশদের মধ্যে বেশিরভাগ রাজি হইলে আর ঝামেলা হয় না। আইনের ব্যাপার আরও জটিল, কিন্তু মোটামুটি চাচার কথাই ঠিক। চাচা আর ফুপু সই করলে আব্বা একা আটকাইতে পারবে না।"</p>
+<p>"আব্বা আটকাইবে?" টুটুল হাসল। একটু তেতো হাসি। "আব্বা তো দোকানদারকে বলতে পারে না যে পাঁচ টাকা ফেরত দেন নাই।"</p>
+<p>"টুটুল।"</p>
+<p>"সত্যি কথা বলছি, আপু।"</p>
+<p>রুমকি কিছু বলল না। কারণ কথাটা সত্যি।</p>
+<p>"আর ফুপু?" মিঠু জিজ্ঞেস করল।</p>
+<p>"ফুপু তো যার সাথে শেষে কথা বলে তার পক্ষে," টুটুল বলল। "চাচা সই করানোর আগের দিন রাতে ফোন দিবে। ব্যস।"</p>
+<p>"আমরা যদি সই করানোর আগের দিন রাতে, চাচার পরে, ফোন দেই?"</p>
+<p>তিনজন একসাথে চিন্তা করল।</p>
+<p>"চাচা তখন আবার ফোন দিবে," রুমকি বলল। "তারপর আমরা দিব। তারপর চাচা। সারারাত চলবে। শেষে ফুপুর ফোনের চার্জ শেষ হবে। যে শেষে ফোন দিছে সে জিতবে।"</p>
+<p>"আমাদের পাওয়ার ব্যাংক আছে," টুটুল বলল।</p>
+<p>"টুটুল, সিরিয়াসলি।"</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>আবার কিছুক্ষণ চুপচাপ।</p>
+<p>বিস্কুটের প্যাকেট খুলল টুটুল। একটা মিঠুকে দিল, একটা রুমকিকে। নিজে তিনটা নিল।</p>
+<p>দূরে মসজিদের মিনারের বাতিটা জ্বলছে। গলিতে কুকুর ডাকছে। কোথাও একটা বাড়িতে টিভিতে বাংলা সিনেমা চলছে। নায়িকা চিৎকার করে বলছে, "না! এ হতে পারে না!"</p>
+<p>"নায়িকাও আমাদের পক্ষে," টুটুল বলল।</p>
+<p>কেউ হাসল না।</p>
+<p>অনেকক্ষণ পর মিঠু বলল, "আমি আজকে দাদিকে দেখছি।"</p>
+<p>"কী দেখছিস?"</p>
+<p>মিঠু বলল। দাদার ছবি, দাদির ফিসফিস কথা, সবকিছু।</p>
+<p>বলা শেষ হলে আবার চুপ।</p>
+<p>রুমকি চোখ মুছল। চাদরের কোণা দিয়ে। এমনভাবে, যেন চোখে কিছু একটা পড়েছে। টুটুল হঠাৎ আকাশের তারা গোনায় খুব মনোযোগী হয়ে উঠল।</p>
+<p>"দাদি এই বাড়ি ছাড়লে বাঁচবে না," রুমকি বলল। গলাটা একটু ভাঙা। "সত্যি বলতেছি। দাদি দশতলার নিচতলার টাইলসের ঘরে গিয়া এক মাসও টিকবে না।"</p>
+<p>"আমিও টিকব না," টুটুল বলল। "এই বাড়ি ছাড়া আমি থাকছি কোনোদিন? হোস্টেলেও তো উঠি নাই। আম্মা দেয় নাই।"</p>
+<p>"আম্মা দেয় নাই, কারণ তুই ফর্ম জমা দিতে ভুলে গেছিলি।"</p>
+<p>"একই কথা।"</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>ঠিক তখন টুটুল হঠাৎ সোজা হয়ে বসল।</p>
+<p>"দাঁড়া। একটা কথা মনে পড়ছে।"</p>
+<p>"কী?"</p>
+<p>"আজকে চাচা যখন বারান্দায় গিয়া ফুপুরে ফোন দিল না? ফুপুর সাথে কথা শেষ করে আরেকটা ফোন দিছিল। আমি তখন পাশের ঘরে। জানালা খোলা ছিল। শুনছি।"</p>
+<p>"কারে ফোন দিছিল?"</p>
+<p>"কামু ভাইরে। ডেভেলপার। চাচা বলতেছিল, 'জি কামু ভাই, সব ঠিক আছে, কোনো ঝামেলা নাই।' তারপর অনেকক্ষণ চুপ, ওপাশে কামু ভাই কিছু বলতেছিল। তারপর চাচা হাসতে হাসতে বলল, 'আরে না না, কামু ভাই, এইসব কিছু নাই। একদম ক্লিন বাড়ি। কোনো দোষ নাই। আমি জানি আপনি এইসবে খুব বিশ্বাস করেন। আগের প্লটটা যে কবরস্থানের পাশে বইলা ছাইড়া দিছিলেন, আমি জানি। কিন্তু এই বাড়ি একদম ক্লিন।'"</p>
+<p>তিনজন একে অপরের দিকে তাকাল।</p>
+<p>"কবরস্থানের পাশে বইলা প্লট ছাইড়া দিছে?" রুমকি আস্তে আস্তে বলল।</p>
+<p>"হ্যাঁ।"</p>
+<p>"মানে... উনি ভূতে ভয় পান?"</p>
+<p>"মনে হয় অনেক ভয় পান।"</p>
+<p>আবার চুপ।</p>
+<p>কিন্তু এবারের চুপটা অন্যরকম। এই চুপটার ভেতরে একটা কিছু নড়াচড়া করছে। যেমন করে চুলায় দুধ ফোটার ঠিক আগে হাঁড়ির তলা থেকে ছোট ছোট বুদবুদ ওঠে।</p>
+<p>মিঠু চশমাটা নাকের ওপর ঠেলে দিল। মিঠু যখন খুব জরুরি কিছু ভাবে, তখন চশমা ঠেলে দেয়।</p>
+<p>তারপর খুব শান্ত গলায় বলল:</p>
+<p>"তাহলে এই বাড়িতে ভূত থাকতে হবে।"</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>রুমকি আর টুটুল দুইজনই মিঠুর দিকে তাকিয়ে থাকল।</p>
+<p>"কী?"</p>
+<p>"ভূত। একটা ভূত। বা কয়েকটা। কামু ভাই যদি ভূতের ভয়ে কবরস্থানের পাশের প্লট ছাইড়া দিতে পারে, তাহলে ভূতওয়ালা বাড়িও ছাড়বে। আর এই বাড়ির নাম যদি একবার ভূতের বাড়ি হইয়া যায়, তাহলে অন্য কোনো ডেভেলপারও কিনবে না। চট্টগ্রামে ভূতের বাড়ি কেউ কিনে না। কাজীর দেউড়ির ওই পুরোনো বাড়িটা দেখো। বিশ বছর ধরে খালি পইড়া আছে।"</p>
+<p>"ওইটা তো মামলার জন্য খালি," রুমকি বলল।</p>
+<p>"সবাই বলে ভূতের জন্য। মানুষ যা বলে, সেটাই আসল।"</p>
+<p>টুটুলের চোখ দুইটা আস্তে আস্তে বড় হতে লাগল। যেভাবে অন্ধকার ঘরে টর্চ জ্বালালে আলো বড় হয়।</p>
+<p>"মিঠু," সে বলল। "মিঠু, ভাই আমার। তুই একটা জিনিয়াস।"</p>
+<p>"জানি।"</p>
+<p>"না, মানে, তুই বুঝতেছিস না। এইটা শুধু বাড়ি বাঁচানোর প্ল্যান না। এইটা কন্টেন্ট! ভূতের বাড়ি! চট্টগ্রামের সবচেয়ে ভয়ংকর বাড়ি! 'টুটুল এক্সপ্লোরস: আমি ভূতের বাড়িতে এক রাত কাটালাম'! সাঁইত্রিশ থেকে সোজা সাঁইত্রিশ হাজার!"</p>
+<p>"টুটুল, আমরা নিজেদের বাড়িতে থাকি। এক রাত কাটাইতে হবে কেন? প্রতি রাতেই কাটাই।"</p>
+<p>"সেইটা দর্শক জানবে না, আপু।"</p>
+<p>রুমকি দুই হাত তুলল। ক্লাস টুর বাচ্চারা যখন একসাথে চিৎকার করে, তখন সে এভাবে হাত তোলে।</p>
+<p>"থামো। দুইজনই থামো।" সে একটা লম্বা শ্বাস নিল। "তোমরা কী বলতেছ, বুঝতেছ? আমরা মানুষকে ঠকাব? মিথ্যা বলব? আমি একজন শিক্ষক। আমি বাচ্চাদের শিখাই মিথ্যা বলা পাপ।"</p>
+<p>"আপু, তুমি গতকাল প্রিন্সিপাল আপারে বলছ তোমার মাথাব্যথা। আসলে তুমি বাসায় বইসা সিরিয়াল দেখতেছিলা।"</p>
+<p>"ওইটা... ওইটা আলাদা ব্যাপার।"</p>
+<p>"কোনটা আলাদা?"</p>
+<p>"ওইটাতে কারও ক্ষতি হয় নাই।"</p>
+<p>"এইটাতেও কারও ক্ষতি হবে না," মিঠু বলল। "কামু ভাই এই প্লট না কিনলে অন্য প্লট কিনবে। চট্টগ্রামে প্লটের অভাব নাই। চাচার কিছু টাকা কম হবে। কিন্তু চাচা তো বলে তার অনেক টাকা। আর দাদি..." মিঠু একটু থামল। "দাদি নিজের ঘরে থাকবে।"</p>
+<p>রুমকি কিছু বলল না।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>ঠিক সেই মুহূর্তে নিচতলা থেকে একটা শব্দ এল।</p>
+<p>দাদির ঘরের জানালা ছাদের ঠিক নিচে। জানালাটা খোলা। আর সেই খোলা জানালা দিয়ে ভেসে আসছে একটা খুব হালকা শব্দ।</p>
+<p>কান্নার শব্দ।</p>
+<p>খুব চাপা। খুব আস্তে। যেন কেউ বালিশে মুখ চেপে কাঁদছে, যাতে কেউ শুনতে না পায়।</p>
+<p>তিনজন একদম চুপ হয়ে গেল।</p>
+<p>শব্দটা চলল অনেকক্ষণ। তারপর থেমে গেল। তারপর দাদির গলা। খুব আস্তে, প্রায় শোনা যায় না।</p>
+<p>"আল্লাহ, এই ঘরটা আমার থাকুক। আর কিছু চাই না।"</p>
+<p>তারপর সব চুপ।</p>
+<p>রুমকি অনেকক্ষণ ধরে রেলিংয়ের দিকে তাকিয়ে থাকল। চাঁদের আলোয় তার মুখটা ভালো দেখা যাচ্ছিল না। কিন্তু টুটুল আর মিঠু দেখল, সে চাদরটা শক্ত করে মুঠোয় ধরে আছে।</p>
+<p>তারপর রুমকি ঘুরে তাকাল।</p>
+<p>তার গলার স্বর বদলে গেছে। এখন সেই স্বর, যেটা দিয়ে সে ক্লাস টুর সবচেয়ে দুষ্টু বাচ্চাটাকেও এক সেকেন্ডে চুপ করায়।</p>
+<p>"ঠিক আছে। শোনো।"</p>
+<p>টুটুল আর মিঠু সোজা হয়ে বসল।</p>
+<p>"এক। কারও শরীরের কোনো ক্ষতি হবে না। কেউ ব্যথা পাবে না। কেউ হাসপাতালে যাবে না।"</p>
+<p>"ঠিক আছে।"</p>
+<p>"দুই। দাদি কিছু জানবে না। দাদির হার্টের অবস্থা ভালো না। দাদিরে ভয় দেখানো যাবে না।"</p>
+<p>"ঠিক আছে।"</p>
+<p>"তিন। আম্মা কিছু জানবে না।"</p>
+<p>এই শর্তে টুটুল আর মিঠু একসাথে, খুব জোরে মাথা নাড়ল। আম্মা জানলে কী হবে, সেটা কল্পনা করার চেয়ে আসল ভূত দেখা অনেক নিরাপদ।</p>
+<p>"চার। টুটুল, তুই কোনো ভিডিও ইন্টারনেটে দিবি না। আমি না বলা পর্যন্ত।"</p>
+<p>"আপু!"</p>
+<p>"চার নম্বর শর্ত, টুটুল।"</p>
+<p>টুটুল মুখ গোমড়া করে বলল, "ঠিক আছে।" তারপর বিড়বিড় করে যোগ করল, "কিন্তু শুট তো করতে পারব? পরে দেওয়ার জন্য?"</p>
+<p>রুমকি দীর্ঘশ্বাস ফেলল। "শুট করতে পারবি।"</p>
+<p>"ইয়েস।"</p>
+<p>"আর পাঁচ।" রুমকি একটু থামল। "যদি কোনোদিন মনে হয় আমরা কারও সত্যিকারের ক্ষতি করতেছি, তাহলে আমরা থামব। সাথে সাথে। সবাই রাজি?"</p>
+<p>মিঠু হাত বাড়িয়ে দিল। মাদুরের মাঝখানে।</p>
+<p>টুটুল তার ওপর হাত রাখল।</p>
+<p>রুমকি একটু দ্বিধা করল। তারপর তার ওপর হাত রাখল।</p>
+<p>"পনেরো দিন," মিঠু বলল। "পনেরো দিনের মধ্যে জব্বার মঞ্জিলরে চট্টগ্রামের সবচেয়ে ভয়ংকর ভূতের বাড়ি বানাইতে হবে।"</p>
+<p>"আমাদের দলের একটা নাম দরকার," টুটুল বলল।</p>
+<p>"দরকার নাই।"</p>
+<p>"অবশ্যই দরকার। সব মিশনের নাম থাকে। 'অপারেশন জব্বার'। না, দাঁড়াও। 'অপারেশন জার মঞ্জিল'।"</p>
+<p>"'অপারেশন জ্বর মঞ্জিল'," মিঠু বলল।</p>
+<p>টুটুল হা হা করে হেসে উঠল। রুমকিও না হেসে পারল না।</p>
+<p>এত রাতে, এত দুঃখের দিনে, তিন ভাইবোন ছাদের ওপর মাদুরে বসে হাসতে লাগল। আর সেই হাসির শব্দ গিয়ে পৌঁছাল দাদির খোলা জানালায়, যেখানে দাদি তখন ঘুমিয়ে পড়েছেন, হাতের মুঠোয় দাদার ছবি।</p>
+<p class="sep">✦ ✦ ✦</p>
+<p>হাসি থামলে তিনজন উঠে দাঁড়াল। মাদুর গুটাল। বিস্কুটের খালি প্যাকেট তুলল।</p>
+<p>সিঁড়ির দিকে যাচ্ছে, ঠিক তখন।</p>
+<p>ঠক।</p>
+<p>তিনজন একসাথে থেমে গেল।</p>
+<p>ঠক। ঠক।</p>
+<p>শব্দটা আসছে চিলেকোঠা থেকে।</p>
+<p>দাদার চিলেকোঠা। নয় বছর ধরে তালা দেওয়া ঘর। যার একমাত্র চাবি দাদির আঁচলে বাঁধা।</p>
+<p>ঠক।</p>
+<p>তারপর আরেকটা শব্দ। কাঁচকাঁচ করে। যেন পুরোনো কোনো চেয়ার কেউ আস্তে আস্তে দোলাচ্ছে।</p>
+<p>দাদার ইজিচেয়ার।</p>
+<p>টুটুলের হাত থেকে বিস্কুটের প্যাকেট পড়ে গেল। তার মুখ সাদা। পনেরো মিনিট আগে যে ছেলে বলছিল সে "ভূতের বাড়িতে এক রাত কাটাবে", সে এখন আস্তে আস্তে রুমকির চাদরের পেছনে ঢুকে যাচ্ছে।</p>
+<p>"আ... আপু," সে ফিসফিস করে বলল। "আমরা তো এখনো... এখনো কিছু শুরুই করি নাই।"</p>
+<p>রুমকি কিছু বলল না। সে শক্ত হয়ে দাঁড়িয়ে আছে। চোখ চিলেকোঠার দরজার দিকে।</p>
+<p>মিঠু চশমাটা নাকের ওপর ঠেলে দিল।</p>
+<p>"নবাব হইতে পারে," সে বলল। খুব যুক্তিপূর্ণ গলায়। "বিড়াল ভেন্টিলেটর দিয়ে ঢুকতে পারে।"</p>
+<p>তিনজন একসাথে সিঁড়ির দিকে তাকাল।</p>
+<p>সিঁড়ির একদম ওপরের ধাপে, চাঁদের আলোয়, বসে আছে নবাব। লেজ গুটিয়ে। চোখ দুইটা জ্বলজ্বল করছে। সে-ও তাকিয়ে আছে চিলেকোঠার দিকে।</p>
+<p>আর তার গায়ের লোমগুলো খাড়া হয়ে আছে।</p>
+<p>কাঁচ। কাঁচ। কাঁচ।</p>
+<p>ইজিচেয়ারটা দুলছে।</p>
+<p>আর ঠিক তখন, নিচতলা থেকে, জোহরা খালার এমন একটা চিৎকার ভেসে এল যে পুরো চন্দনপুরার সব কুকুর একসাথে ঘেউ ঘেউ করে উঠল।</p>
+<p>"ও আল্লাহ গো! হাজী সাব আসছে গো!"</p>
+    </div>
+    <div class="ch-end">— অধ্যায় এক শেষ —<br><a href="#toc">↑ সূচিপত্রে ফিরুন</a></div>
+  </article>
+
+  <p class="coming">পরের অধ্যায় শিগগিরই আসছে…</p>
+
+  <h2 class="section-title">লেখক পরিচিতি</h2>
+  <div class="author-card">
+    <h3>নুরজাহান আঁখি</h3>
+    <p>চট্টগ্রামের মেয়ে। কবিতা, ছোটগল্প, উপন্যাস, ভূতের গল্প, রহস্য আর গান লেখেন। তাঁর সব লেখা এক জায়গায় রাখা আছে নিজের সাহিত্যভুবন <b>আঁখির লেখালয়</b>-এ।</p>
+    <p style="margin-top:.8rem;font-style:italic">আমার শব্দ, আমার গল্প, আমার পৃথিবী।</p>
+  </div>
+
+</main>
+
+<footer>
+  © নুরজাহান আঁখি · <a href="index.html">আঁখির লেখালয়</a> · <a href="novels.html">উপন্যাস</a>
+</footer>
+
+<a href="#" class="to-top" id="toTop" aria-label="ওপরে যান">↑</a>
+<div class="toast" id="toast">কপি হয়েছে</div>
+<script>
+(function(){
+  var bnD = ['০','১','২','৩','৪','৫','৬','৭','৮','৯'];
+  function toBn(n){ return String(n).replace(/\d/g, function(d){ return bnD[d]; }); }
+  /* reading time, about 150 words a minute */
+  document.querySelectorAll('.chapter').forEach(function(ch){
+    var body = document.getElementById(ch.id + '-body'); if(!body) return;
+    var words = body.textContent.trim().split(/\s+/).length;
+    var mins = Math.max(1, Math.round(words / 150));
+    document.querySelectorAll('.rt[data-for="' + ch.id + '"]').forEach(function(el){ el.textContent = 'পড়তে সময় লাগবে প্রায় ' + toBn(mins) + ' মিনিট'; });
+  });
+  var root = document.documentElement;
+  var base = parseFloat(getComputedStyle(root).getPropertyValue('--fs')) || 19, size = base;
+  try{ var s = localStorage.getItem('dbb-fs'); if(s) size = parseFloat(s); }catch(e){}
+  function apply(){ root.style.setProperty('--fs', size + 'px'); try{ localStorage.setItem('dbb-fs', size); }catch(e){} }
+  apply();
+  document.getElementById('fsUp').onclick = function(){ size = Math.min(28, size + 1); apply(); };
+  document.getElementById('fsDown').onclick = function(){ size = Math.max(14, size - 1); apply(); };
+  document.getElementById('fsReset').onclick = function(){ size = base; apply(); };
+  var themeBtn = document.getElementById('theme');
+  try{ if(localStorage.getItem('dbb-theme') === 'day') document.body.classList.add('day'); }catch(e){}
+  function syncTheme(){ themeBtn.textContent = document.body.classList.contains('day') ? '☾' : '☀'; }
+  syncTheme();
+  themeBtn.onclick = function(){ document.body.classList.toggle('day'); syncTheme();
+    try{ localStorage.setItem('dbb-theme', document.body.classList.contains('day') ? 'day' : 'night'); }catch(e){} };
+  var toast = document.getElementById('toast');
+  function showToast(t){ toast.textContent = t; toast.classList.add('show'); setTimeout(function(){ toast.classList.remove('show'); }, 1800); }
+  function fallbackCopy(text){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); showToast('কপি হয়েছে'); }catch(e){ showToast('কপি করা গেল না'); } document.body.removeChild(ta); }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.onclick = function(){
+      var id = btn.getAttribute('data-copy'), ch = document.getElementById(id);
+      var paras = Array.prototype.map.call(document.querySelectorAll('#' + id + '-body p'), function(p){ return p.innerText.trim(); });
+      var text = ch.querySelector('.label').innerText + ': ' + ch.querySelector('h2').innerText + '\n\n' + paras.join('\n\n') + '\n\n— দাদাবাড়ির ভূত · নুরজাহান আঁখি';
+      if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(text).then(function(){ showToast('কপি হয়েছে'); }, function(){ fallbackCopy(text); }); }
+      else fallbackCopy(text);
+    };
+  });
+  var bar = document.getElementById('progress'), top = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){ var h = document.documentElement.scrollHeight - innerHeight;
+    bar.style.width = (h > 0 ? (scrollY / h) * 100 : 0) + '%'; top.classList.toggle('on', scrollY > 900); }, {passive:true});
+})();
+</script>
+<script>
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var root = document.documentElement;
+  window.addEventListener('load', function(){ document.body.classList.add('loaded'); });
+  setTimeout(function(){ document.body.classList.add('loaded'); }, 2500);
+  if(reduce || !('IntersectionObserver' in window)){ root.classList.remove('js'); return; }
+  document.querySelectorAll('.cover h1 .w').forEach(function(w,i){ w.style.animationDelay = (0.9 + i*0.45) + 's'; });
+  document.querySelectorAll('.ch-head, .ch-end, .toc li').forEach(function(t){ t.classList.add('reveal'); });
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {threshold:.1});
+  document.querySelectorAll('.reveal').forEach(function(t){ io.observe(t); });
+  /* background: soft moonlight specks */
+  var cv = document.createElement('canvas'); cv.id = 'dust'; document.body.insertBefore(cv, document.body.firstChild);
+  var ctx = cv.getContext('2d'), W, H, dpr = Math.min(2, window.devicePixelRatio || 1);
+  function size(){ W = innerWidth; H = innerHeight; cv.width = W*dpr; cv.height = H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); }
+  size(); addEventListener('resize', size);
+  var D = [], n = W < 600 ? 18 : 32;
+  for(var i=0;i<n;i++) D.push({x:Math.random()*W, y:Math.random()*H, r:.5+Math.random()*1.2, vx:(Math.random()-.5)*.12, vy:(Math.random()-.5)*.1, ph:Math.random()*6.28});
+  function frame(){
+    ctx.clearRect(0,0,W,H);
+    var c = document.body.classList.contains('day') ? '140,110,60' : '251,239,197';
+    D.forEach(function(d){ d.x += d.vx; d.y += d.vy; d.ph += .02;
+      if(d.x<0) d.x=W; if(d.x>W) d.x=0; if(d.y<0) d.y=H; if(d.y>H) d.y=0;
+      ctx.fillStyle = 'rgba(' + c + ',' + Math.max(0,(.05 + .45*Math.sin(d.ph))) + ')'; ctx.beginPath(); ctx.arc(d.x,d.y,d.r,0,Math.PI*2); ctx.fill(); });
+    requestAnimationFrame(frame);
+  }
+  requestAnimationFrame(frame);
+})();
+</script>
+<script src="assets/book-tools.js" defer></script>
+</body>
+</html>
